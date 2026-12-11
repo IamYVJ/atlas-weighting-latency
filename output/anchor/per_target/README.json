@@ -1,0 +1,11 @@
+{
+  "status": "EXPLORATORY (post hoc)",
+  "reps": 1500,
+  "seed": 4729,
+  "note": "EXPLORATORY, chosen after seeing the primary results.\n\nThe primary analysis summarises each probe by the median of its 56 cells across\nboth targets. When a probe's latency to the two anycast services differs widely,\nthat median falls between them and describes neither. This script repeats the\nprimary estimators separately for each target, on the same complete probes,\nwith the same seeds, replicate count and decision thresholds. It does not\nchange or replace the prespecified primary result.",
+  "panel": "anchor",
+  "targets": {
+    "9181148": "193.65.45.86",
+    "9181657": "87.238.48.84"
+  }
+}

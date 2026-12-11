@@ -1,0 +1,11 @@
+country,target,decision
+IN,1001,inconclusive
+IN,1004,material and robust
+BR,1001,inconclusive
+BR,1004,material and robust
+ZA,1001,material and robust
+ZA,1004,inconclusive
+DE,1001,material and robust
+DE,1004,material and robust
+US,1001,inconclusive
+US,1004,material and robust

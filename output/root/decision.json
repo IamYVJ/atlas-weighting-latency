@@ -1,0 +1,24 @@
+{
+  "status": "NO-GO",
+  "source": "historical",
+  "start": "2025-12-01",
+  "panel": "root",
+  "targets": {
+    "1001": "193.0.14.129",
+    "1004": "192.5.5.241"
+  },
+  "reps": 1500,
+  "seed": 4729,
+  "audit": {
+    "conflict_or_no_reply": 601,
+    "bgp_snapshot_time": 7474,
+    "valid": 14694,
+    "asn_mismatch": 24,
+    "source_changed_in_cell": 24,
+    "outside_request": 56,
+    "unstable_or_missing_probe_day": 18,
+    "no_route": 175,
+    "no_public_source": 2,
+    "ambiguous_origin": 112
+  }
+}

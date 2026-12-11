@@ -1,0 +1,6 @@
+country,frame,selected,any_valid,complete,represented_as,retention,as_hhi,eligible,decision
+IN,146,60,0,0,0,0.0,,False,insufficient coverage
+BR,87,60,0,0,0,0.0,,False,insufficient coverage
+ZA,105,60,1,0,0,0.0,,False,insufficient coverage
+DE,1689,60,0,0,0,0.0,,False,insufficient coverage
+US,2056,60,0,0,0,0.0,,False,insufficient coverage

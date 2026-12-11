@@ -1,0 +1,13 @@
+{
+  "status": "EXPLORATORY (post hoc)",
+  "chaos_measurements": {
+    "1001": 10301,
+    "1004": 10304
+  },
+  "audit": {
+    "answers": 54326,
+    "no_single_answer": 3053,
+    "outside_request": 106
+  },
+  "note": "EXPLORATORY, chosen after seeing the primary results.\n\nWhich anycast site did each cohort probe reach? Uses Atlas built-in DNS\nmeasurements 10301 (K-root) and 10304 (F-root), CHAOS TXT hostname.bind every\n240 s, in the same 15-minute windows as the ping panel. For each probe and\nservice, the modal site across the week is compared with the probe's ping\nsummary, by multi-probe versus single-probe AS, on the complete ping panel."
+}

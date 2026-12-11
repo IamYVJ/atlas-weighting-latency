@@ -1,0 +1,1418 @@
+[
+  {
+    "id": 7714918,
+    "anchor": 937,
+    "ip": "193.65.45.86",
+    "mesh": true,
+    "country": "FI",
+    "name": "fi-tmp-as719.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 8937123,
+    "anchor": 1056,
+    "ip": "87.238.48.84",
+    "mesh": true,
+    "country": "NO",
+    "name": "no-osl-as39029.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 9181148,
+    "anchor": 937,
+    "ip": "193.65.45.86",
+    "mesh": false,
+    "country": "FI",
+    "name": "fi-tmp-as719.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 9181657,
+    "anchor": 1056,
+    "ip": "87.238.48.84",
+    "mesh": false,
+    "country": "NO",
+    "name": "no-osl-as39029.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 9333345,
+    "anchor": 1135,
+    "ip": "193.0.0.164",
+    "mesh": true,
+    "country": "NL",
+    "name": "nl-ams-as3333-3.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 9333757,
+    "anchor": 1135,
+    "ip": "193.0.0.164",
+    "mesh": false,
+    "country": "NL",
+    "name": "nl-ams-as3333-3.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10103385,
+    "anchor": 1154,
+    "ip": "185.138.143.34",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-fra-as203329.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10103391,
+    "anchor": 1154,
+    "ip": "185.138.143.34",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-fra-as203329.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10206810,
+    "anchor": 1120,
+    "ip": "213.212.129.68",
+    "mesh": true,
+    "country": "IT",
+    "name": "it-trn-as12779.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10206832,
+    "anchor": 1120,
+    "ip": "213.212.129.68",
+    "mesh": false,
+    "country": "IT",
+    "name": "it-trn-as12779.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10275972,
+    "anchor": 1075,
+    "ip": "130.59.80.2",
+    "mesh": true,
+    "country": "CH",
+    "name": "ch-zrh-as559.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10276128,
+    "anchor": 1075,
+    "ip": "130.59.80.2",
+    "mesh": false,
+    "country": "CH",
+    "name": "ch-zrh-as559.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10404698,
+    "anchor": 990,
+    "ip": "185.233.100.99",
+    "mesh": true,
+    "country": "FR",
+    "name": "fr-bod-as198985.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10404730,
+    "anchor": 990,
+    "ip": "185.233.100.99",
+    "mesh": false,
+    "country": "FR",
+    "name": "fr-bod-as198985.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10509900,
+    "anchor": 1070,
+    "ip": "188.241.28.37",
+    "mesh": true,
+    "country": "PL",
+    "name": "pl-ktw-as206186.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10509994,
+    "anchor": 1070,
+    "ip": "188.241.28.37",
+    "mesh": false,
+    "country": "PL",
+    "name": "pl-ktw-as206186.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10522189,
+    "anchor": 1165,
+    "ip": "62.80.227.146",
+    "mesh": true,
+    "country": "LT",
+    "name": "lt-sqq-as25406.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10522218,
+    "anchor": 1165,
+    "ip": "62.80.227.146",
+    "mesh": false,
+    "country": "LT",
+    "name": "lt-sqq-as25406.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10548144,
+    "anchor": 1202,
+    "ip": "94.136.2.190",
+    "mesh": true,
+    "country": "AT",
+    "name": "at-vie-as48943.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10548186,
+    "anchor": 1202,
+    "ip": "94.136.2.190",
+    "mesh": false,
+    "country": "AT",
+    "name": "at-vie-as48943.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10562390,
+    "anchor": 980,
+    "ip": "91.202.128.78",
+    "mesh": true,
+    "country": "UA",
+    "name": "ua-iev-as13032.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10562398,
+    "anchor": 980,
+    "ip": "91.202.128.78",
+    "mesh": false,
+    "country": "UA",
+    "name": "ua-iev-as13032.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10579564,
+    "anchor": 1206,
+    "ip": "161.53.251.28",
+    "mesh": true,
+    "country": "HR",
+    "name": "hr-zag-as2108.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10579579,
+    "anchor": 1206,
+    "ip": "161.53.251.28",
+    "mesh": false,
+    "country": "HR",
+    "name": "hr-zag-as2108.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10590227,
+    "anchor": 1203,
+    "ip": "185.32.189.249",
+    "mesh": true,
+    "country": "PT",
+    "name": "pt-lis-as62416.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10590233,
+    "anchor": 1203,
+    "ip": "185.32.189.249",
+    "mesh": false,
+    "country": "PT",
+    "name": "pt-lis-as62416.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10683789,
+    "anchor": 1223,
+    "ip": "188.172.218.22",
+    "mesh": true,
+    "country": "IT",
+    "name": "it-mil-as42473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10683801,
+    "anchor": 1223,
+    "ip": "188.172.218.22",
+    "mesh": false,
+    "country": "IT",
+    "name": "it-mil-as42473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10683825,
+    "anchor": 1211,
+    "ip": "185.139.168.19",
+    "mesh": true,
+    "country": "FI",
+    "name": "fi-hel-as203296.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10683832,
+    "anchor": 1211,
+    "ip": "185.139.168.19",
+    "mesh": false,
+    "country": "FI",
+    "name": "fi-hel-as203296.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10684223,
+    "anchor": 1222,
+    "ip": "81.169.160.78",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-ber-as6724.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10684237,
+    "anchor": 1222,
+    "ip": "81.169.160.78",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-ber-as6724.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10696140,
+    "anchor": 1215,
+    "ip": "88.198.179.162",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-rgm-as24940.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10696149,
+    "anchor": 1215,
+    "ip": "88.198.179.162",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-rgm-as24940.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10891335,
+    "anchor": 1228,
+    "ip": "80.67.163.251",
+    "mesh": true,
+    "country": "FR",
+    "name": "fr-par-as20766.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 10891345,
+    "anchor": 1228,
+    "ip": "80.67.163.251",
+    "mesh": false,
+    "country": "FR",
+    "name": "fr-par-as20766.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11076370,
+    "anchor": 1148,
+    "ip": "193.170.114.242",
+    "mesh": true,
+    "country": "AT",
+    "name": "at-vie-as1853.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11076493,
+    "anchor": 1148,
+    "ip": "193.170.114.242",
+    "mesh": false,
+    "country": "AT",
+    "name": "at-vie-as1853.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11105151,
+    "anchor": 1244,
+    "ip": "95.163.252.10",
+    "mesh": true,
+    "country": "RU",
+    "name": "ru-mow-as47764.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11105391,
+    "anchor": 1244,
+    "ip": "95.163.252.10",
+    "mesh": false,
+    "country": "RU",
+    "name": "ru-mow-as47764.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11445096,
+    "anchor": 1217,
+    "ip": "217.198.242.227",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-mai-as2857.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11445103,
+    "anchor": 1217,
+    "ip": "217.198.242.227",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-mai-as2857.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11583528,
+    "anchor": 1245,
+    "ip": "185.54.92.70",
+    "mesh": true,
+    "country": "NL",
+    "name": "nl-ape-as203993.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11583536,
+    "anchor": 1245,
+    "ip": "185.54.92.70",
+    "mesh": false,
+    "country": "NL",
+    "name": "nl-ape-as203993.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11659196,
+    "anchor": 1242,
+    "ip": "141.44.3.252",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-mag-as680.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11659248,
+    "anchor": 1242,
+    "ip": "141.44.3.252",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-mag-as680.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11680334,
+    "anchor": 1304,
+    "ip": "193.0.0.165",
+    "mesh": true,
+    "country": "NL",
+    "name": "nl-ams-as3333-4.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11680344,
+    "anchor": 1304,
+    "ip": "193.0.0.165",
+    "mesh": false,
+    "country": "NL",
+    "name": "nl-ams-as3333-4.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11688943,
+    "anchor": 1164,
+    "ip": "200.132.1.32",
+    "mesh": true,
+    "country": "BR",
+    "name": "br-poa-as19200.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11688953,
+    "anchor": 1164,
+    "ip": "200.132.1.32",
+    "mesh": false,
+    "country": "BR",
+    "name": "br-poa-as19200.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11700665,
+    "anchor": 1287,
+    "ip": "193.138.218.50",
+    "mesh": true,
+    "country": "SE",
+    "name": "se-mma-as39351.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11700679,
+    "anchor": 1287,
+    "ip": "193.138.218.50",
+    "mesh": false,
+    "country": "SE",
+    "name": "se-mma-as39351.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11710716,
+    "anchor": 1239,
+    "ip": "212.3.202.246",
+    "mesh": true,
+    "country": "LV",
+    "name": "lv-rix-as24921.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11710729,
+    "anchor": 1239,
+    "ip": "212.3.202.246",
+    "mesh": false,
+    "country": "LV",
+    "name": "lv-rix-as24921.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11863561,
+    "anchor": 1227,
+    "ip": "84.88.18.254",
+    "mesh": true,
+    "country": "ES",
+    "name": "es-bcn-as13041.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 11863569,
+    "anchor": 1227,
+    "ip": "84.88.18.254",
+    "mesh": false,
+    "country": "ES",
+    "name": "es-bcn-as13041.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 12292596,
+    "anchor": 1299,
+    "ip": "31.172.2.253",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-dtm-as39138.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 12292622,
+    "anchor": 1299,
+    "ip": "31.172.2.253",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-dtm-as39138.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 12427662,
+    "anchor": 1240,
+    "ip": "196.49.15.189",
+    "mesh": true,
+    "country": "UG",
+    "name": "ug-kla-as37386.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 12427677,
+    "anchor": 1240,
+    "ip": "196.49.15.189",
+    "mesh": false,
+    "country": "UG",
+    "name": "ug-kla-as37386.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 14395230,
+    "anchor": 1339,
+    "ip": "45.65.244.254",
+    "mesh": true,
+    "country": "DO",
+    "name": "do-ssu-as265721.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 14395350,
+    "anchor": 1339,
+    "ip": "45.65.244.254",
+    "mesh": false,
+    "country": "DO",
+    "name": "do-ssu-as265721.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 14412698,
+    "anchor": 1359,
+    "ip": "195.130.61.208",
+    "mesh": true,
+    "country": "BA",
+    "name": "ba-sjj-as8670.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 14412703,
+    "anchor": 1359,
+    "ip": "195.130.61.208",
+    "mesh": false,
+    "country": "BA",
+    "name": "ba-sjj-as8670.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 14909398,
+    "anchor": 1238,
+    "ip": "137.193.69.236",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-nib-as680.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 14909407,
+    "anchor": 1238,
+    "ip": "137.193.69.236",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-nib-as680.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15254153,
+    "anchor": 1381,
+    "ip": "37.143.33.15",
+    "mesh": true,
+    "country": "NL",
+    "name": "nl-cpi-as43350.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15254160,
+    "anchor": 1381,
+    "ip": "37.143.33.15",
+    "mesh": false,
+    "country": "NL",
+    "name": "nl-cpi-as43350.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15393461,
+    "anchor": 1151,
+    "ip": "104.225.3.74",
+    "mesh": true,
+    "country": "US",
+    "name": "us-dur-as36236.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15393471,
+    "anchor": 1151,
+    "ip": "104.225.3.74",
+    "mesh": false,
+    "country": "US",
+    "name": "us-dur-as36236.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15412310,
+    "anchor": 943,
+    "ip": "196.49.14.25",
+    "mesh": true,
+    "country": "GH",
+    "name": "gh-acc-as30997.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15412332,
+    "anchor": 943,
+    "ip": "196.49.14.25",
+    "mesh": false,
+    "country": "GH",
+    "name": "gh-acc-as30997.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15556036,
+    "anchor": 1378,
+    "ip": "90.223.193.3",
+    "mesh": true,
+    "country": "GB",
+    "name": "uk-slo-as5607.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15556152,
+    "anchor": 1378,
+    "ip": "90.223.193.3",
+    "mesh": false,
+    "country": "GB",
+    "name": "uk-slo-as5607.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15688938,
+    "anchor": 1361,
+    "ip": "93.190.252.148",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-mhg-as21473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15688951,
+    "anchor": 1361,
+    "ip": "93.190.252.148",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-mhg-as21473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15708032,
+    "anchor": 1360,
+    "ip": "213.206.174.172",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-mdt-as15945.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15708052,
+    "anchor": 1360,
+    "ip": "213.206.174.172",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-mdt-as15945.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15750885,
+    "anchor": 1373,
+    "ip": "208.86.250.253",
+    "mesh": true,
+    "country": "US",
+    "name": "us-sfj-as36444.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15750900,
+    "anchor": 1373,
+    "ip": "208.86.250.253",
+    "mesh": false,
+    "country": "US",
+    "name": "us-sfj-as36444.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15766244,
+    "anchor": 1410,
+    "ip": "194.242.34.190",
+    "mesh": true,
+    "country": "CH",
+    "name": "ch-gtg-as20612.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15766267,
+    "anchor": 1410,
+    "ip": "194.242.34.190",
+    "mesh": false,
+    "country": "CH",
+    "name": "ch-gtg-as20612.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15872959,
+    "anchor": 1213,
+    "ip": "37.252.245.94",
+    "mesh": true,
+    "country": "AE",
+    "name": "ae-dxb-as42473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 15872984,
+    "anchor": 1213,
+    "ip": "37.252.245.94",
+    "mesh": false,
+    "country": "AE",
+    "name": "ae-dxb-as42473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16423072,
+    "anchor": 1430,
+    "ip": "195.30.70.33",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-muc-as5539.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16423083,
+    "anchor": 1430,
+    "ip": "195.30.70.33",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-muc-as5539.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16437037,
+    "anchor": 1086,
+    "ip": "200.94.182.170",
+    "mesh": true,
+    "country": "MX",
+    "name": "mx-tte-as22894.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16437076,
+    "anchor": 1086,
+    "ip": "200.94.182.170",
+    "mesh": false,
+    "country": "MX",
+    "name": "mx-tte-as22894.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16453122,
+    "anchor": 1293,
+    "ip": "37.10.45.14",
+    "mesh": true,
+    "country": "NL",
+    "name": "nl-ams-as202196.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16453140,
+    "anchor": 1293,
+    "ip": "37.10.45.14",
+    "mesh": false,
+    "country": "NL",
+    "name": "nl-ams-as202196.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16519122,
+    "anchor": 1419,
+    "ip": "85.187.20.236",
+    "mesh": true,
+    "country": "BG",
+    "name": "bg-sof-as31287.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16519228,
+    "anchor": 1419,
+    "ip": "85.187.20.236",
+    "mesh": false,
+    "country": "BG",
+    "name": "bg-sof-as31287.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16631739,
+    "anchor": 1405,
+    "ip": "107.162.223.5",
+    "mesh": true,
+    "country": "US",
+    "name": "us-sea-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16631836,
+    "anchor": 1405,
+    "ip": "107.162.223.5",
+    "mesh": false,
+    "country": "US",
+    "name": "us-sea-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16672026,
+    "anchor": 1397,
+    "ip": "104.225.102.122",
+    "mesh": true,
+    "country": "US",
+    "name": "us-phx-as36236.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 16672065,
+    "anchor": 1397,
+    "ip": "104.225.102.122",
+    "mesh": false,
+    "country": "US",
+    "name": "us-phx-as36236.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17142952,
+    "anchor": 1454,
+    "ip": "200.160.6.19",
+    "mesh": true,
+    "country": "BR",
+    "name": "br-sao-as22548.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17143078,
+    "anchor": 1454,
+    "ip": "200.160.6.19",
+    "mesh": false,
+    "country": "BR",
+    "name": "br-sao-as22548.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17174667,
+    "anchor": 1393,
+    "ip": "107.162.217.5",
+    "mesh": true,
+    "country": "US",
+    "name": "us-sjc-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17174756,
+    "anchor": 1393,
+    "ip": "107.162.217.5",
+    "mesh": false,
+    "country": "US",
+    "name": "us-sjc-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17281193,
+    "anchor": 1407,
+    "ip": "83.243.44.55",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-fra-as34549.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17281369,
+    "anchor": 1407,
+    "ip": "83.243.44.55",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-fra-as34549.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17332734,
+    "anchor": 1469,
+    "ip": "185.126.112.18",
+    "mesh": true,
+    "country": "UA",
+    "name": "ua-nlv-as41018.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17332817,
+    "anchor": 1469,
+    "ip": "185.126.112.18",
+    "mesh": false,
+    "country": "UA",
+    "name": "ua-nlv-as41018.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17427923,
+    "anchor": 1477,
+    "ip": "185.173.16.151",
+    "mesh": true,
+    "country": "RO",
+    "name": "ro-buh-as48112.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17428046,
+    "anchor": 1477,
+    "ip": "185.173.16.151",
+    "mesh": false,
+    "country": "RO",
+    "name": "ro-buh-as48112.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17496254,
+    "anchor": 1233,
+    "ip": "131.100.0.158",
+    "mesh": true,
+    "country": "MX",
+    "name": "mx-mex-as42473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17496421,
+    "anchor": 1233,
+    "ip": "131.100.0.158",
+    "mesh": false,
+    "country": "MX",
+    "name": "mx-mex-as42473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17575882,
+    "anchor": 1487,
+    "ip": "176.74.17.75",
+    "mesh": true,
+    "country": "GB",
+    "name": "uk-mnc-as41000.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17576041,
+    "anchor": 1487,
+    "ip": "176.74.17.75",
+    "mesh": false,
+    "country": "GB",
+    "name": "uk-mnc-as41000.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17605579,
+    "anchor": 1488,
+    "ip": "185.161.192.39",
+    "mesh": true,
+    "country": "IT",
+    "name": "it-men-as50178.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17605777,
+    "anchor": 1488,
+    "ip": "185.161.192.39",
+    "mesh": false,
+    "country": "IT",
+    "name": "it-men-as50178.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17661127,
+    "anchor": 1490,
+    "ip": "213.184.86.101",
+    "mesh": true,
+    "country": "DK",
+    "name": "dk-cph-as59795.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17661304,
+    "anchor": 1490,
+    "ip": "213.184.86.101",
+    "mesh": false,
+    "country": "DK",
+    "name": "dk-cph-as59795.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17692049,
+    "anchor": 1491,
+    "ip": "119.17.170.244",
+    "mesh": true,
+    "country": "AU",
+    "name": "au-syd-as9268.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17692189,
+    "anchor": 1491,
+    "ip": "119.17.170.244",
+    "mesh": false,
+    "country": "AU",
+    "name": "au-syd-as9268.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17729330,
+    "anchor": 1441,
+    "ip": "208.73.138.12",
+    "mesh": true,
+    "country": "US",
+    "name": "us-qas-as32425.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17729587,
+    "anchor": 1441,
+    "ip": "208.73.138.12",
+    "mesh": false,
+    "country": "US",
+    "name": "us-qas-as32425.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17762848,
+    "anchor": 1494,
+    "ip": "213.238.162.218",
+    "mesh": true,
+    "country": "TR",
+    "name": "tr-ist-as48292.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17762924,
+    "anchor": 1494,
+    "ip": "213.238.162.218",
+    "mesh": false,
+    "country": "TR",
+    "name": "tr-ist-as48292.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17800703,
+    "anchor": 1224,
+    "ip": "109.171.136.4",
+    "mesh": true,
+    "country": "SA",
+    "name": "sa-mak-as50999.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17800899,
+    "anchor": 1224,
+    "ip": "109.171.136.4",
+    "mesh": false,
+    "country": "SA",
+    "name": "sa-mak-as50999.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17828883,
+    "anchor": 1498,
+    "ip": "129.13.73.54",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-kae-as34878.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17829069,
+    "anchor": 1498,
+    "ip": "129.13.73.54",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-kae-as34878.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17926189,
+    "anchor": 1505,
+    "ip": "45.77.211.82",
+    "mesh": true,
+    "country": "US",
+    "name": "us-sea-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17926453,
+    "anchor": 1505,
+    "ip": "45.77.211.82",
+    "mesh": false,
+    "country": "US",
+    "name": "us-sea-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17996320,
+    "anchor": 1462,
+    "ip": "194.187.174.6",
+    "mesh": true,
+    "country": "IT",
+    "name": "it-rzo-as35574.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 17996591,
+    "anchor": 1462,
+    "ip": "194.187.174.6",
+    "mesh": false,
+    "country": "IT",
+    "name": "it-rzo-as35574.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18023610,
+    "anchor": 1502,
+    "ip": "207.246.88.250",
+    "mesh": true,
+    "country": "US",
+    "name": "us-pil-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18023746,
+    "anchor": 1502,
+    "ip": "207.246.88.250",
+    "mesh": false,
+    "country": "US",
+    "name": "us-pil-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18054036,
+    "anchor": 1504,
+    "ip": "207.148.2.169",
+    "mesh": true,
+    "country": "US",
+    "name": "us-txt-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18054206,
+    "anchor": 1504,
+    "ip": "207.148.2.169",
+    "mesh": false,
+    "country": "US",
+    "name": "us-txt-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18085286,
+    "anchor": 1500,
+    "ip": "87.237.203.50",
+    "mesh": true,
+    "country": "RS",
+    "name": "rs-beg-as51859.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18085450,
+    "anchor": 1500,
+    "ip": "87.237.203.50",
+    "mesh": false,
+    "country": "RS",
+    "name": "rs-beg-as51859.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18114639,
+    "anchor": 1403,
+    "ip": "107.162.218.5",
+    "mesh": true,
+    "country": "DE",
+    "name": "de-ffo-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18114803,
+    "anchor": 1403,
+    "ip": "107.162.218.5",
+    "mesh": false,
+    "country": "DE",
+    "name": "de-ffo-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18188358,
+    "anchor": 1501,
+    "ip": "91.209.0.21",
+    "mesh": true,
+    "country": "SE",
+    "name": "se-lud-as60396.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18188764,
+    "anchor": 1501,
+    "ip": "91.209.0.21",
+    "mesh": false,
+    "country": "SE",
+    "name": "se-lud-as60396.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18279701,
+    "anchor": 1379,
+    "ip": "212.51.187.100",
+    "mesh": true,
+    "country": "FR",
+    "name": "fr-max-as16347.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18280035,
+    "anchor": 1379,
+    "ip": "212.51.187.100",
+    "mesh": false,
+    "country": "FR",
+    "name": "fr-max-as16347.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18366037,
+    "anchor": 1456,
+    "ip": "185.40.232.202",
+    "mesh": true,
+    "country": "GB",
+    "name": "uk-lon-as36236.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18366742,
+    "anchor": 1456,
+    "ip": "185.40.232.202",
+    "mesh": false,
+    "country": "GB",
+    "name": "uk-lon-as36236.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18392130,
+    "anchor": 1489,
+    "ip": "185.221.36.2",
+    "mesh": true,
+    "country": "DK",
+    "name": "dk-skg-as48854.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18392224,
+    "anchor": 1489,
+    "ip": "185.221.36.2",
+    "mesh": false,
+    "country": "DK",
+    "name": "dk-skg-as48854.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18393714,
+    "anchor": 1461,
+    "ip": "194.187.172.112",
+    "mesh": true,
+    "country": "IT",
+    "name": "it-rom-as35574.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18393776,
+    "anchor": 1461,
+    "ip": "194.187.172.112",
+    "mesh": false,
+    "country": "IT",
+    "name": "it-rom-as35574.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18394609,
+    "anchor": 1402,
+    "ip": "107.162.220.5",
+    "mesh": true,
+    "country": "GB",
+    "name": "uk-lon-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18395137,
+    "anchor": 1402,
+    "ip": "107.162.220.5",
+    "mesh": false,
+    "country": "GB",
+    "name": "uk-lon-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18395756,
+    "anchor": 1519,
+    "ip": "207.246.74.246",
+    "mesh": true,
+    "country": "US",
+    "name": "us-mia-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18395806,
+    "anchor": 1519,
+    "ip": "207.246.74.246",
+    "mesh": false,
+    "country": "US",
+    "name": "us-mia-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18397007,
+    "anchor": 1447,
+    "ip": "86.107.73.26",
+    "mesh": true,
+    "country": "RO",
+    "name": "ro-ias-as60149.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18397228,
+    "anchor": 1447,
+    "ip": "86.107.73.26",
+    "mesh": false,
+    "country": "RO",
+    "name": "ro-ias-as60149.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18398356,
+    "anchor": 1518,
+    "ip": "144.202.18.114",
+    "mesh": true,
+    "country": "US",
+    "name": "us-atl-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18398454,
+    "anchor": 1518,
+    "ip": "144.202.18.114",
+    "mesh": false,
+    "country": "US",
+    "name": "us-atl-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18399117,
+    "anchor": 1528,
+    "ip": "104.238.161.230",
+    "mesh": true,
+    "country": "JP",
+    "name": "jp-tyo-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18399248,
+    "anchor": 1528,
+    "ip": "104.238.161.230",
+    "mesh": false,
+    "country": "JP",
+    "name": "jp-tyo-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18399408,
+    "anchor": 1521,
+    "ip": "149.248.50.86",
+    "mesh": true,
+    "country": "CA",
+    "name": "ca-tor-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18399516,
+    "anchor": 1521,
+    "ip": "149.248.50.86",
+    "mesh": false,
+    "country": "CA",
+    "name": "ca-tor-as20473.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18812127,
+    "anchor": 1448,
+    "ip": "93.113.126.132",
+    "mesh": true,
+    "country": "RO",
+    "name": "ro-tsr-as60149.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18812186,
+    "anchor": 1448,
+    "ip": "93.113.126.132",
+    "mesh": false,
+    "country": "RO",
+    "name": "ro-tsr-as60149.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18840705,
+    "anchor": 1370,
+    "ip": "94.199.170.201",
+    "mesh": true,
+    "country": "AT",
+    "name": "at-fkt-as48362.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18840827,
+    "anchor": 1370,
+    "ip": "94.199.170.201",
+    "mesh": false,
+    "country": "AT",
+    "name": "at-fkt-as48362.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18854638,
+    "anchor": 1401,
+    "ip": "107.162.219.5",
+    "mesh": true,
+    "country": "SG",
+    "name": "sg-sin-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18854725,
+    "anchor": 1401,
+    "ip": "107.162.219.5",
+    "mesh": false,
+    "country": "SG",
+    "name": "sg-sin-as55002.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18997006,
+    "anchor": 1583,
+    "ip": "23.131.160.206",
+    "mesh": true,
+    "country": "US",
+    "name": "us-fnc-as13925.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 18997199,
+    "anchor": 1583,
+    "ip": "23.131.160.206",
+    "mesh": false,
+    "country": "US",
+    "name": "us-fnc-as13925.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19187535,
+    "anchor": 1605,
+    "ip": "170.247.95.81",
+    "mesh": true,
+    "country": "CL",
+    "name": "cl-scl-as64112.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19187739,
+    "anchor": 1605,
+    "ip": "170.247.95.81",
+    "mesh": false,
+    "country": "CL",
+    "name": "cl-scl-as64112.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19204727,
+    "anchor": 1569,
+    "ip": "103.84.153.114",
+    "mesh": true,
+    "country": "SG",
+    "name": "sg-sin-as36236.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19204810,
+    "anchor": 1569,
+    "ip": "103.84.153.114",
+    "mesh": false,
+    "country": "SG",
+    "name": "sg-sin-as36236.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19206681,
+    "anchor": 1364,
+    "ip": "143.255.248.149",
+    "mesh": true,
+    "country": "EC",
+    "name": "ec-uio-as61468.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19206759,
+    "anchor": 1364,
+    "ip": "143.255.248.149",
+    "mesh": false,
+    "country": "EC",
+    "name": "ec-uio-as61468.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19215551,
+    "anchor": 1598,
+    "ip": "192.42.42.166",
+    "mesh": true,
+    "country": "CH",
+    "name": "ch-qnc-as559.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19215815,
+    "anchor": 1598,
+    "ip": "192.42.42.166",
+    "mesh": false,
+    "country": "CH",
+    "name": "ch-qnc-as559.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19278789,
+    "anchor": 1576,
+    "ip": "206.108.17.63",
+    "mesh": true,
+    "country": "CA",
+    "name": "ca-van-as852.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19281066,
+    "anchor": 1576,
+    "ip": "206.108.17.63",
+    "mesh": false,
+    "country": "CA",
+    "name": "ca-van-as852.anchors.atlas.ripe.net"
+  },
+  {
+    "id": 19299324,
+    "anchor": 1612,
+    "ip": "80.67.190.218",
+    "mesh": true,
+    "country": "FR",
+    "name": "fr-rns-as204092.anchors.atlas.ripe.net"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "status": "NO-GO",
+  "source": "historical",
+  "start": "2025-12-01",
+  "panel": "anchor",
+  "targets": {
+    "9181148": "193.65.45.86",
+    "9181657": "87.238.48.84"
+  },
+  "reps": 1500,
+  "seed": 4729,
+  "audit": {
+    "unstable_or_missing_probe_day": 18,
+    "bgp_snapshot_time": 28,
+    "valid": 28,
+    "destination_other_or_missing": 224
+  }
+}

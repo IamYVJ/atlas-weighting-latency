@@ -1,0 +1,37 @@
+country,target,group,probes,median_rtt,distinct_modal_sites,top_sites
+IN,1001,multi,20,17.68531625,4,in-mai (12); in-del (4); in-maa (3)
+IN,1001,single,17,28.015591,5,in-mai (8); in-maa (5); in-del (2)
+IN,1001,same site in-maa,8,49.973831,1,multi n=3 median 65.32; single n=5 median 15.35
+IN,1001,same site in-mai,20,-8.408474249999998,1,multi n=12 median 19.87; single n=8 median 28.28
+IN,1004,multi,20,4.02983925,4,bom/cf (9); del/cf (7); maa/cf (3)
+IN,1004,single,17,11.52300675,5,del/cf (6); maa/cf (5); bom/cf (4)
+IN,1004,same site bom/cf,13,-7.878860625,1,multi n=9 median 1.93; single n=4 median 9.81
+IN,1004,same site del/cf,13,4.734736999999999,1,multi n=7 median 12.90; single n=6 median 8.16
+IN,1004,same site maa/cf,8,-0.036390250000001956,1,multi n=3 median 13.51; single n=5 median 13.55
+BR,1001,multi,20,35.045186375,6,br-ssa (8); uy-mvd (4); nl-ams (3)
+BR,1001,single,25,40.1075895,6,br-ssa (13); uy-mvd (4); us-mia (3)
+BR,1001,same site br-ssa,21,-0.553825499999995,1,multi n=8 median 33.63; single n=13 median 34.19
+BR,1001,same site uy-mvd,8,-1.9398575000000022,1,multi n=4 median 31.49; single n=4 median 33.43
+BR,1004,multi,20,2.323729375,5,gru/cf (12); cwb/cf (3); for/cf (2)
+BR,1004,single,25,9.41138425,6,gru/cf (14); gru/isc (5); gig/cf (3)
+BR,1004,same site gru/cf,26,-2.3041675,1,multi n=12 median 2.09; single n=14 median 4.39
+ZA,1001,multi,25,19.01260075,5,za-jnb (17); bf-oua (4); non-root:cachedns.bosveld.co.za (2)
+ZA,1001,single,26,24.824785875,3,za-jnb (15); gb-lon (6); bf-oua (5)
+ZA,1001,same site bf-oua,9,-0.6358252500000106,1,multi n=4 median 84.75; single n=5 median 85.39
+ZA,1001,same site za-jnb,32,15.351968250000002,1,multi n=17 median 18.55; single n=15 median 3.20
+ZA,1004,multi,25,2.3795157500000004,5,cpt/cf (16); jnb/cf (5); non-root:cachedns.bosveld.co.za (2)
+ZA,1004,single,26,1.3597798749999999,4,cpt/cf (14); jnb/cf (9); jnb/isc (2)
+ZA,1004,same site cpt/cf,30,1.3956054999999998,1,multi n=16 median 3.03; single n=14 median 1.64
+ZA,1004,same site jnb/cf,14,-0.2669397499999999,1,multi n=5 median 0.93; single n=9 median 1.20
+DE,1001,multi,28,17.003528250000002,5,nl-ams (14); de-fra (8); de-ber (3)
+DE,1001,single,24,6.2577455,8,de-fra (9); de-ber (5); at-szg (2)
+DE,1001,same site de-ber,8,8.179048250000001,1,multi n=3 median 14.12; single n=5 median 5.94
+DE,1001,same site de-fra,17,10.224392875,1,multi n=8 median 12.05; single n=9 median 1.83
+DE,1004,multi,28,11.79151525,7,fra/isc (9); fra/cf (8); txl/cf (4)
+DE,1004,single,24,3.617718625,10,fra/cf (10); ber/isc (3); dus/cf (3)
+DE,1004,same site fra/cf,18,6.80712975,1,multi n=8 median 9.56; single n=10 median 2.75
+US,1001,multi,23,86.18105375,5,gb-lon (8); us-mia (7); ro-buh (5)
+US,1001,single,23,57.041579,7,us-mia (13); ve-mar (4); mx-mty (2)
+US,1001,same site us-mia,20,-13.28410925,1,multi n=7 median 37.03; single n=13 median 50.31
+US,1004,multi,23,8.302833499999998,13,iad/cf (3); ord/cf (2); phl/cf (2)
+US,1004,single,23,3.32086725,14,sea/cf (3); msp/cf (3); iad/cf (2)

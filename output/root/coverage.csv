@@ -1,0 +1,6 @@
+country,frame,selected,any_valid,complete,represented_as,retention,as_hhi,eligible,decision
+IN,146,60,57,37,24,0.6166666666666667,0.05624543462381301,True,inconclusive
+BR,87,60,53,45,31,0.75,0.04987654320987654,True,inconclusive
+ZA,105,60,58,51,37,0.85,0.032679738562091505,True,inconclusive
+DE,1689,60,56,52,29,0.8666666666666667,0.07914201183431953,True,material and robust
+US,2056,60,50,46,28,0.7666666666666667,0.07372400756143667,True,inconclusive

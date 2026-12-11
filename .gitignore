@@ -1,0 +1,17 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Raw download cache: contains probe source IP addresses. Never publish.
+work/cache/
+work/*.log
+work/*.out
+
+# Internal notes and paper draft (not part of the artefact)
+HANDOVER.md
+paper/
+
+# Demo output
+demo-input.json
+demo-output/

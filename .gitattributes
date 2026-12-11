@@ -1,0 +1,4 @@
+# Keep data byte-exact so recorded SHA-256 checksums match on every platform.
+*.json -text
+*.csv -text
+*.png binary
