@@ -8,7 +8,7 @@ The study asks how much a country's median round-trip time (RTT) from RIPE Atlas
 
 - **Prespecified decision: NO-GO.** All five countries pass the coverage rules; only Germany shows a material and robust median shift (−5.0 ms, −46%). India, Brazil and South Africa are too imprecise to detect or exclude a 10% change.
 - **Pitfall:** most probes reach K-root and F-root through very different catchments, so a per-probe median pooled over both services describes neither.
-- **Exploratory, user weighting:** weighting ASes by APNIC user estimates raises the German and US medians for both services, while equal AS weighting lowers them. Balancing ASes is not a step towards users there. User-weighted figures for India, Brazil and South Africa rest on too few networks to use.
+- **Exploratory, user weighting:** weighting ASes by APNIC user estimates gives higher German and US medians than probe weighting, while equal AS weighting gives lower ones. For F-root the intervals exclude zero in both countries; for K-root in the US the result is inconclusive. User-weighted figures for India, Brazil and South Africa rest on too few networks to use.
 - **Exploratory:** per-service shifts and site identification (CHAOS `hostname.bind`) separate catchment from access-network effects.
 - **Anchor panel:** Atlas anchoring measurements barely overlap an ordinary-probe cohort (3 of 300 probes), so it fails coverage.
 
@@ -24,6 +24,7 @@ Full numbers: [`output/root/RESULTS_MEMO.md`](output/root/RESULTS_MEMO.md).
 | `secondary_sites.py` | Exploratory (post hoc) anycast site identification from Atlas built-in measurements 10301 and 10304. |
 | `robustness.py` | Exploratory (post hoc) user weighting, network type, alternative estimators, interval coverage and sample-cap checks. |
 | `ROBUSTNESS_PLAN.md` | What those checks are, written before they were run, with a dated addendum for checks added afterwards. |
+| `data/` | Inputs for `robustness.py`: APNIC per-AS user estimates dated 1 December 2025, the probe frame (probe ID, country, ASN) and source-address change counts. |
 | `figures.py` | Paper figures. |
 | `test_pipeline.py`, `test_robustness.py` | Offline synthetic regression tests (11 and 6). |
 | `work/2025-12-01/{root,anchor}/dataset.json` | Processed, validated per-cell RTTs: country, probe ID, ASN, measurement ID, window start, cell RTT (ms), plus cohort, frame sizes and audit counters. |
@@ -47,6 +48,7 @@ Re-run the analyses from the included datasets (no network access needed):
 python analyze.py work/2025-12-01/root/dataset.json output/root
 python secondary_per_target.py work/2025-12-01/root/dataset.json output/root/per_target
 python analyze.py work/2025-12-01/anchor/dataset.json output/anchor
+python robustness.py work/2025-12-01/root/dataset.json output/root/robustness
 python figures.py
 ```
 
@@ -57,10 +59,12 @@ python acquire.py --start 2025-12-01 --panel root
 python acquire.py --start 2025-12-01 --panel anchor --discover
 python acquire.py --start 2025-12-01 --panel anchor
 python secondary_sites.py work/2025-12-01/root/dataset.json output/root/sites
-python robustness.py work/2025-12-01/root/dataset.json output/root/robustness
+python robustness.py work/2025-12-01/root/dataset.json output/root/robustness --prepare
 ```
 
-`secondary_sites.py` and `robustness.py` download into the same cache (DNS results, probe archives, ping results and APNIC estimates), so they need network access. `robustness.py` also needs stats.labs.apnic.net.
+`secondary_sites.py` and `robustness.py --prepare` download into the same cache, so they need network access; `--prepare` also needs stats.labs.apnic.net.
+
+The AS-balanced intervals in `output/root/robustness/shifts.csv` use a separate bootstrap draw stream and differ slightly from `output/root/per_target/`. The paper's Table 1 uses `per_target/`.
 
 ## Data sources
 
@@ -68,7 +72,7 @@ RIPE Atlas built-in measurements 1001 and 1004 (IPv4 ping to K-root and F-root) 
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Processed data and outputs: CC BY 4.0.
+Code: MIT (see `LICENSE`). Processed data and outputs: CC BY 4.0. The files `data/apnic_*.json` are (C) APNIC Pty/Ltd, re-use with attribution permitted.
 
 ## Citation
 

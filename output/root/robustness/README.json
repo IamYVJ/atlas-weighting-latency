@@ -4,11 +4,5 @@
   "reps": 1500,
   "seed": 4729,
   "outer": 1000,
-  "inner": 1000,
-  "source_stability": {
-    "probe_days": 1907,
-    "probe_days_with_change": 160,
-    "probes": 279,
-    "probes_with_change_in_week": 57
-  }
+  "inner": 1000
 }

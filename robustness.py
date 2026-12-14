@@ -3,6 +3,9 @@
 User weighting, network type, interval-based materiality, continuous
 estimators, bootstrap coverage, relaxed completeness, interception, sample
 cap and source-address stability. The prespecified result is not changed.
+
+The analysis runs offline from the dataset and the files in data/. Use
+--prepare to rebuild those files, which needs network access or the raw cache.
 """
 import argparse
 import csv
@@ -21,9 +24,9 @@ ACCESS, ACCESS_LOW = 0.1, 0.01  # percent of the country's estimated users
 INTERCEPTED = {62590, 61480}
 
 
-def users(cache, country):
+def users(inputs, country):
     """{asn: percent of the country's estimated users}"""
-    payload = cache.get(APNIC.format(country))
+    payload = json.loads((inputs / f"apnic_{country}.json").read_bytes())
     if payload["Date"] != "01/12/2025":
         raise ValueError(f"APNIC returned {payload['Date']}")
     return {r["AS"]: float(r["Percent of CC Pop"]) for r in payload["Data"] if r["CC"] == country}
@@ -138,25 +141,35 @@ def source_changes(cache, data, archives):
     per_probe = defaultdict(set)
     for (p, _), s in seen.items():
         per_probe[p] |= s
-    return dict(probe_days=len(seen), probe_days_with_change=sum(len(s) > 1 for s in seen.values()),
+    return dict(distinct_probe_source_days=sum(map(len, seen.values())), probe_days=len(seen), probe_days_with_change=sum(len(s) > 1 for s in seen.values()),
                 probes=len(per_probe), probes_with_change_in_week=sum(len(s) > 1 for s in per_probe.values()))
 
 
-def run(data, cache, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
+def prepare(data, cache, inputs):
+    """Save APNIC estimates, the probe frame (ID, country, ASN) and source stability."""
+    inputs.mkdir(parents=True, exist_ok=True)
+    for c in COUNTRIES:
+        save(inputs / f"apnic_{c}.json", cache.get(APNIC.format(c)))
+    archives = [{p["id"]: p for p in cache.get(ARCHIVE + d.strftime("%Y/%m/%Y%m%d.json.bz2"))["objects"]}
+                for d in dates(data["start"])]
+    full = cohort(archives[0], None)
+    save(inputs / "frame.json", {c: {str(p): archives[0][p]["asn_v4"] for p in full[c]} for c in COUNTRIES})
+    save(inputs / "source_stability.json", source_changes(cache, data, archives))
+
+
+def run(data, inputs, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
     out.mkdir(parents=True, exist_ok=True)
     cells, asn = defaultdict(lambda: defaultdict(list)), {}
     for c, p, a, mid, ts, v in data["cells"]:
         cells[c, p][mid].append(v)
         asn[c, p] = a
-    archives = [{p["id"]: p for p in cache.get(ARCHIVE + d.strftime("%Y/%m/%Y%m%d.json.bz2"))["objects"]}
-                for d in dates(data["start"])]
-    full = cohort(archives[0], None)
+    frame = {c: {int(p): a for p, a in v.items()} for c, v in json.loads((inputs / "frame.json").read_bytes()).items()}
     shifts, types, cover, caps, frankfurt, loo = [], [], [], [], [], []
     for i, c in enumerate(COUNTRIES):
-        u = users(cache, c)
+        u = users(inputs, c)
         complete = [p for p in data["selected"][c] if all(len(cells[c, p][m]) == 28 for m in TARGETS)]
-        for name, ids in (("frame", full[c]), ("selected", data["selected"][c]), ("complete", complete)):
-            caps.append(dict(country=c, set=name, **concentration([archives[0][p]["asn_v4"] for p in ids])))
+        for name, ids in (("frame", frame[c]), ("selected", data["selected"][c]), ("complete", complete)):
+            caps.append(dict(country=c, set=name, **concentration([frame[c][p] for p in ids])))
         for mid, svc in TARGETS.items():
             def panel(ids):
                 return Panel([np.median(cells[c, p][mid]) for p in ids], [asn[c, p] for p in ids], u)
@@ -196,14 +209,15 @@ def run(data, cache, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
                 t, hit, zero = coverage(base, outer, inner, seed + i, scheme)
                 cover.append(dict(country=c, service=svc, scheme=scheme, known_shift=t, coverage=hit, contains_zero=zero))
             if c == "DE":
-                fra = [p for p in complete if sites.get((p, mid), "").split("/")[0] in ("de-fra", "fra")]
-                for label, test in (("access", True), ("other", False)):
-                    for multi in (True, False):
-                        v = [np.median(cells[c, p][mid]) for p in fra
-                             if (u.get(asn[c, p], 0) >= ACCESS) is test
-                             and bool(base.n[list(base.asn).index(asn[c, p])] > 1) is multi]
-                        frankfurt.append(dict(service=svc, type=label, multi_probe_as=multi, probes=len(v),
-                                              median=float(np.median(v)) if v else None))
+                for site in (("de-fra",) if svc == "K" else ("fra/cf", "fra/isc")):
+                    at = [p for p in complete if sites.get((p, mid)) == site]
+                    for label, test in (("access", True), ("other", False)):
+                        for multi in (True, False):
+                            v = [np.median(cells[c, p][mid]) for p in at
+                                 if (u.get(asn[c, p], 0) >= ACCESS) is test
+                                 and bool(base.n[list(base.asn).index(asn[c, p])] > 1) is multi]
+                            frankfurt.append(dict(service=svc, site=site, type=label, multi_probe_as=multi,
+                                                  probes=len(v), median=float(np.median(v)) if v else None))
     for name, rows in (("shifts", shifts), ("network_type", types), ("bootstrap_coverage", cover),
                        ("concentration", caps), ("frankfurt", frankfurt),
                        ("user_leave_one_as_out", loo)):
@@ -212,7 +226,7 @@ def run(data, cache, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
             w.writeheader()
             w.writerows(rows)
     save(out / "README.json", dict(status="EXPLORATORY (post hoc)", plan="ROBUSTNESS_PLAN.md", reps=reps, seed=seed,
-                                   outer=outer, inner=inner, source_stability=source_changes(cache, data, archives)))
+                                   outer=outer, inner=inner))
     return shifts, types, cover, caps
 
 
@@ -221,8 +235,13 @@ if __name__ == "__main__":
     ap.add_argument("dataset", type=Path)
     ap.add_argument("output", type=Path)
     ap.add_argument("--sites", type=Path, default=Path("output/root/sites/probe_sites.csv"))
+    ap.add_argument("--inputs", type=Path, default=Path("data"))
+    ap.add_argument("--prepare", action="store_true", help="rebuild the files in --inputs first")
     ap.add_argument("--work", type=Path, default=Path("work"))
     args = ap.parse_args()
+    data = json.loads(args.dataset.read_bytes())
+    if args.prepare:
+        prepare(data, Cache(args.work / "cache"), args.inputs)
     with args.sites.open() as fh:
         sites = {(int(r["probe"]), int(r["target"])): r["modal_site"] for r in csv.DictReader(fh)}
-    run(json.loads(args.dataset.read_bytes()), Cache(args.work / "cache"), sites, args.output)
+    run(data, args.inputs, sites, args.output)
