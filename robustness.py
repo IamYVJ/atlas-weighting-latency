@@ -76,32 +76,36 @@ def geometric(x, w):
     return np.exp((w * np.log(x)).sum(axis=1) / w.sum(axis=1))
 
 
-def shift(panel, scheme, reps, seed, stat=median):
-    """Point and interval for scheme minus probe weighting."""
+def shift(panel, scheme, reps, seed, stat=median, reference="probe"):
+    """Point and interval for scheme minus the reference weighting."""
     one = np.ones((1, len(panel.x)), dtype=int)
-    base = stat(panel.x, panel.weights(one, "probe"))[0]
+    base = stat(panel.x, panel.weights(one, reference))[0]
     alt = stat(panel.x, panel.weights(one, scheme))[0]
     c = panel.counts(reps, np.random.default_rng(seed))
     w = panel.weights(c, scheme)
     ok = w.sum(axis=1) > 0
-    d = stat(panel.x, w[ok]) - stat(panel.x, panel.weights(c[ok], "probe"))
+    d = stat(panel.x, w[ok]) - stat(panel.x, panel.weights(c[ok], reference))
     lo, hi = np.percentile(d, [2.5, 97.5])
-    return dict(probe_ms=base, alt_ms=alt, delta=alt - base, low=lo, high=hi, pct=100 * (alt - base) / base)
+    return dict(reference_ms=base, alt_ms=alt, delta=alt - base, low=lo, high=hi, pct=100 * (alt - base) / base)
 
 
-def coverage(panel, outer, inner, seed):
+def coverage(panel, outer, inner, seed, scheme="as"):
     """Share of nominal 95% intervals containing the known shift of a pseudo-population."""
     rng = np.random.default_rng(seed)
     one = np.ones((1, len(panel.x)), dtype=int)
-    truth = (median(panel.x, panel.weights(one, "as")) - median(panel.x, panel.weights(one, "probe")))[0]
+    truth = (median(panel.x, panel.weights(one, scheme)) - median(panel.x, panel.weights(one, "probe")))[0]
     members = [panel.x[panel.g == i] for i in range(len(panel.n))]
     hit = zero = 0
     for _ in range(outer):
         pick = rng.integers(len(members), size=len(members))
+        if scheme == "user" and not panel.u[pick].any():
+            continue
         sample = Panel(np.concatenate([members[i] for i in pick]),
-                       np.concatenate([np.full(len(members[i]), j) for j, i in enumerate(pick)]))
+                       np.concatenate([np.full(len(members[i]), j) for j, i in enumerate(pick)]),
+                       {j: panel.u[i] for j, i in enumerate(pick)})
         c = sample.counts(inner, rng)
-        d = median(sample.x, sample.weights(c, "as")) - median(sample.x, sample.weights(c, "probe"))
+        c = c[sample.weights(c, scheme).sum(axis=1) > 0]
+        d = median(sample.x, sample.weights(c, scheme)) - median(sample.x, sample.weights(c, "probe"))
         lo, hi = np.percentile(d, [2.5, 97.5])
         hit += lo <= truth <= hi
         zero += lo <= 0 <= hi
@@ -147,7 +151,7 @@ def run(data, cache, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
     archives = [{p["id"]: p for p in cache.get(ARCHIVE + d.strftime("%Y/%m/%Y%m%d.json.bz2"))["objects"]}
                 for d in dates(data["start"])]
     full = cohort(archives[0], None)
-    shifts, types, cover, caps, frankfurt = [], [], [], [], []
+    shifts, types, cover, caps, frankfurt, loo = [], [], [], [], [], []
     for i, c in enumerate(COUNTRIES):
         u = users(cache, c)
         complete = [p for p in data["selected"][c] if all(len(cells[c, p][m]) == 28 for m in TARGETS)]
@@ -157,13 +161,20 @@ def run(data, cache, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
             def panel(ids):
                 return Panel([np.median(cells[c, p][mid]) for p in ids], [asn[c, p] for p in ids], u)
 
-            def add(check, ids, scheme="as", stat=median):
+            def add(check, ids, scheme="as", stat=median, reference="probe"):
                 q = panel(ids)
                 shifts.append(dict(check=check, country=c, service=svc, probes=len(ids), ases=len(q.n),
-                                   **shift(q, scheme, reps, seed + i, stat)))
+                                   **shift(q, scheme, reps, seed + i, stat, reference)))
             base = panel(complete)
             add("as_balanced", complete)
             add("user_weighted", complete, "user")
+            add("user_minus_as", complete, "user", reference="as")
+            add("user_interpolated", complete, "user", interpolated)
+            for a in base.asn[base.u > 0]:
+                q = panel([p for p in complete if asn[c, p] != a])
+                r = shift(q, "user", 1, 0)
+                loo.append(dict(country=c, service=svc, omitted_as=int(a), user_pct=u[int(a)],
+                                probe_ms=r["reference_ms"], user_ms=r["alt_ms"], delta=r["delta"]))
             add("interpolated", complete, stat=interpolated)
             add("geometric_mean", complete, stat=geometric)
             add("complete_26_of_28", [p for p in data["selected"][c] if len(cells[c, p][mid]) >= 26])
@@ -181,19 +192,21 @@ def run(data, cache, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
                                   other_median=float(np.median([np.median(cells[c, p][mid]) for p in oth])),
                                   user_coverage_pct=sum(u.get(a, 0) for a in ases),
                                   probes_without_apnic=sum(asn[c, p] not in u for p in complete)))
-            t, hit, zero = coverage(base, outer, inner, seed + i)
-            cover.append(dict(country=c, service=svc, known_shift=t, coverage=hit, contains_zero=zero))
+            for scheme in ("as", "user"):
+                t, hit, zero = coverage(base, outer, inner, seed + i, scheme)
+                cover.append(dict(country=c, service=svc, scheme=scheme, known_shift=t, coverage=hit, contains_zero=zero))
             if c == "DE":
                 fra = [p for p in complete if sites.get((p, mid), "").split("/")[0] in ("de-fra", "fra")]
                 for label, test in (("access", True), ("other", False)):
                     for multi in (True, False):
                         v = [np.median(cells[c, p][mid]) for p in fra
                              if (u.get(asn[c, p], 0) >= ACCESS) is test
-                             and (base.n[list(base.asn).index(asn[c, p])] > 1) is multi]
+                             and bool(base.n[list(base.asn).index(asn[c, p])] > 1) is multi]
                         frankfurt.append(dict(service=svc, type=label, multi_probe_as=multi, probes=len(v),
                                               median=float(np.median(v)) if v else None))
     for name, rows in (("shifts", shifts), ("network_type", types), ("bootstrap_coverage", cover),
-                       ("concentration", caps), ("frankfurt", frankfurt)):
+                       ("concentration", caps), ("frankfurt", frankfurt),
+                       ("user_leave_one_as_out", loo)):
         with (out / f"{name}.csv").open("w", newline="") as fh:
             w = csv.DictWriter(fh, list(rows[0]))
             w.writeheader()

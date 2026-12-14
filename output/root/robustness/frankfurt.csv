@@ -1,9 +1,9 @@
 service,type,multi_probe_as,probes,median
-K,access,True,0,
-K,access,False,0,
+K,access,True,8,12.050485875
+K,access,False,1,10.251309
 K,other,True,0,
-K,other,False,0,
-F,access,True,0,
-F,access,False,0,
+K,other,False,8,1.5501227499999999
+F,access,True,17,11.81822925
+F,access,False,1,3.736794
 F,other,True,0,
-F,other,False,0,
+F,other,False,10,1.73231425

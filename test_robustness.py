@@ -22,7 +22,7 @@ class RobustnessTests(unittest.TestCase):
         x, g = rng.lognormal(2, 1, 60), rng.integers(0, 20, 60)
         point = statistics_for(x, g, 2, 1)[0]
         got = shift(Panel(x, g), "as", 20, 1)
-        self.assertEqual((got["probe_ms"], got["alt_ms"]), (point[0, 0], point[1, 0]))
+        self.assertEqual((got["reference_ms"], got["alt_ms"]), (point[0, 0], point[1, 0]))
 
     def test_unlisted_as_gets_zero_user_weight(self):
         q = Panel([1, 5, 9], [1, 2, 3], {1: 50})
