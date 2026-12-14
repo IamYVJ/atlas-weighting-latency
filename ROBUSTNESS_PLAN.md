@@ -13,3 +13,14 @@ Data: the existing root panel, per service (K-root 1001, F-root 1004). Probe sum
 7. **Interception.** Drop the two South African probes whose DNS answers came from a local cache (62590, 61480).
 8. **Sample cap.** Compare AS concentration (HHI, top-AS share, share of probes in single-probe ASes) and the total-variation distance between probe and AS-balanced weights in the full frame, the 60 selected probes and the complete probes.
 9. **Source stability.** Count how often a cohort probe's public source address changes within a day, to judge whether a larger run could validate each address once per day.
+
+## Addendum, 14 December 2026, after seeing the results of items 1-9
+
+User weighting moved the German and US medians up while AS balancing moved them down. These checks were added because of that result:
+
+10. Bootstrap coverage (as item 5) for the user-weighted shift.
+11. User-weighted shift after leaving out each AS in turn, to see whether one large ISP drives it.
+12. User-weighted minus AS-balanced p50, with paired intervals.
+13. Interpolated-median version of the user-weighted shift.
+
+The Frankfurt table in item 2 was empty on the first run because of a comparison bug in `robustness.py` (a NumPy boolean tested with `is`). It was fixed and rerun.

@@ -1,0 +1,9 @@
+service,type,multi_probe_as,probes,median
+K,access,True,0,
+K,access,False,0,
+K,other,True,0,
+K,other,False,0,
+F,access,True,0,
+F,access,False,0,
+F,other,True,0,
+F,other,False,0,

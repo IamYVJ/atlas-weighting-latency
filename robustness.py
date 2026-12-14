@@ -1,0 +1,215 @@
+"""EXPLORATORY robustness checks listed in ROBUSTNESS_PLAN.md.
+
+User weighting, network type, interval-based materiality, continuous
+estimators, bootstrap coverage, relaxed completeness, interception, sample
+cap and source-address stability. The prespecified result is not changed.
+"""
+import argparse
+import csv
+import json
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import numpy as np
+
+from acquire import (API, ARCHIVE, COUNTRIES, HOURS, ROOTS, WINDOW, Cache, cohort, dates,
+                     midnight, ping_cell, save)
+
+APNIC = "https://stats.labs.apnic.net/cgi-bin/aspop?c={}&d=01/12/2025&f=j"
+TARGETS = {1001: "K", 1004: "F"}
+ACCESS, ACCESS_LOW = 0.1, 0.01  # percent of the country's estimated users
+INTERCEPTED = {62590, 61480}
+
+
+def users(cache, country):
+    """{asn: percent of the country's estimated users}"""
+    payload = cache.get(APNIC.format(country))
+    if payload["Date"] != "01/12/2025":
+        raise ValueError(f"APNIC returned {payload['Date']}")
+    return {r["AS"]: float(r["Percent of CC Pop"]) for r in payload["Data"] if r["CC"] == country}
+
+
+class Panel:
+    """Probe summaries sorted by value, with AS groups and per-AS user weight."""
+
+    def __init__(self, values, labels, user=None):
+        order = np.argsort(values, kind="stable")
+        self.x = np.asarray(values, float)[order]
+        self.asn, self.g = np.unique(np.asarray(labels)[order], return_inverse=True)
+        self.n = np.bincount(self.g)
+        self.u = np.array([(user or {}).get(int(a), 0.0) for a in self.asn])
+
+    def counts(self, reps, rng):
+        """Two-stage resampling: ASes, then probes within each drawn AS."""
+        a = len(self.n)
+        copies = rng.multinomial(a, np.ones(a) / a, size=reps)
+        out = copies[:, self.g].copy()
+        for i in np.flatnonzero(self.n > 1):
+            idx = np.flatnonzero(self.g == i)
+            out[:, idx] = rng.multinomial(copies[:, i] * self.n[i], np.ones(self.n[i]) / self.n[i])
+        return out
+
+    def weights(self, counts, scheme):
+        if scheme == "probe":
+            return counts.astype(float)
+        per_as = counts / self.n[self.g]
+        return per_as if scheme == "as" else per_as * self.u[self.g]
+
+
+def median(x, w):
+    """Weighted inverse-CDF median per row, as in analyze.estimates."""
+    cdf = np.cumsum(w, axis=1)
+    return x[np.argmax(cdf >= 0.5 * cdf[:, -1:] - 1e-12, axis=1)]
+
+
+def interpolated(x, w):
+    """Weighted median with linear interpolation between weight midpoints."""
+    out = []
+    for row in w:
+        k = row > 0
+        mid = np.cumsum(row[k]) - row[k] / 2
+        out.append(np.interp(0.5 * row.sum(), mid, x[k]))
+    return np.array(out)
+
+
+def geometric(x, w):
+    return np.exp((w * np.log(x)).sum(axis=1) / w.sum(axis=1))
+
+
+def shift(panel, scheme, reps, seed, stat=median):
+    """Point and interval for scheme minus probe weighting."""
+    one = np.ones((1, len(panel.x)), dtype=int)
+    base = stat(panel.x, panel.weights(one, "probe"))[0]
+    alt = stat(panel.x, panel.weights(one, scheme))[0]
+    c = panel.counts(reps, np.random.default_rng(seed))
+    w = panel.weights(c, scheme)
+    ok = w.sum(axis=1) > 0
+    d = stat(panel.x, w[ok]) - stat(panel.x, panel.weights(c[ok], "probe"))
+    lo, hi = np.percentile(d, [2.5, 97.5])
+    return dict(probe_ms=base, alt_ms=alt, delta=alt - base, low=lo, high=hi, pct=100 * (alt - base) / base)
+
+
+def coverage(panel, outer, inner, seed):
+    """Share of nominal 95% intervals containing the known shift of a pseudo-population."""
+    rng = np.random.default_rng(seed)
+    one = np.ones((1, len(panel.x)), dtype=int)
+    truth = (median(panel.x, panel.weights(one, "as")) - median(panel.x, panel.weights(one, "probe")))[0]
+    members = [panel.x[panel.g == i] for i in range(len(panel.n))]
+    hit = zero = 0
+    for _ in range(outer):
+        pick = rng.integers(len(members), size=len(members))
+        sample = Panel(np.concatenate([members[i] for i in pick]),
+                       np.concatenate([np.full(len(members[i]), j) for j, i in enumerate(pick)]))
+        c = sample.counts(inner, rng)
+        d = median(sample.x, sample.weights(c, "as")) - median(sample.x, sample.weights(c, "probe"))
+        lo, hi = np.percentile(d, [2.5, 97.5])
+        hit += lo <= truth <= hi
+        zero += lo <= 0 <= hi
+    return truth, hit / outer, zero / outer
+
+
+def concentration(asns):
+    n = np.array(list(Counter(asns).values()))
+    p = n / n.sum()
+    return dict(probes=int(n.sum()), ases=len(n), hhi=float((p ** 2).sum()), top=float(p.max()),
+                single_probe_share=float((n == 1).sum() / n.sum()), single_as_share=float((n == 1).mean()),
+                tv=float(0.5 * np.abs(p - 1 / len(n)).sum()))
+
+
+def source_changes(cache, data, archives):
+    """Distinct public result sources per probe-day, replaying cached ping results."""
+    seen = defaultdict(set)
+    for c, probes in data["selected"].items():
+        for i, d in enumerate(dates(data["start"])):
+            eligible = {p: 1 for p in probes
+                        if (q := archives[i].get(p, {})).get("country_code") == c
+                        and q.get("asn_v4") == archives[0][p]["asn_v4"] and q.get("is_anchor") is False}
+            for h in HOURS:
+                ts = midnight(d) + h * 3600
+                for mid, ip in ROOTS.items():
+                    recs = cache.get(f"{API}measurements/{mid}/results/", start=ts, stop=ts + WINDOW,
+                                     probe_ids=",".join(map(str, eligible)))
+                    for p, bursts in ping_cell(recs, eligible, mid, ip, ts)[0].items():
+                        seen[p, i].update(b[0] for b in bursts)
+    per_probe = defaultdict(set)
+    for (p, _), s in seen.items():
+        per_probe[p] |= s
+    return dict(probe_days=len(seen), probe_days_with_change=sum(len(s) > 1 for s in seen.values()),
+                probes=len(per_probe), probes_with_change_in_week=sum(len(s) > 1 for s in per_probe.values()))
+
+
+def run(data, cache, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
+    out.mkdir(parents=True, exist_ok=True)
+    cells, asn = defaultdict(lambda: defaultdict(list)), {}
+    for c, p, a, mid, ts, v in data["cells"]:
+        cells[c, p][mid].append(v)
+        asn[c, p] = a
+    archives = [{p["id"]: p for p in cache.get(ARCHIVE + d.strftime("%Y/%m/%Y%m%d.json.bz2"))["objects"]}
+                for d in dates(data["start"])]
+    full = cohort(archives[0], None)
+    shifts, types, cover, caps, frankfurt = [], [], [], [], []
+    for i, c in enumerate(COUNTRIES):
+        u = users(cache, c)
+        complete = [p for p in data["selected"][c] if all(len(cells[c, p][m]) == 28 for m in TARGETS)]
+        for name, ids in (("frame", full[c]), ("selected", data["selected"][c]), ("complete", complete)):
+            caps.append(dict(country=c, set=name, **concentration([archives[0][p]["asn_v4"] for p in ids])))
+        for mid, svc in TARGETS.items():
+            def panel(ids):
+                return Panel([np.median(cells[c, p][mid]) for p in ids], [asn[c, p] for p in ids], u)
+
+            def add(check, ids, scheme="as", stat=median):
+                q = panel(ids)
+                shifts.append(dict(check=check, country=c, service=svc, probes=len(ids), ases=len(q.n),
+                                   **shift(q, scheme, reps, seed + i, stat)))
+            base = panel(complete)
+            add("as_balanced", complete)
+            add("user_weighted", complete, "user")
+            add("interpolated", complete, stat=interpolated)
+            add("geometric_mean", complete, stat=geometric)
+            add("complete_26_of_28", [p for p in data["selected"][c] if len(cells[c, p][mid]) >= 26])
+            if c == "ZA":
+                add("without_intercepted", [p for p in complete if p not in INTERCEPTED])
+            for cut in (ACCESS, ACCESS_LOW):
+                acc = [p for p in complete if u.get(asn[c, p], 0) >= cut]
+                oth = [p for p in complete if u.get(asn[c, p], 0) < cut]
+                add(f"access_only_{cut}", acc)
+                ases = {asn[c, p] for p in complete}
+                types.append(dict(country=c, service=svc, threshold_pct=cut, access_probes=len(acc),
+                                  other_probes=len(oth), access_probe_weight=len(acc) / len(complete),
+                                  access_as_weight=len({asn[c, p] for p in acc}) / len(ases),
+                                  access_median=float(np.median([np.median(cells[c, p][mid]) for p in acc])),
+                                  other_median=float(np.median([np.median(cells[c, p][mid]) for p in oth])),
+                                  user_coverage_pct=sum(u.get(a, 0) for a in ases),
+                                  probes_without_apnic=sum(asn[c, p] not in u for p in complete)))
+            t, hit, zero = coverage(base, outer, inner, seed + i)
+            cover.append(dict(country=c, service=svc, known_shift=t, coverage=hit, contains_zero=zero))
+            if c == "DE":
+                fra = [p for p in complete if sites.get((p, mid), "").split("/")[0] in ("de-fra", "fra")]
+                for label, test in (("access", True), ("other", False)):
+                    for multi in (True, False):
+                        v = [np.median(cells[c, p][mid]) for p in fra
+                             if (u.get(asn[c, p], 0) >= ACCESS) is test
+                             and (base.n[list(base.asn).index(asn[c, p])] > 1) is multi]
+                        frankfurt.append(dict(service=svc, type=label, multi_probe_as=multi, probes=len(v),
+                                              median=float(np.median(v)) if v else None))
+    for name, rows in (("shifts", shifts), ("network_type", types), ("bootstrap_coverage", cover),
+                       ("concentration", caps), ("frankfurt", frankfurt)):
+        with (out / f"{name}.csv").open("w", newline="") as fh:
+            w = csv.DictWriter(fh, list(rows[0]))
+            w.writeheader()
+            w.writerows(rows)
+    save(out / "README.json", dict(status="EXPLORATORY (post hoc)", plan="ROBUSTNESS_PLAN.md", reps=reps, seed=seed,
+                                   outer=outer, inner=inner, source_stability=source_changes(cache, data, archives)))
+    return shifts, types, cover, caps
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("dataset", type=Path)
+    ap.add_argument("output", type=Path)
+    ap.add_argument("--sites", type=Path, default=Path("output/root/sites/probe_sites.csv"))
+    ap.add_argument("--work", type=Path, default=Path("work"))
+    args = ap.parse_args()
+    with args.sites.open() as fh:
+        sites = {(int(r["probe"]), int(r["target"])): r["modal_site"] for r in csv.DictReader(fh)}
+    run(json.loads(args.dataset.read_bytes()), Cache(args.work / "cache"), sites, args.output)
