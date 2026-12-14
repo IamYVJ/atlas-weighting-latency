@@ -116,3 +116,15 @@ Two causes:
 2. The screen checks the destination against **current** registry metadata. The Norway anchor's address in December 2025 (87.238.48.243) differs from today's registry entry (87.238.48.84), so all its results were excluded. Even with a historical address check, cause 1 would leave coverage near zero.
 
 The per-target script produced empty tables (no eligible country), as expected.
+
+---
+
+# Robustness checks (post hoc, 14 December 2026)
+
+Plan: `ROBUSTNESS_PLAN.md`. Tables: `output/root/robustness/`. The NO-GO does not change.
+
+- **User weighting (APNIC, 1 Dec 2025).** Raises DE and US medians for both services; AS balancing lowers them. User minus probe, F-root: DE +5.33 [0.52, 10.39], US +8.12 [1.61, 14.86]. User minus AS-balanced: DE K +10.15 [1.52, 18.91], DE F +7.38 [2.00, 12.79], US F +10.30 [3.04, 15.18]. Signs hold with any one AS left out. IN, BR and ZA are unusable: weights amount to 2.4-3.9 ASes, and BR and ZA cover 29% and 35% of users.
+- **Network type.** Access ASes (at least 0.1% of users) hold 60% of DE probes but 28% of DE ASes (US 67% and 46%) and are slower.
+- **Interval coverage.** 88-100% for the AS-balanced shift, 78-99% for the user-weighted one (worst in ZA).
+- **Sample cap.** Probe-to-AS weight distance: DE 0.61 in the full frame against 0.37 among complete probes; US 0.54 against 0.32.
+- **Correction.** The earlier statement that the cap understates AS concentration in DE and US was wrong: HHI is lower in both full frames.

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "Whose Latency? Probe- versus Network-Weighted Country Estimates on RIPE Atlas: code and data"
+title: "Whose Latency? Probe-, Network- and User-Weighted Country Estimates on RIPE Atlas: code and data"
 authors:
   - family-names: Jain
     given-names: Varidhi
