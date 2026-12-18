@@ -1,0 +1,14 @@
+{
+  "cells": 15005,
+  "agree_on_valid": 14774,
+  "agreement": 0.9846051316227924,
+  "ripestat_valid": 14694,
+  "pfx2as_valid": 14925,
+  "pairs": {
+    "ripestat=ambiguous_origin | pfx2as=ambiguous_origin": 56,
+    "ripestat=ambiguous_origin | pfx2as=valid": 56,
+    "ripestat=asn_mismatch | pfx2as=asn_mismatch": 24,
+    "ripestat=no_route | pfx2as=valid": 175,
+    "ripestat=valid | pfx2as=valid": 14694
+  }
+}

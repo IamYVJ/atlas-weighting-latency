@@ -1,0 +1,4968 @@
+{
+  "copyright": "(C) APNIC Pty/Ltd. Re-use with attribution permitted",
+  "description": "Estimates of user population per AS",
+  "Date": "01/11/2025",
+  "Window": "60 Days",
+  "Data": [
+    {
+      "rank": 1,
+      "AS": 37457,
+      "Description": "Telkom SA Ltd. - Telkom SA Ltd.",
+      "CC": "ZA",
+      "Users": 5068287,
+      "Percent of CC Pop": 14.2,
+      "Percent of Internet": 0.1215,
+      "Samples": 1561524
+    },
+    {
+      "rank": 2,
+      "AS": 29975,
+      "Description": "Vodacom - Vodacom",
+      "CC": "ZA",
+      "Users": 3945618,
+      "Percent of CC Pop": 11.05,
+      "Percent of Internet": 0.0946,
+      "Samples": 1216828
+    },
+    {
+      "rank": 3,
+      "AS": 12091,
+      "Description": "MTN SA - MTN SA",
+      "CC": "ZA",
+      "Users": 3814363,
+      "Percent of CC Pop": 10.68,
+      "Percent of Internet": 0.0914,
+      "Samples": 1175831
+    },
+    {
+      "rank": 4,
+      "AS": 20011,
+      "Description": "Dimension Data - Dimension Data",
+      "CC": "ZA",
+      "Users": 2793085,
+      "Percent of CC Pop": 7.82,
+      "Percent of Internet": 0.0669,
+      "Samples": 860509
+    },
+    {
+      "rank": 5,
+      "AS": 37105,
+      "Description": "RAIN GROUP HOLDINGS (PTY) LTD - RAIN GROUP HOLDINGS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 2781694,
+      "Percent of CC Pop": 7.79,
+      "Percent of Internet": 0.0667,
+      "Samples": 857285
+    },
+    {
+      "rank": 6,
+      "AS": 37611,
+      "Description": "AFRIHOST SP (PTY) LTD - AFRIHOST SP (PTY) LTD",
+      "CC": "ZA",
+      "Users": 2358658,
+      "Percent of CC Pop": 6.61,
+      "Percent of Internet": 0.0565,
+      "Samples": 725946
+    },
+    {
+      "rank": 7,
+      "AS": 11845,
+      "Description": "Vox Telecom Ltd - Vox Telecom Ltd",
+      "CC": "ZA",
+      "Users": 1679897,
+      "Percent of CC Pop": 4.71,
+      "Percent of Internet": 0.0403,
+      "Samples": 516767
+    },
+    {
+      "rank": 8,
+      "AS": 328471,
+      "Description": "HERO TELECOMS (PTY) LTD - HERO TELECOMS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1597014,
+      "Percent of CC Pop": 4.47,
+      "Percent of Internet": 0.0383,
+      "Samples": 492233
+    },
+    {
+      "rank": 9,
+      "AS": 37168,
+      "Description": "Cell C (Pty) Ltd - Cell C (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1328733,
+      "Percent of CC Pop": 3.72,
+      "Percent of Internet": 0.0318,
+      "Samples": 409993
+    },
+    {
+      "rank": 10,
+      "AS": 36994,
+      "Description": "Vodacom - Vodacom",
+      "CC": "ZA",
+      "Users": 1260739,
+      "Percent of CC Pop": 3.53,
+      "Percent of Internet": 0.0302,
+      "Samples": 387757
+    },
+    {
+      "rank": 11,
+      "AS": 5713,
+      "Description": "Telkom SA Ltd. - Telkom SA Ltd.",
+      "CC": "ZA",
+      "Users": 896208,
+      "Percent of CC Pop": 2.51,
+      "Percent of Internet": 0.0215,
+      "Samples": 275281
+    },
+    {
+      "rank": 12,
+      "AS": 37049,
+      "Description": "SADV (Pty) Ltd - SADV (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 573245,
+      "Percent of CC Pop": 1.61,
+      "Percent of Internet": 0.0137,
+      "Samples": 176271
+    },
+    {
+      "rank": 13,
+      "AS": 327782,
+      "Description": "Metro Fibre Networx (Pty) Ltd - Metro Fibre Networx (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 502930,
+      "Percent of CC Pop": 1.41,
+      "Percent of Internet": 0.0121,
+      "Samples": 154634
+    },
+    {
+      "rank": 14,
+      "AS": 16637,
+      "Description": "MTN SA - MTN SA",
+      "CC": "ZA",
+      "Users": 371502,
+      "Percent of CC Pop": 1.04,
+      "Percent of Internet": 0.0089,
+      "Samples": 113890
+    },
+    {
+      "rank": 15,
+      "AS": 328961,
+      "Description": "NET99 (PTY) LTD - NET99 (PTY) LTD",
+      "CC": "ZA",
+      "Users": 342825,
+      "Percent of CC Pop": 0.96,
+      "Percent of Internet": 0.0082,
+      "Samples": 105105
+    },
+    {
+      "rank": 16,
+      "AS": 327693,
+      "Description": "Echotel Pty Ltd - Echotel Pty Ltd",
+      "CC": "ZA",
+      "Users": 341833,
+      "Percent of CC Pop": 0.96,
+      "Percent of Internet": 0.0082,
+      "Samples": 105382
+    },
+    {
+      "rank": 17,
+      "AS": 37053,
+      "Description": "RSAWEB (PTY) LTD - RSAWEB (PTY) LTD",
+      "CC": "ZA",
+      "Users": 322415,
+      "Percent of CC Pop": 0.9,
+      "Percent of Internet": 0.0077,
+      "Samples": 99152
+    },
+    {
+      "rank": 18,
+      "AS": 37680,
+      "Description": "Cool Ideas Service Provider (Pty) Ltd - Cool Ideas Service Provider (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 298449,
+      "Percent of CC Pop": 0.84,
+      "Percent of Internet": 0.0072,
+      "Samples": 91826
+    },
+    {
+      "rank": 19,
+      "AS": 328638,
+      "Description": "Letaba Networks (Pty) Ltd - Letaba Networks (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 276352,
+      "Percent of CC Pop": 0.77,
+      "Percent of Internet": 0.0066,
+      "Samples": 85160
+    },
+    {
+      "rank": 20,
+      "AS": 36937,
+      "Description": "Liquid Telecommunications South Africa (Pty) Ltd - Liquid Telecommunications South Africa (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 253968,
+      "Percent of CC Pop": 0.71,
+      "Percent of Internet": 0.0061,
+      "Samples": 77674
+    },
+    {
+      "rank": 21,
+      "AS": 328510,
+      "Description": "Ikeja Wireless (Pty) Ltd - Ikeja Wireless (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 215682,
+      "Percent of CC Pop": 0.6,
+      "Percent of Internet": 0.0052,
+      "Samples": 66515
+    },
+    {
+      "rank": 22,
+      "AS": 329126,
+      "Description": "IIP1 Pty Ltd - IIP1 Pty Ltd",
+      "CC": "ZA",
+      "Users": 200908,
+      "Percent of CC Pop": 0.56,
+      "Percent of Internet": 0.0048,
+      "Samples": 61773
+    },
+    {
+      "rank": 23,
+      "AS": 3741,
+      "Description": "Dimension Data - Dimension Data",
+      "CC": "ZA",
+      "Users": 188088,
+      "Percent of CC Pop": 0.53,
+      "Percent of Internet": 0.0045,
+      "Samples": 57324
+    },
+    {
+      "rank": 24,
+      "AS": 2018,
+      "Description": "Tertiary Education and Research Network of South Africa - Tertiary Education and Research Network of South Africa",
+      "CC": "ZA",
+      "Users": 184742,
+      "Percent of CC Pop": 0.52,
+      "Percent of Internet": 0.0044,
+      "Samples": 56213
+    },
+    {
+      "rank": 25,
+      "AS": 327901,
+      "Description": "Level 7 Wireless (Pty) Ltd - Level 7 Wireless (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 182180,
+      "Percent of CC Pop": 0.51,
+      "Percent of Internet": 0.0044,
+      "Samples": 56054
+    },
+    {
+      "rank": 26,
+      "AS": 10474,
+      "Description": "Dimension Data - Dimension Data",
+      "CC": "ZA",
+      "Users": 161883,
+      "Percent of CC Pop": 0.45,
+      "Percent of Internet": 0.0039,
+      "Samples": 49896
+    },
+    {
+      "rank": 27,
+      "AS": 37334,
+      "Description": "JASCO CONVERGED SOLUTIONS (Pty) Ltd - JASCO CONVERGED SOLUTIONS (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 135709,
+      "Percent of CC Pop": 0.38,
+      "Percent of Internet": 0.0033,
+      "Samples": 41629
+    },
+    {
+      "rank": 28,
+      "AS": 328341,
+      "Description": "Capricom Networks - Capricom Networks",
+      "CC": "ZA",
+      "Users": 130583,
+      "Percent of CC Pop": 0.37,
+      "Percent of Internet": 0.0031,
+      "Samples": 40170
+    },
+    {
+      "rank": 29,
+      "AS": 327750,
+      "Description": "JENNY INTERNET (PTY) LTD - JENNY INTERNET (PTY) LTD",
+      "CC": "ZA",
+      "Users": 127403,
+      "Percent of CC Pop": 0.36,
+      "Percent of Internet": 0.0031,
+      "Samples": 39259
+    },
+    {
+      "rank": 30,
+      "AS": 37153,
+      "Description": "Xneelo (Pty) Ltd - Xneelo (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 123519,
+      "Percent of CC Pop": 0.35,
+      "Percent of Internet": 0.003,
+      "Samples": 37799
+    },
+    {
+      "rank": 31,
+      "AS": 328480,
+      "Description": "Too Much Wifi - Too Much Wifi",
+      "CC": "ZA",
+      "Users": 120986,
+      "Percent of CC Pop": 0.34,
+      "Percent of Internet": 0.0029,
+      "Samples": 37389
+    },
+    {
+      "rank": 32,
+      "AS": 328178,
+      "Description": "The Computer Hut cc - The Computer Hut cc",
+      "CC": "ZA",
+      "Users": 118159,
+      "Percent of CC Pop": 0.33,
+      "Percent of Internet": 0.0028,
+      "Samples": 36782
+    },
+    {
+      "rank": 33,
+      "AS": 37542,
+      "Description": "Iclix (PTY) Ltd - Iclix (PTY) Ltd",
+      "CC": "ZA",
+      "Users": 93036,
+      "Percent of CC Pop": 0.26,
+      "Percent of Internet": 0.0022,
+      "Samples": 28940
+    },
+    {
+      "rank": 34,
+      "AS": 327804,
+      "Description": "Municipal Network Services - Municipal Network Services",
+      "CC": "ZA",
+      "Users": 86374,
+      "Percent of CC Pop": 0.24,
+      "Percent of Internet": 0.0021,
+      "Samples": 26460
+    },
+    {
+      "rank": 35,
+      "AS": 36874,
+      "Description": "Cybersmart - Cybersmart",
+      "CC": "ZA",
+      "Users": 85297,
+      "Percent of CC Pop": 0.24,
+      "Percent of Internet": 0.002,
+      "Samples": 26206
+    },
+    {
+      "rank": 36,
+      "AS": 37315,
+      "Description": "Cipherwave - Cipherwave",
+      "CC": "ZA",
+      "Users": 75704,
+      "Percent of CC Pop": 0.21,
+      "Percent of Internet": 0.0018,
+      "Samples": 23075
+    },
+    {
+      "rank": 37,
+      "AS": 328351,
+      "Description": "DK Wireless Internet (Pty) Ltd - DK Wireless Internet (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 72838,
+      "Percent of CC Pop": 0.2,
+      "Percent of Internet": 0.0017,
+      "Samples": 22499
+    },
+    {
+      "rank": 38,
+      "AS": 37358,
+      "Description": "BitCo - BitCo",
+      "CC": "ZA",
+      "Users": 71507,
+      "Percent of CC Pop": 0.2,
+      "Percent of Internet": 0.0017,
+      "Samples": 21821
+    },
+    {
+      "rank": 39,
+      "AS": 329184,
+      "Description": "Host Africa (Pty) Ltd - Host Africa (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 67147,
+      "Percent of CC Pop": 0.19,
+      "Percent of Internet": 0.0016,
+      "Samples": 20825
+    },
+    {
+      "rank": 40,
+      "AS": 37100,
+      "Description": "SEACOM Limited - SEACOM Limited",
+      "CC": "ZA",
+      "Users": 64309,
+      "Percent of CC Pop": 0.18,
+      "Percent of Internet": 0.0015,
+      "Samples": 19491
+    },
+    {
+      "rank": 41,
+      "AS": 327872,
+      "Description": "IBITS Internet (pty) Ltd - IBITS Internet (pty) Ltd",
+      "CC": "ZA",
+      "Users": 61424,
+      "Percent of CC Pop": 0.17,
+      "Percent of Internet": 0.0015,
+      "Samples": 18759
+    },
+    {
+      "rank": 42,
+      "AS": 327991,
+      "Description": "Megasurf Wireless Internet CC - Megasurf Wireless Internet CC",
+      "CC": "ZA",
+      "Users": 58352,
+      "Percent of CC Pop": 0.16,
+      "Percent of Internet": 0.0014,
+      "Samples": 17977
+    },
+    {
+      "rank": 43,
+      "AS": 37254,
+      "Description": "Green Flash Trading - Green Flash Trading",
+      "CC": "ZA",
+      "Users": 57190,
+      "Percent of CC Pop": 0.16,
+      "Percent of Internet": 0.0014,
+      "Samples": 17735
+    },
+    {
+      "rank": 44,
+      "AS": 329028,
+      "Description": "Rapid Networks (Pty) Ltd - Rapid Networks (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 53608,
+      "Percent of CC Pop": 0.15,
+      "Percent of Internet": 0.0013,
+      "Samples": 16341
+    },
+    {
+      "rank": 45,
+      "AS": 37564,
+      "Description": "Wirulink Pty Ltd - Wirulink Pty Ltd",
+      "CC": "ZA",
+      "Users": 50133,
+      "Percent of CC Pop": 0.14,
+      "Percent of Internet": 0.0012,
+      "Samples": 15420
+    },
+    {
+      "rank": 46,
+      "AS": 327794,
+      "Description": "Clear Access (Pty) Ltd - Clear Access (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 49405,
+      "Percent of CC Pop": 0.14,
+      "Percent of Internet": 0.0012,
+      "Samples": 15141
+    },
+    {
+      "rank": 47,
+      "AS": 328473,
+      "Description": "Be Broadband (PTY) LTD - Be Broadband (PTY) LTD",
+      "CC": "ZA",
+      "Users": 49211,
+      "Percent of CC Pop": 0.14,
+      "Percent of Internet": 0.0012,
+      "Samples": 15201
+    },
+    {
+      "rank": 48,
+      "AS": 327987,
+      "Description": "Webstorm (Pty) LTD - Webstorm (Pty) LTD",
+      "CC": "ZA",
+      "Users": 48687,
+      "Percent of CC Pop": 0.14,
+      "Percent of Internet": 0.0012,
+      "Samples": 14892
+    },
+    {
+      "rank": 49,
+      "AS": 327849,
+      "Description": "DIRECTEL COMMUNICATIONS (PTY) LTD - DIRECTEL COMMUNICATIONS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 46513,
+      "Percent of CC Pop": 0.13,
+      "Percent of Internet": 0.0011,
+      "Samples": 14124
+    },
+    {
+      "rank": 50,
+      "AS": 328320,
+      "Description": "Kurlec Wireless (PTY) Ltd - Kurlec Wireless (PTY) Ltd",
+      "CC": "ZA",
+      "Users": 42459,
+      "Percent of CC Pop": 0.12,
+      "Percent of Internet": 0.001,
+      "Samples": 13147
+    },
+    {
+      "rank": 51,
+      "AS": 37356,
+      "Description": "Huge Networks (Pty) Ltd - Huge Networks (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 42197,
+      "Percent of CC Pop": 0.12,
+      "Percent of Internet": 0.001,
+      "Samples": 12826
+    },
+    {
+      "rank": 52,
+      "AS": 328029,
+      "Description": "Web Telecom Services (PTY) Ltd - Web Telecom Services (PTY) Ltd",
+      "CC": "ZA",
+      "Users": 40304,
+      "Percent of CC Pop": 0.11,
+      "Percent of Internet": 0.001,
+      "Samples": 12454
+    },
+    {
+      "rank": 53,
+      "AS": 328576,
+      "Description": "Surf4Life Pty (LTD) - Surf4Life Pty (LTD)",
+      "CC": "ZA",
+      "Users": 38856,
+      "Percent of CC Pop": 0.11,
+      "Percent of Internet": 0.0009,
+      "Samples": 12004
+    },
+    {
+      "rank": 54,
+      "AS": 329481,
+      "Description": "Lightstruck Connect - Lightstruck Connect",
+      "CC": "ZA",
+      "Users": 38732,
+      "Percent of CC Pop": 0.11,
+      "Percent of Internet": 0.0009,
+      "Samples": 11877
+    },
+    {
+      "rank": 55,
+      "AS": 328884,
+      "Description": "BLUE ITS BUSINESS SOLUTIONS (PTY) LTD - BLUE ITS BUSINESS SOLUTIONS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 37719,
+      "Percent of CC Pop": 0.11,
+      "Percent of Internet": 0.0009,
+      "Samples": 11646
+    },
+    {
+      "rank": 56,
+      "AS": 328399,
+      "Description": "Vaal Networking Consultants (PTY) LTD - Vaal Networking Consultants (PTY) LTD",
+      "CC": "ZA",
+      "Users": 36420,
+      "Percent of CC Pop": 0.1,
+      "Percent of Internet": 0.0009,
+      "Samples": 11230
+    },
+    {
+      "rank": 57,
+      "AS": 37130,
+      "Description": "State Information Technology Agency SOC Ltd - State Information Technology Agency SOC Ltd",
+      "CC": "ZA",
+      "Users": 36393,
+      "Percent of CC Pop": 0.1,
+      "Percent of Internet": 0.0009,
+      "Samples": 10641
+    },
+    {
+      "rank": 58,
+      "AS": 327996,
+      "Description": "Accelerit Technologies PTY LTD - Accelerit Technologies PTY LTD",
+      "CC": "ZA",
+      "Users": 36267,
+      "Percent of CC Pop": 0.1,
+      "Percent of Internet": 0.0009,
+      "Samples": 11103
+    },
+    {
+      "rank": 59,
+      "AS": 37333,
+      "Description": "Comtel Communications - Comtel Communications",
+      "CC": "ZA",
+      "Users": 36163,
+      "Percent of CC Pop": 0.1,
+      "Percent of Internet": 0.0009,
+      "Samples": 11005
+    },
+    {
+      "rank": 60,
+      "AS": 328137,
+      "Description": "Web Squad Connect (Pty) Ltd - Web Squad Connect (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 35570,
+      "Percent of CC Pop": 0.1,
+      "Percent of Internet": 0.0009,
+      "Samples": 10952
+    },
+    {
+      "rank": 61,
+      "AS": 37172,
+      "Description": "Mitsol (Pty) Ltd - Mitsol (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 33298,
+      "Percent of CC Pop": 0.09,
+      "Percent of Internet": 0.0008,
+      "Samples": 10198
+    },
+    {
+      "rank": 62,
+      "AS": 328474,
+      "Description": "Jebo Connect Pty Ltd - Jebo Connect Pty Ltd",
+      "CC": "ZA",
+      "Users": 32200,
+      "Percent of CC Pop": 0.09,
+      "Percent of Internet": 0.0008,
+      "Samples": 10007
+    },
+    {
+      "rank": 63,
+      "AS": 328418,
+      "Description": "Olena Trading cc - Olena Trading cc",
+      "CC": "ZA",
+      "Users": 30632,
+      "Percent of CC Pop": 0.09,
+      "Percent of Internet": 0.0007,
+      "Samples": 9500
+    },
+    {
+      "rank": 64,
+      "AS": 36916,
+      "Description": "X-DSL Networking Solutions - X-DSL Networking Solutions",
+      "CC": "ZA",
+      "Users": 29953,
+      "Percent of CC Pop": 0.08,
+      "Percent of Internet": 0.0007,
+      "Samples": 9132
+    },
+    {
+      "rank": 65,
+      "AS": 328631,
+      "Description": "TWC Hosting CC - TWC Hosting CC",
+      "CC": "ZA",
+      "Users": 28090,
+      "Percent of CC Pop": 0.08,
+      "Percent of Internet": 0.0007,
+      "Samples": 8697
+    },
+    {
+      "rank": 66,
+      "AS": 37239,
+      "Description": "ICTGlobe Management (Pty) Ltd - ICTGlobe Management (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 26776,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 8142
+    },
+    {
+      "rank": 67,
+      "AS": 212238,
+      "Description": "CDNEXT - Datacamp Limited",
+      "CC": "ZA",
+      "Users": 26519,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 8181
+    },
+    {
+      "rank": 68,
+      "AS": 328517,
+      "Description": "Infinity Wireless - Infinity Wireless",
+      "CC": "ZA",
+      "Users": 26334,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 8130
+    },
+    {
+      "rank": 69,
+      "AS": 327897,
+      "Description": "ATEC Systems and Technologies PTY LTD - ATEC Systems and Technologies PTY LTD",
+      "CC": "ZA",
+      "Users": 26245,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 8103
+    },
+    {
+      "rank": 70,
+      "AS": 37266,
+      "Description": "Amobia Communications - Amobia Communications",
+      "CC": "ZA",
+      "Users": 26024,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 8021
+    },
+    {
+      "rank": 71,
+      "AS": 328916,
+      "Description": "MUBVUMELA CORPORATION PTY LTD - MUBVUMELA CORPORATION PTY LTD",
+      "CC": "ZA",
+      "Users": 25388,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 7723
+    },
+    {
+      "rank": 72,
+      "AS": 329279,
+      "Description": "N W Internet Service - N W Internet Service",
+      "CC": "ZA",
+      "Users": 24615,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 7624
+    },
+    {
+      "rank": 73,
+      "AS": 328366,
+      "Description": "FIRSTNET TECHNOLOGY SERVICES (PTY) LTD - FIRSTNET TECHNOLOGY SERVICES (PTY) LTD",
+      "CC": "ZA",
+      "Users": 24532,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 7486
+    },
+    {
+      "rank": 74,
+      "AS": 328777,
+      "Description": "LIMPO WIFI (PTY) LTD - LIMPO WIFI (PTY) LTD",
+      "CC": "ZA",
+      "Users": 24478,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 7555
+    },
+    {
+      "rank": 75,
+      "AS": 40676,
+      "Description": "AS40676 - Psychz Networks",
+      "CC": "ZA",
+      "Users": 23614,
+      "Percent of CC Pop": 0.07,
+      "Percent of Internet": 0.0006,
+      "Samples": 7187
+    },
+    {
+      "rank": 76,
+      "AS": 328888,
+      "Description": "ORCA TECHNOLOGIES (PTY) LTD - ORCA TECHNOLOGIES (PTY) LTD",
+      "CC": "ZA",
+      "Users": 23155,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0006,
+      "Samples": 7089
+    },
+    {
+      "rank": 77,
+      "AS": 328388,
+      "Description": "Internet NS (Pty) Ltd - Internet NS (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 23124,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0006,
+      "Samples": 7140
+    },
+    {
+      "rank": 78,
+      "AS": 328278,
+      "Description": "WiberSolutions (Pty) Ltd - WiberSolutions (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 22807,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 7051
+    },
+    {
+      "rank": 79,
+      "AS": 327892,
+      "Description": "BETHNET cc - BETHNET cc",
+      "CC": "ZA",
+      "Users": 22592,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6916
+    },
+    {
+      "rank": 80,
+      "AS": 329303,
+      "Description": "Splizr Networks (Pty) Ltd - Splizr Networks (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 22545,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 7072
+    },
+    {
+      "rank": 81,
+      "AS": 328317,
+      "Description": "AEROCOM BROADBAND SERVICES - AEROCOM BROADBAND SERVICES",
+      "CC": "ZA",
+      "Users": 22523,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6884
+    },
+    {
+      "rank": 82,
+      "AS": 327907,
+      "Description": "Session Telecoms(PTY) Ltd - Session Telecoms(PTY) Ltd",
+      "CC": "ZA",
+      "Users": 22446,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6973
+    },
+    {
+      "rank": 83,
+      "AS": 328001,
+      "Description": "Satsoft cc - Satsoft cc",
+      "CC": "ZA",
+      "Users": 22104,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6893
+    },
+    {
+      "rank": 84,
+      "AS": 327688,
+      "Description": "Screamer Telecommunications - Screamer Telecommunications",
+      "CC": "ZA",
+      "Users": 21916,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6683
+    },
+    {
+      "rank": 85,
+      "AS": 328464,
+      "Description": "The Computer Shop Plett - The Computer Shop Plett",
+      "CC": "ZA",
+      "Users": 21343,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6641
+    },
+    {
+      "rank": 86,
+      "AS": 60171,
+      "Description": "AFRIX-AS - AFR-IX TELECOM S.A.",
+      "CC": "ZA",
+      "Users": 21020,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6434
+    },
+    {
+      "rank": 87,
+      "AS": 328068,
+      "Description": "Beginning 2 End Technologies - Beginning 2 End Technologies",
+      "CC": "ZA",
+      "Users": 20636,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6313
+    },
+    {
+      "rank": 88,
+      "AS": 329122,
+      "Description": "FiberFly PTY Ltd - FiberFly PTY Ltd",
+      "CC": "ZA",
+      "Users": 20583,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6325
+    },
+    {
+      "rank": 89,
+      "AS": 62044,
+      "Description": "ZSCALER-EMEA - Zscaler Switzerland GmbH",
+      "CC": "ZA",
+      "Users": 19985,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 5960
+    },
+    {
+      "rank": 90,
+      "AS": 328333,
+      "Description": "Fixed Mobile Telecommunications (Pty) LTD - Fixed Mobile Telecommunications (Pty) LTD",
+      "CC": "ZA",
+      "Users": 19819,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6055
+    },
+    {
+      "rank": 91,
+      "AS": 61092,
+      "Description": "SA123NET - 123 NET CPT (PTY) LTD",
+      "CC": "ZA",
+      "Users": 19771,
+      "Percent of CC Pop": 0.06,
+      "Percent of Internet": 0.0005,
+      "Samples": 6133
+    },
+    {
+      "rank": 92,
+      "AS": 329249,
+      "Description": "Dolphin Coast Wireless Pty Ltd - Dolphin Coast Wireless Pty Ltd",
+      "CC": "ZA",
+      "Users": 19608,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0005,
+      "Samples": 6067
+    },
+    {
+      "rank": 93,
+      "AS": 329084,
+      "Description": "Global Platinum Solutions (Pty) Ltd - Global Platinum Solutions (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 19511,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0005,
+      "Samples": 5766
+    },
+    {
+      "rank": 94,
+      "AS": 37236,
+      "Description": "Reflex Solutions - Reflex Solutions",
+      "CC": "ZA",
+      "Users": 18798,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0005,
+      "Samples": 5865
+    },
+    {
+      "rank": 95,
+      "AS": 37317,
+      "Description": "AccessGlobal Communication (Pty) Ltd - AccessGlobal Communication (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 18601,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5783
+    },
+    {
+      "rank": 96,
+      "AS": 328719,
+      "Description": "Wired Tech Pty Ltd - Wired Tech Pty Ltd",
+      "CC": "ZA",
+      "Users": 18478,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5631
+    },
+    {
+      "rank": 97,
+      "AS": 329062,
+      "Description": "Baremetal Computer Traders - Baremetal Computer Traders",
+      "CC": "ZA",
+      "Users": 18450,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5684
+    },
+    {
+      "rank": 98,
+      "AS": 328568,
+      "Description": "I-TEAM (Pty) Ltd - I-TEAM (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 18137,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5544
+    },
+    {
+      "rank": 99,
+      "AS": 328868,
+      "Description": "Spearhead Sales (Pty) Ltd - Spearhead Sales (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 17826,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5438
+    },
+    {
+      "rank": 100,
+      "AS": 329121,
+      "Description": "Mzanzi Lisetta Media and Printing (Pty) Ltd - Mzanzi Lisetta Media and Printing (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 17510,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5366
+    },
+    {
+      "rank": 101,
+      "AS": 327966,
+      "Description": "FJ Wiese CC - FJ Wiese CC",
+      "CC": "ZA",
+      "Users": 17510,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5431
+    },
+    {
+      "rank": 102,
+      "AS": 328917,
+      "Description": "Sonic Computers & Wi-Fi cc - Sonic Computers & Wi-Fi cc",
+      "CC": "ZA",
+      "Users": 17364,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5309
+    },
+    {
+      "rank": 103,
+      "AS": 327808,
+      "Description": "TESUCO TELECOMMUNICATIONS (PTY) LTD - TESUCO TELECOMMUNICATIONS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 17333,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5310
+    },
+    {
+      "rank": 104,
+      "AS": 328114,
+      "Description": "Comsol Networks (PTY) Ltd - Comsol Networks (PTY) Ltd",
+      "CC": "ZA",
+      "Users": 17211,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5265
+    },
+    {
+      "rank": 105,
+      "AS": 328661,
+      "Description": "C-Way Computers CC - C-Way Computers CC",
+      "CC": "ZA",
+      "Users": 17100,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5250
+    },
+    {
+      "rank": 106,
+      "AS": 327943,
+      "Description": "Mezobyte (Pty) LTD - Mezobyte (Pty) LTD",
+      "CC": "ZA",
+      "Users": 16898,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5152
+    },
+    {
+      "rank": 107,
+      "AS": 30844,
+      "Description": "LIQUID-AS - Liquid Telecommunications Ltd",
+      "CC": "ZA",
+      "Users": 16491,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 4992
+    },
+    {
+      "rank": 108,
+      "AS": 36968,
+      "Description": "Electronic Communications Network (PTY)  LTD - Electronic Communications Network (PTY)  LTD",
+      "CC": "ZA",
+      "Users": 16372,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 4990
+    },
+    {
+      "rank": 109,
+      "AS": 37403,
+      "Description": "Info-Gro (PTY) Ltd - Info-Gro (PTY) Ltd",
+      "CC": "ZA",
+      "Users": 16291,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 5030
+    },
+    {
+      "rank": 110,
+      "AS": 329049,
+      "Description": "Ring a Nerd cc - Ring a Nerd cc",
+      "CC": "ZA",
+      "Users": 16190,
+      "Percent of CC Pop": 0.05,
+      "Percent of Internet": 0.0004,
+      "Samples": 4943
+    },
+    {
+      "rank": 111,
+      "AS": 328218,
+      "Description": "Wireless Associate Service Providers CC - Wireless Associate Service Providers CC",
+      "CC": "ZA",
+      "Users": 15718,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4671
+    },
+    {
+      "rank": 112,
+      "AS": 37549,
+      "Description": "Triponza Trading 376 CC - Triponza Trading 376 CC",
+      "CC": "ZA",
+      "Users": 15599,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4817
+    },
+    {
+      "rank": 113,
+      "AS": 206283,
+      "Description": "YAHSAT-FRANKFURT - Star Satellite Communications Company - PJSC",
+      "CC": "ZA",
+      "Users": 15530,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4805
+    },
+    {
+      "rank": 114,
+      "AS": 328583,
+      "Description": "CRAZYWEB TECH (PTY) LTD - CRAZYWEB TECH (PTY) LTD",
+      "CC": "ZA",
+      "Users": 15427,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4729
+    },
+    {
+      "rank": 115,
+      "AS": 327754,
+      "Description": "RMS Powertronics CC - RMS Powertronics CC",
+      "CC": "ZA",
+      "Users": 15163,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4746
+    },
+    {
+      "rank": 116,
+      "AS": 328533,
+      "Description": "",
+      "CC": "ZA",
+      "Users": 15156,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4655
+    },
+    {
+      "rank": 117,
+      "AS": 328712,
+      "Description": "Keter Technologies (Pty) Ltd - Keter Technologies (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 15153,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4654
+    },
+    {
+      "rank": 118,
+      "AS": 329045,
+      "Description": "Ilitha Infrastructure (Pty) Ltd - Ilitha Infrastructure (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 14869,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4550
+    },
+    {
+      "rank": 119,
+      "AS": 8094,
+      "Description": "North West University - North West University",
+      "CC": "ZA",
+      "Users": 14855,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4496
+    },
+    {
+      "rank": 120,
+      "AS": 327962,
+      "Description": "Magnalec (Pty) Ltd t/a PacketSky - Magnalec (Pty) Ltd t/a PacketSky",
+      "CC": "ZA",
+      "Users": 14771,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0004,
+      "Samples": 4500
+    },
+    {
+      "rank": 121,
+      "AS": 327817,
+      "Description": "Ladysmith Wireless Solutions - Ladysmith Wireless Solutions",
+      "CC": "ZA",
+      "Users": 14224,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 4361
+    },
+    {
+      "rank": 122,
+      "AS": 329181,
+      "Description": "Bluedog Technology - Bluedog Technology",
+      "CC": "ZA",
+      "Users": 14174,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 4259
+    },
+    {
+      "rank": 123,
+      "AS": 328461,
+      "Description": "Mossnet cc - Mossnet cc",
+      "CC": "ZA",
+      "Users": 14148,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 4403
+    },
+    {
+      "rank": 124,
+      "AS": 329202,
+      "Description": "VEZA ICT - VEZA ICT",
+      "CC": "ZA",
+      "Users": 13906,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 4288
+    },
+    {
+      "rank": 125,
+      "AS": 36982,
+      "Description": "University of Cape Town - University of Cape Town",
+      "CC": "ZA",
+      "Users": 13719,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 4223
+    },
+    {
+      "rank": 126,
+      "AS": 328176,
+      "Description": "ITTX Telecoms (Pty) Ltd - ITTX Telecoms (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 13596,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 4181
+    },
+    {
+      "rank": 127,
+      "AS": 32437,
+      "Description": "Webdev CC T/A Cybertek - Webdev CC T/A Cybertek",
+      "CC": "ZA",
+      "Users": 13148,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 4099
+    },
+    {
+      "rank": 128,
+      "AS": 327733,
+      "Description": "Saicom Voice Services Pty Ltd - Saicom Voice Services Pty Ltd",
+      "CC": "ZA",
+      "Users": 12985,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 3952
+    },
+    {
+      "rank": 129,
+      "AS": 328315,
+      "Description": "Crisp Fibre (Pty) Ltd - Crisp Fibre (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 12976,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 3924
+    },
+    {
+      "rank": 130,
+      "AS": 37673,
+      "Description": "Telemasters - Telemasters",
+      "CC": "ZA",
+      "Users": 12876,
+      "Percent of CC Pop": 0.04,
+      "Percent of Internet": 0.0003,
+      "Samples": 3926
+    },
+    {
+      "rank": 131,
+      "AS": 37363,
+      "Description": "Faircape - Faircape",
+      "CC": "ZA",
+      "Users": 12286,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3777
+    },
+    {
+      "rank": 132,
+      "AS": 328810,
+      "Description": "Techwood Trading (Pty) Ltd. - Techwood Trading (Pty) Ltd.",
+      "CC": "ZA",
+      "Users": 12197,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3736
+    },
+    {
+      "rank": 133,
+      "AS": 37675,
+      "Description": "SkyWire (PTY) LTD - SkyWire (PTY) LTD",
+      "CC": "ZA",
+      "Users": 12135,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3792
+    },
+    {
+      "rank": 134,
+      "AS": 328262,
+      "Description": "Internet Uncapped - Internet Uncapped",
+      "CC": "ZA",
+      "Users": 11963,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3655
+    },
+    {
+      "rank": 135,
+      "AS": 37150,
+      "Description": "Xnet Internet Services (Pty) Ltd - Xnet Internet Services (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 11761,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3572
+    },
+    {
+      "rank": 136,
+      "AS": 37484,
+      "Description": "Lasernet (Pty) Ltd - Lasernet (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 11617,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3576
+    },
+    {
+      "rank": 137,
+      "AS": 328270,
+      "Description": "WTTX Communications (PTY) LTD - WTTX Communications (PTY) LTD",
+      "CC": "ZA",
+      "Users": 11599,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3654
+    },
+    {
+      "rank": 138,
+      "AS": 328633,
+      "Description": "MikroTikSA Networks CC - MikroTikSA Networks CC",
+      "CC": "ZA",
+      "Users": 11498,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3505
+    },
+    {
+      "rank": 139,
+      "AS": 328327,
+      "Description": "ASAP Internet (Pty) LTD - ASAP Internet (Pty) LTD",
+      "CC": "ZA",
+      "Users": 11484,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3405
+    },
+    {
+      "rank": 140,
+      "AS": 61317,
+      "Description": "ASDETUK - Hivelocity LLC",
+      "CC": "ZA",
+      "Users": 11409,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3559
+    },
+    {
+      "rank": 141,
+      "AS": 329124,
+      "Description": "True Technologies cc - True Technologies cc",
+      "CC": "ZA",
+      "Users": 11398,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3515
+    },
+    {
+      "rank": 142,
+      "AS": 329433,
+      "Description": "Develop Net (PTY) LTD - Develop Net (PTY) LTD",
+      "CC": "ZA",
+      "Users": 11387,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3519
+    },
+    {
+      "rank": 143,
+      "AS": 327984,
+      "Description": "The Ribeiro Group - The Ribeiro Group",
+      "CC": "ZA",
+      "Users": 11301,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3464
+    },
+    {
+      "rank": 144,
+      "AS": 329153,
+      "Description": "ISWCORP (PTY) LTD - ISWCORP (PTY) LTD",
+      "CC": "ZA",
+      "Users": 11123,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3409
+    },
+    {
+      "rank": 145,
+      "AS": 327983,
+      "Description": "Interworks Wireless Solutions - Interworks Wireless Solutions",
+      "CC": "ZA",
+      "Users": 10972,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3319
+    },
+    {
+      "rank": 146,
+      "AS": 328562,
+      "Description": "Swift Connect Private Company - Swift Connect Private Company",
+      "CC": "ZA",
+      "Users": 10961,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3332
+    },
+    {
+      "rank": 147,
+      "AS": 328839,
+      "Description": "Silver Solutions 1234 - Silver Solutions 1234",
+      "CC": "ZA",
+      "Users": 10868,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3296
+    },
+    {
+      "rank": 148,
+      "AS": 328732,
+      "Description": "Krypton Web (Pty) Ltd - Krypton Web (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 10841,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3319
+    },
+    {
+      "rank": 149,
+      "AS": 37501,
+      "Description": "University of the Free State - University of the Free State",
+      "CC": "ZA",
+      "Users": 10839,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3375
+    },
+    {
+      "rank": 150,
+      "AS": 328146,
+      "Description": "SAINT ICT CONSULTANTS (PTY) LTD - SAINT ICT CONSULTANTS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 10789,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3360
+    },
+    {
+      "rank": 151,
+      "AS": 328820,
+      "Description": "TF TELECOMS - TF TELECOMS",
+      "CC": "ZA",
+      "Users": 10695,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3329
+    },
+    {
+      "rank": 152,
+      "AS": 327922,
+      "Description": "Perlcom CC T/A iSPOT - Perlcom CC T/A iSPOT",
+      "CC": "ZA",
+      "Users": 10670,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3324
+    },
+    {
+      "rank": 153,
+      "AS": 328167,
+      "Description": "TWK Communications - TWK Communications",
+      "CC": "ZA",
+      "Users": 10625,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3288
+    },
+    {
+      "rank": 154,
+      "AS": 37650,
+      "Description": "CM Value Added Services (Pty) Ltd - CM Value Added Services (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 10482,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0003,
+      "Samples": 3259
+    },
+    {
+      "rank": 155,
+      "AS": 328622,
+      "Description": "MHYAS HOLDINGS (PTY) LTD - MHYAS HOLDINGS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 10367,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 3179
+    },
+    {
+      "rank": 156,
+      "AS": 328275,
+      "Description": "BDC Wireless Solutions CC - BDC Wireless Solutions CC",
+      "CC": "ZA",
+      "Users": 10362,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 3232
+    },
+    {
+      "rank": 157,
+      "AS": 328364,
+      "Description": "Host Africa (Pty) Ltd - Host Africa (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 10311,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 3094
+    },
+    {
+      "rank": 158,
+      "AS": 328632,
+      "Description": "RTS Net Pty Ltd - RTS Net Pty Ltd",
+      "CC": "ZA",
+      "Users": 10269,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 3119
+    },
+    {
+      "rank": 159,
+      "AS": 329317,
+      "Description": "Minntech (Pty) Limited - Minntech (Pty) Limited",
+      "CC": "ZA",
+      "Users": 10112,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 3130
+    },
+    {
+      "rank": 160,
+      "AS": 328745,
+      "Description": "URBAN WAVE INTERNET SOLUTIONS - URBAN WAVE INTERNET SOLUTIONS",
+      "CC": "ZA",
+      "Users": 9929,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 3038
+    },
+    {
+      "rank": 161,
+      "AS": 329355,
+      "Description": "Glidepath Group of Companies (Pty) Ltd - Glidepath Group of Companies (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 9640,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 2945
+    },
+    {
+      "rank": 162,
+      "AS": 328931,
+      "Description": "WirelessONE - WirelessONE",
+      "CC": "ZA",
+      "Users": 9636,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 2950
+    },
+    {
+      "rank": 163,
+      "AS": 328806,
+      "Description": "We Do Wireless (Pty) Ltd - We Do Wireless (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 9519,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 2952
+    },
+    {
+      "rank": 164,
+      "AS": 329478,
+      "Description": "Skyworks  Telecoms - Skyworks  Telecoms",
+      "CC": "ZA",
+      "Users": 9365,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 2858
+    },
+    {
+      "rank": 165,
+      "AS": 37515,
+      "Description": "iConnectSA (Pty) Ltd - iConnectSA (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 9339,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 2808
+    },
+    {
+      "rank": 166,
+      "AS": 37662,
+      "Description": "West Indian Ocean Cable Company - West Indian Ocean Cable Company",
+      "CC": "ZA",
+      "Users": 9284,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 2787
+    },
+    {
+      "rank": 167,
+      "AS": 37353,
+      "Description": "Seacom Western Cape (Pty) Ltd - Seacom Western Cape (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 9272,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 2813
+    },
+    {
+      "rank": 168,
+      "AS": 328698,
+      "Description": "ZA Gas CC - ZA Gas CC",
+      "CC": "ZA",
+      "Users": 9175,
+      "Percent of CC Pop": 0.03,
+      "Percent of Internet": 0.0002,
+      "Samples": 2769
+    },
+    {
+      "rank": 169,
+      "AS": 328538,
+      "Description": "OCTOPI SMART SOLUTIONS (PTY) LTD - OCTOPI SMART SOLUTIONS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 8901,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2772
+    },
+    {
+      "rank": 170,
+      "AS": 22355,
+      "Description": "Frogfoot Networks - Frogfoot Networks",
+      "CC": "ZA",
+      "Users": 8793,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2582
+    },
+    {
+      "rank": 171,
+      "AS": 328441,
+      "Description": "Your Communications Pty Ltd - Your Communications Pty Ltd",
+      "CC": "ZA",
+      "Users": 8572,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2674
+    },
+    {
+      "rank": 172,
+      "AS": 328257,
+      "Description": "ASK Internet Technologies CC - ASK Internet Technologies CC",
+      "CC": "ZA",
+      "Users": 8568,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2621
+    },
+    {
+      "rank": 173,
+      "AS": 29286,
+      "Description": "SKYLOGIC-AS - SKYLOGIC S.P.A.",
+      "CC": "ZA",
+      "Users": 8548,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2633
+    },
+    {
+      "rank": 174,
+      "AS": 328426,
+      "Description": "Zonke Wifi Private Company - Zonke Wifi Private Company",
+      "CC": "ZA",
+      "Users": 8493,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2600
+    },
+    {
+      "rank": 175,
+      "AS": 329350,
+      "Description": "MTD Networx - MTD Networx",
+      "CC": "ZA",
+      "Users": 8488,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2634
+    },
+    {
+      "rank": 176,
+      "AS": 329063,
+      "Description": "Flex Serve IT (Pty) Ltd - Flex Serve IT (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 8484,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2616
+    },
+    {
+      "rank": 177,
+      "AS": 328795,
+      "Description": "AdNotes (Pty) Ltd - AdNotes (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 8458,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2589
+    },
+    {
+      "rank": 178,
+      "AS": 327767,
+      "Description": "Ultimate Linux Solutions (Pty) Ltd - Ultimate Linux Solutions (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 8454,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2617
+    },
+    {
+      "rank": 179,
+      "AS": 37271,
+      "Description": "Workonline Communications(Pty) Ltd - Workonline Communications(Pty) Ltd",
+      "CC": "ZA",
+      "Users": 8191,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2474
+    },
+    {
+      "rank": 180,
+      "AS": 328547,
+      "Description": "Devinity Trading PTY LTD - Devinity Trading PTY LTD",
+      "CC": "ZA",
+      "Users": 8182,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2507
+    },
+    {
+      "rank": 181,
+      "AS": 327946,
+      "Description": "Mesh Telecom Pty Ltd - Mesh Telecom Pty Ltd",
+      "CC": "ZA",
+      "Users": 8083,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2503
+    },
+    {
+      "rank": 182,
+      "AS": 328437,
+      "Description": "Link-Up Wireless Pty Ltd - Link-Up Wireless Pty Ltd",
+      "CC": "ZA",
+      "Users": 7980,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2472
+    },
+    {
+      "rank": 183,
+      "AS": 328288,
+      "Description": "Belanet cc - Belanet cc",
+      "CC": "ZA",
+      "Users": 7973,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2413
+    },
+    {
+      "rank": 184,
+      "AS": 328544,
+      "Description": "Technical Support Solutions (Pty) Ltd - Technical Support Solutions (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 7967,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2486
+    },
+    {
+      "rank": 185,
+      "AS": 328855,
+      "Description": "NCW (Pty) Ltd - NCW (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 7852,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2403
+    },
+    {
+      "rank": 186,
+      "AS": 16509,
+      "Description": "AMAZON-02 - Amazon.com, Inc.",
+      "CC": "ZA",
+      "Users": 7819,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2413
+    },
+    {
+      "rank": 187,
+      "AS": 328974,
+      "Description": "Datonet (Pty) Ltd - Datonet (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 7654,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2358
+    },
+    {
+      "rank": 188,
+      "AS": 329039,
+      "Description": "LINK CONNECT SERVICES (PTY) LTD - LINK CONNECT SERVICES (PTY) LTD",
+      "CC": "ZA",
+      "Users": 7633,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2325
+    },
+    {
+      "rank": 189,
+      "AS": 328785,
+      "Description": "Gigawave Solutions PTY LTD - Gigawave Solutions PTY LTD",
+      "CC": "ZA",
+      "Users": 7506,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2302
+    },
+    {
+      "rank": 190,
+      "AS": 327909,
+      "Description": "iONLINE INTERNET SERVICE PROVIDER - iONLINE INTERNET SERVICE PROVIDER",
+      "CC": "ZA",
+      "Users": 7493,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2280
+    },
+    {
+      "rank": 191,
+      "AS": 37413,
+      "Description": "Hymax Talking Solutions - Hymax Talking Solutions",
+      "CC": "ZA",
+      "Users": 7412,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2254
+    },
+    {
+      "rank": 192,
+      "AS": 328266,
+      "Description": "Atomic (Pty) Ltd - Atomic (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 7401,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2296
+    },
+    {
+      "rank": 193,
+      "AS": 328346,
+      "Description": "Airtelecom - Airtelecom",
+      "CC": "ZA",
+      "Users": 7385,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2232
+    },
+    {
+      "rank": 194,
+      "AS": 14115,
+      "Description": "ABSA (Amalgamated Banks of South Africa) - ABSA (Amalgamated Banks of South Africa)",
+      "CC": "ZA",
+      "Users": 7363,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2124
+    },
+    {
+      "rank": 195,
+      "AS": 328222,
+      "Description": "NETLAYER (PTY) LTD - NETLAYER (PTY) LTD",
+      "CC": "ZA",
+      "Users": 7095,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 1551
+    },
+    {
+      "rank": 196,
+      "AS": 328016,
+      "Description": "Netdirect Wireless Technology (Pty) Ltd - Netdirect Wireless Technology (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 7001,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2153
+    },
+    {
+      "rank": 197,
+      "AS": 328935,
+      "Description": "Pres Connect - Pres Connect",
+      "CC": "ZA",
+      "Users": 6989,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2169
+    },
+    {
+      "rank": 198,
+      "AS": 328946,
+      "Description": "Firmlinx (Pty) Ltd - Firmlinx (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 6727,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2043
+    },
+    {
+      "rank": 199,
+      "AS": 328106,
+      "Description": "UNIWISP - UNIWISP",
+      "CC": "ZA",
+      "Users": 6715,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2069
+    },
+    {
+      "rank": 200,
+      "AS": 13335,
+      "Description": "CLOUDFLARENET - Cloudflare, Inc.",
+      "CC": "ZA",
+      "Users": 6705,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2059
+    },
+    {
+      "rank": 201,
+      "AS": 328761,
+      "Description": "Garnaal Beleggings CC - Garnaal Beleggings CC",
+      "CC": "ZA",
+      "Users": 6661,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2039
+    },
+    {
+      "rank": 202,
+      "AS": 327761,
+      "Description": "Oxygn ISP (PTY) LTD - Oxygn ISP (PTY) LTD",
+      "CC": "ZA",
+      "Users": 6643,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 1976
+    },
+    {
+      "rank": 203,
+      "AS": 37199,
+      "Description": "Vanilla - Vanilla",
+      "CC": "ZA",
+      "Users": 6562,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2033
+    },
+    {
+      "rank": 204,
+      "AS": 328051,
+      "Description": "Go Communications Network (Pty) LTD - Go Communications Network (Pty) LTD",
+      "CC": "ZA",
+      "Users": 6530,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 2038
+    },
+    {
+      "rank": 205,
+      "AS": 20473,
+      "Description": "AS-VULTR - The Constant Company, LLC",
+      "CC": "ZA",
+      "Users": 6411,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 1999
+    },
+    {
+      "rank": 206,
+      "AS": 327950,
+      "Description": "Izwi Technology Group (Pty) Ltd - Izwi Technology Group (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 6336,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 1931
+    },
+    {
+      "rank": 207,
+      "AS": 37670,
+      "Description": "Smart Technology Centre (PTY) LTD - Smart Technology Centre (PTY) LTD",
+      "CC": "ZA",
+      "Users": 6308,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 1964
+    },
+    {
+      "rank": 208,
+      "AS": 328942,
+      "Description": "IMVULA ITECHNOLOGIES (PTY) LTD - IMVULA ITECHNOLOGIES (PTY) LTD",
+      "CC": "ZA",
+      "Users": 6298,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 1961
+    },
+    {
+      "rank": 209,
+      "AS": 329360,
+      "Description": "iiNet Connect Pty Ltd - iiNet Connect Pty Ltd",
+      "CC": "ZA",
+      "Users": 6260,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0002,
+      "Samples": 1891
+    },
+    {
+      "rank": 210,
+      "AS": 329541,
+      "Description": "zing fibre (pty) Ltd - zing fibre (pty) Ltd",
+      "CC": "ZA",
+      "Users": 6206,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1910
+    },
+    {
+      "rank": 211,
+      "AS": 327791,
+      "Description": "Centracom - Centracom",
+      "CC": "ZA",
+      "Users": 6172,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1874
+    },
+    {
+      "rank": 212,
+      "AS": 329388,
+      "Description": "Cube ICT Solutions (Pty) Ltd - Cube ICT Solutions (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 6094,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 22
+    },
+    {
+      "rank": 213,
+      "AS": 37520,
+      "Description": "Rhodes University - Rhodes University",
+      "CC": "ZA",
+      "Users": 6019,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1801
+    },
+    {
+      "rank": 214,
+      "AS": 37491,
+      "Description": "Gigs Broadband Pty Ltd - Gigs Broadband Pty Ltd",
+      "CC": "ZA",
+      "Users": 5996,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1815
+    },
+    {
+      "rank": 215,
+      "AS": 328749,
+      "Description": "Triqa Wifi - Triqa Wifi",
+      "CC": "ZA",
+      "Users": 5918,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1816
+    },
+    {
+      "rank": 216,
+      "AS": 327822,
+      "Description": "Airpark Beaufort West CC - Airpark Beaufort West CC",
+      "CC": "ZA",
+      "Users": 5900,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1824
+    },
+    {
+      "rank": 217,
+      "AS": 328444,
+      "Description": "Wirelexx (Pty) Ltd - Wirelexx (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 5718,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1690
+    },
+    {
+      "rank": 218,
+      "AS": 328507,
+      "Description": "Open Link Communications - Open Link Communications",
+      "CC": "ZA",
+      "Users": 5668,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1746
+    },
+    {
+      "rank": 219,
+      "AS": 328760,
+      "Description": "ZTEL PTY LTD - ZTEL PTY LTD",
+      "CC": "ZA",
+      "Users": 5655,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1739
+    },
+    {
+      "rank": 220,
+      "AS": 328335,
+      "Description": "Harmony Gold Mining Company Limited - Harmony Gold Mining Company Limited",
+      "CC": "ZA",
+      "Users": 5635,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 28
+    },
+    {
+      "rank": 221,
+      "AS": 32653,
+      "Description": "eNetworks cc - eNetworks cc",
+      "CC": "ZA",
+      "Users": 5617,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1678
+    },
+    {
+      "rank": 222,
+      "AS": 328848,
+      "Description": "Soepa Soap Vervaardigers CC - Soepa Soap Vervaardigers CC",
+      "CC": "ZA",
+      "Users": 5541,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1718
+    },
+    {
+      "rank": 223,
+      "AS": 329032,
+      "Description": "Mdantsane Mobile - Mdantsane Mobile",
+      "CC": "ZA",
+      "Users": 5535,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1670
+    },
+    {
+      "rank": 224,
+      "AS": 329237,
+      "Description": "Snowvalley Communications - Snowvalley Communications",
+      "CC": "ZA",
+      "Users": 5509,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1703
+    },
+    {
+      "rank": 225,
+      "AS": 328704,
+      "Description": "Wifiza Telecoms cc - Wifiza Telecoms cc",
+      "CC": "ZA",
+      "Users": 5438,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1680
+    },
+    {
+      "rank": 226,
+      "AS": 37314,
+      "Description": "Inq Digital South Africa (Pty) Ltd - Inq Digital South Africa (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 5414,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1627
+    },
+    {
+      "rank": 227,
+      "AS": 328397,
+      "Description": "LUCKY CONNECT TECHNOLOGIES (PTY) LTD - LUCKY CONNECT TECHNOLOGIES (PTY) LTD",
+      "CC": "ZA",
+      "Users": 5404,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1620
+    },
+    {
+      "rank": 228,
+      "AS": 328431,
+      "Description": "Connected Space cc - Connected Space cc",
+      "CC": "ZA",
+      "Users": 5378,
+      "Percent of CC Pop": 0.02,
+      "Percent of Internet": 0.0001,
+      "Samples": 1659
+    },
+    {
+      "rank": 229,
+      "AS": 328323,
+      "Description": "Brilliant Telecommunications (Pty) Ltd - Brilliant Telecommunications (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 5339,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1655
+    },
+    {
+      "rank": 230,
+      "AS": 328747,
+      "Description": "WAN 4 U cc - WAN 4 U cc",
+      "CC": "ZA",
+      "Users": 5295,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1630
+    },
+    {
+      "rank": 231,
+      "AS": 327737,
+      "Description": "Custom Solutions Business Trust - Custom Solutions Business Trust",
+      "CC": "ZA",
+      "Users": 5285,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1626
+    },
+    {
+      "rank": 232,
+      "AS": 328863,
+      "Description": "Virtual Spot Internet cafe cc - Virtual Spot Internet cafe cc",
+      "CC": "ZA",
+      "Users": 5284,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1559
+    },
+    {
+      "rank": 233,
+      "AS": 328660,
+      "Description": "Davo Corp CC - Davo Corp CC",
+      "CC": "ZA",
+      "Users": 5263,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1582
+    },
+    {
+      "rank": 234,
+      "AS": 328468,
+      "Description": "Sunset Rose Investments (PTY) LTD - Sunset Rose Investments (PTY) LTD",
+      "CC": "ZA",
+      "Users": 5216,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1599
+    },
+    {
+      "rank": 235,
+      "AS": 328744,
+      "Description": "Platinum Broadband - Platinum Broadband",
+      "CC": "ZA",
+      "Users": 5185,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1543
+    },
+    {
+      "rank": 236,
+      "AS": 328450,
+      "Description": "F & G Telecommunications cc - F & G Telecommunications cc",
+      "CC": "ZA",
+      "Users": 5117,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1573
+    },
+    {
+      "rank": 237,
+      "AS": 327936,
+      "Description": "Kibo Connect - Kibo Connect",
+      "CC": "ZA",
+      "Users": 5044,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1564
+    },
+    {
+      "rank": 238,
+      "AS": 329222,
+      "Description": "Ndende Technologies (Pty) Limited - Ndende Technologies (Pty) Limited",
+      "CC": "ZA",
+      "Users": 4850,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1530
+    },
+    {
+      "rank": 239,
+      "AS": 329408,
+      "Description": "Marveltec - Marveltec",
+      "CC": "ZA",
+      "Users": 4823,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1502
+    },
+    {
+      "rank": 240,
+      "AS": 328157,
+      "Description": "VirtualComms (Pty) Ltd - VirtualComms (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 4817,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1477
+    },
+    {
+      "rank": 241,
+      "AS": 22351,
+      "Description": "INTELSAT-1 - INTELSAT GLOBAL SERVICE CORPORATION",
+      "CC": "ZA",
+      "Users": 4801,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1465
+    },
+    {
+      "rank": 242,
+      "AS": 329368,
+      "Description": "CALNET FIBRE (PTY) LTD - CALNET FIBRE (PTY) LTD",
+      "CC": "ZA",
+      "Users": 4783,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1318
+    },
+    {
+      "rank": 243,
+      "AS": 329243,
+      "Description": "One Mile Telecoms (Pty) Ltd. - One Mile Telecoms (Pty) Ltd.",
+      "CC": "ZA",
+      "Users": 4765,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1495
+    },
+    {
+      "rank": 244,
+      "AS": 329276,
+      "Description": "LNX Solutions (Pty) Ltd - LNX Solutions (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 4737,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1439
+    },
+    {
+      "rank": 245,
+      "AS": 37640,
+      "Description": "Cape Connect Internet (Pty) Ltd - Cape Connect Internet (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 4701,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1427
+    },
+    {
+      "rank": 246,
+      "AS": 329578,
+      "Description": "URBANXCONNECT (PTY) LTD - URBANXCONNECT (PTY) LTD",
+      "CC": "ZA",
+      "Users": 4688,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 159
+    },
+    {
+      "rank": 247,
+      "AS": 329159,
+      "Description": "TechTribe IT (Pty) Ltd - TechTribe IT (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 4682,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1445
+    },
+    {
+      "rank": 248,
+      "AS": 328036,
+      "Description": "Wifi-Resources (Pty) Ltd - Wifi-Resources (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 4509,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1378
+    },
+    {
+      "rank": 249,
+      "AS": 328826,
+      "Description": "Jumbo Technologies PTY LTD - Jumbo Technologies PTY LTD",
+      "CC": "ZA",
+      "Users": 4412,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1378
+    },
+    {
+      "rank": 250,
+      "AS": 328763,
+      "Description": "Crimson Moon Trading - Crimson Moon Trading",
+      "CC": "ZA",
+      "Users": 4338,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1331
+    },
+    {
+      "rank": 251,
+      "AS": 328049,
+      "Description": "Haupt Online (Pty) Ltd - Haupt Online (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 4281,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1321
+    },
+    {
+      "rank": 252,
+      "AS": 328373,
+      "Description": "Village Operator - Village Operator",
+      "CC": "ZA",
+      "Users": 4173,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1299
+    },
+    {
+      "rank": 253,
+      "AS": 206092,
+      "Description": "SECFIREWALLAS - F.N.S. HOLDINGS LIMITED",
+      "CC": "ZA",
+      "Users": 4120,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1290
+    },
+    {
+      "rank": 254,
+      "AS": 328575,
+      "Description": "SA Domain Internet Services cc - SA Domain Internet Services cc",
+      "CC": "ZA",
+      "Users": 4071,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1224
+    },
+    {
+      "rank": 255,
+      "AS": 214036,
+      "Description": "ULTAHOST-AS - Ultahost, Inc.",
+      "CC": "ZA",
+      "Users": 3982,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1071
+    },
+    {
+      "rank": 256,
+      "AS": 329248,
+      "Description": "Simtel ISP - Simtel ISP",
+      "CC": "ZA",
+      "Users": 3968,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1235
+    },
+    {
+      "rank": 257,
+      "AS": 329479,
+      "Description": "HOLLYWOOD CONNECT (PTY) LTD - HOLLYWOOD CONNECT (PTY) LTD",
+      "CC": "ZA",
+      "Users": 3917,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1216
+    },
+    {
+      "rank": 258,
+      "AS": 329455,
+      "Description": "ONE Carrier - ONE Carrier",
+      "CC": "ZA",
+      "Users": 3896,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1178
+    },
+    {
+      "rank": 259,
+      "AS": 37276,
+      "Description": "VOffice Solutions - VOffice Solutions",
+      "CC": "ZA",
+      "Users": 3890,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1174
+    },
+    {
+      "rank": 260,
+      "AS": 329401,
+      "Description": "Fastr Connect (Pty) Ltd - Fastr Connect (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 3796,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1178
+    },
+    {
+      "rank": 261,
+      "AS": 329058,
+      "Description": "INFINITY CONNECT (PTY) LTD - INFINITY CONNECT (PTY) LTD",
+      "CC": "ZA",
+      "Users": 3725,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1126
+    },
+    {
+      "rank": 262,
+      "AS": 329038,
+      "Description": "WELINK HOLDINGS (PTY) LTD - WELINK HOLDINGS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 3635,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1105
+    },
+    {
+      "rank": 263,
+      "AS": 329402,
+      "Description": "Mavoni Telecoms (Pty) Ltd - Mavoni Telecoms (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 3615,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1091
+    },
+    {
+      "rank": 264,
+      "AS": 25818,
+      "Description": "CMC NETWORK (PTY) LTD - CMC NETWORK (PTY) LTD",
+      "CC": "ZA",
+      "Users": 3547,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 999
+    },
+    {
+      "rank": 265,
+      "AS": 328837,
+      "Description": "VTS Connect Pty Ltd - VTS Connect Pty Ltd",
+      "CC": "ZA",
+      "Users": 3477,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1064
+    },
+    {
+      "rank": 266,
+      "AS": 37179,
+      "Description": "Africa Independent Network Exchange (Pty) LTD (AfricaINX) - Africa Independent Network Exchange (Pty) LTD (AfricaINX)",
+      "CC": "ZA",
+      "Users": 3429,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 983
+    },
+    {
+      "rank": 267,
+      "AS": 329125,
+      "Description": "Netmetrix - Netmetrix",
+      "CC": "ZA",
+      "Users": 3394,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1025
+    },
+    {
+      "rank": 268,
+      "AS": 329098,
+      "Description": "Intech Business Solutions (Pty) Ltd - Intech Business Solutions (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 3337,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1038
+    },
+    {
+      "rank": 269,
+      "AS": 327926,
+      "Description": "Technolutions Pty Ltd - Technolutions Pty Ltd",
+      "CC": "ZA",
+      "Users": 3281,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1034
+    },
+    {
+      "rank": 270,
+      "AS": 328767,
+      "Description": "Wiza Solutions Pty Ltd - Wiza Solutions Pty Ltd",
+      "CC": "ZA",
+      "Users": 3246,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 1020
+    },
+    {
+      "rank": 271,
+      "AS": 328505,
+      "Description": "City Lodge Hotels (Proprietary) Limited - City Lodge Hotels (Proprietary) Limited",
+      "CC": "ZA",
+      "Users": 3238,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 982
+    },
+    {
+      "rank": 272,
+      "AS": 328242,
+      "Description": "IP Labs Communications (Pty) Ltd - IP Labs Communications (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 3224,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 994
+    },
+    {
+      "rank": 273,
+      "AS": 328735,
+      "Description": "Fibre Geeks Pty Ltd - Fibre Geeks Pty Ltd",
+      "CC": "ZA",
+      "Users": 3183,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 979
+    },
+    {
+      "rank": 274,
+      "AS": 328790,
+      "Description": "Opentel Technologies (PTY) LTD - Opentel Technologies (PTY) LTD",
+      "CC": "ZA",
+      "Users": 3152,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 960
+    },
+    {
+      "rank": 275,
+      "AS": 327812,
+      "Description": "Metacom (Pty) Limited - Metacom (Pty) Limited",
+      "CC": "ZA",
+      "Users": 3152,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 962
+    },
+    {
+      "rank": 276,
+      "AS": 328963,
+      "Description": "Werners World of Wireless - Werners World of Wireless",
+      "CC": "ZA",
+      "Users": 3125,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 982
+    },
+    {
+      "rank": 277,
+      "AS": 8075,
+      "Description": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
+      "CC": "ZA",
+      "Users": 3081,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 880
+    },
+    {
+      "rank": 278,
+      "AS": 328952,
+      "Description": "Bitconnect Pty Ltd - Bitconnect Pty Ltd",
+      "CC": "ZA",
+      "Users": 3068,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 929
+    },
+    {
+      "rank": 279,
+      "AS": 327726,
+      "Description": "New telco South Africa Pty Ltd. - New telco South Africa Pty Ltd.",
+      "CC": "ZA",
+      "Users": 3065,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 776
+    },
+    {
+      "rank": 280,
+      "AS": 328598,
+      "Description": "Ingululu Communications - Ingululu Communications",
+      "CC": "ZA",
+      "Users": 3056,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 929
+    },
+    {
+      "rank": 281,
+      "AS": 328349,
+      "Description": "Nuwcom Wireless - Nuwcom Wireless",
+      "CC": "ZA",
+      "Users": 3048,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 966
+    },
+    {
+      "rank": 282,
+      "AS": 329391,
+      "Description": "Cosmiq Broadband - Cosmiq Broadband",
+      "CC": "ZA",
+      "Users": 3044,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 899
+    },
+    {
+      "rank": 283,
+      "AS": 329289,
+      "Description": "Novasys IT (Pty) Ltd - Novasys IT (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 3015,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 851
+    },
+    {
+      "rank": 284,
+      "AS": 329371,
+      "Description": "Afrieta - Afrieta",
+      "CC": "ZA",
+      "Users": 3008,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 912
+    },
+    {
+      "rank": 285,
+      "AS": 15022,
+      "Description": "Adept Internet (Pty) Ltd - Adept Internet (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2903,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 894
+    },
+    {
+      "rank": 286,
+      "AS": 327824,
+      "Description": "Converged Telecoms - Converged Telecoms",
+      "CC": "ZA",
+      "Users": 2892,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 832
+    },
+    {
+      "rank": 287,
+      "AS": 328803,
+      "Description": "Radiospoor Welkom (Pty) Ltd - Radiospoor Welkom (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2854,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 861
+    },
+    {
+      "rank": 288,
+      "AS": 328112,
+      "Description": "Linux Based Systems Design SA (Pty) Ltd - Linux Based Systems Design SA (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2834,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 811
+    },
+    {
+      "rank": 289,
+      "AS": 37652,
+      "Description": "PCN IT MANAGEMENT CC - PCN IT MANAGEMENT CC",
+      "CC": "ZA",
+      "Users": 2822,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 829
+    },
+    {
+      "rank": 290,
+      "AS": 37157,
+      "Description": "Benwest Internet Services ta Imagine IPS - Benwest Internet Services ta Imagine IPS",
+      "CC": "ZA",
+      "Users": 2818,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 875
+    },
+    {
+      "rank": 291,
+      "AS": 329392,
+      "Description": "TekSupport (Pty) Ltd - TekSupport (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2797,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 781
+    },
+    {
+      "rank": 292,
+      "AS": 328074,
+      "Description": "KLIQ (Pty) Ltd - KLIQ (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2793,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 816
+    },
+    {
+      "rank": 293,
+      "AS": 328361,
+      "Description": "VOIZACOM (PTY) LTD - VOIZACOM (PTY) LTD",
+      "CC": "ZA",
+      "Users": 2783,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 845
+    },
+    {
+      "rank": 294,
+      "AS": 328375,
+      "Description": "Vlocity Communications (pty) Ltd - Vlocity Communications (pty) Ltd",
+      "CC": "ZA",
+      "Users": 2780,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 824
+    },
+    {
+      "rank": 295,
+      "AS": 329462,
+      "Description": "V Dot Net Pty Ltd - V Dot Net Pty Ltd",
+      "CC": "ZA",
+      "Users": 2697,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 829
+    },
+    {
+      "rank": 296,
+      "AS": 328024,
+      "Description": "JACQCO MANAGEMENT CC - JACQCO MANAGEMENT CC",
+      "CC": "ZA",
+      "Users": 2587,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 818
+    },
+    {
+      "rank": 297,
+      "AS": 328970,
+      "Description": "CloudGistics - CloudGistics",
+      "CC": "ZA",
+      "Users": 2565,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 769
+    },
+    {
+      "rank": 298,
+      "AS": 329046,
+      "Description": "CFM WIRELESS (PTY) LTD - CFM WIRELESS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 2564,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 792
+    },
+    {
+      "rank": 299,
+      "AS": 328197,
+      "Description": "Telstream Telecoms Pty Ltd - Telstream Telecoms Pty Ltd",
+      "CC": "ZA",
+      "Users": 2536,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 23
+    },
+    {
+      "rank": 300,
+      "AS": 329386,
+      "Description": "Neurotel Communications - Neurotel Communications",
+      "CC": "ZA",
+      "Users": 2528,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 754
+    },
+    {
+      "rank": 301,
+      "AS": 328501,
+      "Description": "PAYFAST (PTY) LTD - PAYFAST (PTY) LTD",
+      "CC": "ZA",
+      "Users": 2455,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 108
+    },
+    {
+      "rank": 302,
+      "AS": 328214,
+      "Description": "Bioniq (Pty) Ltd - Bioniq (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2431,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 747
+    },
+    {
+      "rank": 303,
+      "AS": 328164,
+      "Description": "PYROCA 3cc T/A Net Hog Internet Solutions - PYROCA 3cc T/A Net Hog Internet Solutions",
+      "CC": "ZA",
+      "Users": 2382,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 682
+    },
+    {
+      "rank": 304,
+      "AS": 328624,
+      "Description": "VDB Communications (Pty) Ltd - VDB Communications (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2379,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 733
+    },
+    {
+      "rank": 305,
+      "AS": 328730,
+      "Description": "Dimension 5 Internet Solutions (Pty) Ltd - Dimension 5 Internet Solutions (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2379,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 677
+    },
+    {
+      "rank": 306,
+      "AS": 49362,
+      "Description": "DSV - DSV A/S",
+      "CC": "ZA",
+      "Users": 2362,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 233
+    },
+    {
+      "rank": 307,
+      "AS": 37628,
+      "Description": "KAB Technologies - KAB Technologies",
+      "CC": "ZA",
+      "Users": 2358,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 704
+    },
+    {
+      "rank": 308,
+      "AS": 329089,
+      "Description": "Boost Networks Pty Ltd - Boost Networks Pty Ltd",
+      "CC": "ZA",
+      "Users": 2356,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 696
+    },
+    {
+      "rank": 309,
+      "AS": 328512,
+      "Description": "Backspace Technologies (Pty) Ltd - Backspace Technologies (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2313,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 702
+    },
+    {
+      "rank": 310,
+      "AS": 10798,
+      "Description": "The Standard Bank of South Africa (Proprietary) Limited - The Standard Bank of South Africa (Proprietary) Limited",
+      "CC": "ZA",
+      "Users": 2310,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 612
+    },
+    {
+      "rank": 311,
+      "AS": 29606,
+      "Description": "Borwood-AS - Borwood Ltd",
+      "CC": "ZA",
+      "Users": 2280,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 657
+    },
+    {
+      "rank": 312,
+      "AS": 329608,
+      "Description": "NetClick - NetClick",
+      "CC": "ZA",
+      "Users": 2277,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 458
+    },
+    {
+      "rank": 313,
+      "AS": 328216,
+      "Description": "Firestream (PTY) LTD - Firestream (PTY) LTD",
+      "CC": "ZA",
+      "Users": 2259,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 619
+    },
+    {
+      "rank": 314,
+      "AS": 328285,
+      "Description": "EDELNET CC - EDELNET CC",
+      "CC": "ZA",
+      "Users": 2247,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 685
+    },
+    {
+      "rank": 315,
+      "AS": 329165,
+      "Description": "Wild Peach Trading 52 (PTY) LTD - Wild Peach Trading 52 (PTY) LTD",
+      "CC": "ZA",
+      "Users": 2233,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 639
+    },
+    {
+      "rank": 316,
+      "AS": 328911,
+      "Description": "Net4 Telecoms - Net4 Telecoms",
+      "CC": "ZA",
+      "Users": 2228,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 672
+    },
+    {
+      "rank": 317,
+      "AS": 328641,
+      "Description": "Open Fibre (Pty) Ltd - Open Fibre (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2212,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 646
+    },
+    {
+      "rank": 318,
+      "AS": 329414,
+      "Description": "Umbrella Corporation ZA - Umbrella Corporation ZA",
+      "CC": "ZA",
+      "Users": 2212,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 606
+    },
+    {
+      "rank": 319,
+      "AS": 327889,
+      "Description": "Watchtower Bible and Tract Society of South Africa - Watchtower Bible and Tract Society of South Africa",
+      "CC": "ZA",
+      "Users": 2207,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 546
+    },
+    {
+      "rank": 320,
+      "AS": 329340,
+      "Description": "LINKAFRICA (PTY) LTD - LINKAFRICA (PTY) LTD",
+      "CC": "ZA",
+      "Users": 2191,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0001,
+      "Samples": 663
+    },
+    {
+      "rank": 321,
+      "AS": 36692,
+      "Description": "CISCO-UMBRELLA - Cisco OpenDNS, LLC",
+      "CC": "ZA",
+      "Users": 2074,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 579
+    },
+    {
+      "rank": 322,
+      "AS": 328912,
+      "Description": "Mpu Communications (Pty) Ltd - Mpu Communications (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2034,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 576
+    },
+    {
+      "rank": 323,
+      "AS": 55256,
+      "Description": "NETSKOPE - Netskope Inc",
+      "CC": "ZA",
+      "Users": 2030,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 556
+    },
+    {
+      "rank": 324,
+      "AS": 37225,
+      "Description": "Netwide Internet Services cc - Netwide Internet Services cc",
+      "CC": "ZA",
+      "Users": 2017,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 583
+    },
+    {
+      "rank": 325,
+      "AS": 328350,
+      "Description": "Network & Computing Consultants (Pty) Ltd - Network & Computing Consultants (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 2012,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 547
+    },
+    {
+      "rank": 326,
+      "AS": 329597,
+      "Description": "Microweb Pty Ltd - Microweb Pty Ltd",
+      "CC": "ZA",
+      "Users": 2011,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 399
+    },
+    {
+      "rank": 327,
+      "AS": 37599,
+      "Description": "Teraco Data Environments (PTY) LTD - Teraco Data Environments (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1991,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 419
+    },
+    {
+      "rank": 328,
+      "AS": 328337,
+      "Description": "Viva Telecoms cc - Viva Telecoms cc",
+      "CC": "ZA",
+      "Users": 1932,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 577
+    },
+    {
+      "rank": 329,
+      "AS": 136907,
+      "Description": "HWCLOUDS-AS-AP - HUAWEI CLOUDS",
+      "CC": "ZA",
+      "Users": 1921,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 559
+    },
+    {
+      "rank": 330,
+      "AS": 328548,
+      "Description": "TOUCHNET TELECOMMUNICATIONS CC - TOUCHNET TELECOMMUNICATIONS CC",
+      "CC": "ZA",
+      "Users": 1865,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 548
+    },
+    {
+      "rank": 331,
+      "AS": 328695,
+      "Description": "",
+      "CC": "ZA",
+      "Users": 1809,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 482
+    },
+    {
+      "rank": 332,
+      "AS": 328386,
+      "Description": "Adnexus Celerity Networks (Proprietary) Limited - Adnexus Celerity Networks (Proprietary) Limited",
+      "CC": "ZA",
+      "Users": 1796,
+      "Percent of CC Pop": 0.01,
+      "Percent of Internet": 0.0,
+      "Samples": 236
+    },
+    {
+      "rank": 333,
+      "AS": 394089,
+      "Description": "GCP-ENTERPRISE-USER-TRAFFIC - Google LLC",
+      "CC": "ZA",
+      "Users": 1784,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 398
+    },
+    {
+      "rank": 334,
+      "AS": 37368,
+      "Description": "Bluedust Wireless - Bluedust Wireless",
+      "CC": "ZA",
+      "Users": 1763,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 555
+    },
+    {
+      "rank": 335,
+      "AS": 328237,
+      "Description": "Mega Max Distributors - Mega Max Distributors",
+      "CC": "ZA",
+      "Users": 1741,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 518
+    },
+    {
+      "rank": 336,
+      "AS": 37028,
+      "Description": "First Rand Bank Limited - First Rand Bank Limited",
+      "CC": "ZA",
+      "Users": 1733,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 383
+    },
+    {
+      "rank": 337,
+      "AS": 23058,
+      "Description": "Discovery Health - Discovery Health",
+      "CC": "ZA",
+      "Users": 1726,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 280
+    },
+    {
+      "rank": 338,
+      "AS": 7020,
+      "Description": "Business Connexion Communications - Business Connexion Communications",
+      "CC": "ZA",
+      "Users": 1651,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 434
+    },
+    {
+      "rank": 339,
+      "AS": 37653,
+      "Description": "ZINIA ISP (PTY) LTD - ZINIA ISP (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1637,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 397
+    },
+    {
+      "rank": 340,
+      "AS": 328925,
+      "Description": "VENTURE INTERNET HOLDINGS - VENTURE INTERNET HOLDINGS",
+      "CC": "ZA",
+      "Users": 1637,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 487
+    },
+    {
+      "rank": 341,
+      "AS": 328870,
+      "Description": "SynBurst (Pty) Ltd - SynBurst (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1635,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 452
+    },
+    {
+      "rank": 342,
+      "AS": 327949,
+      "Description": "Hollard Insurance - Hollard Insurance",
+      "CC": "ZA",
+      "Users": 1631,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 26
+    },
+    {
+      "rank": 343,
+      "AS": 329012,
+      "Description": "Motus Corporation (Pty) Ltd - Motus Corporation (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1600,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 309
+    },
+    {
+      "rank": 344,
+      "AS": 328210,
+      "Description": "TENACIT SOLUTIONS (PTY) LTD - TENACIT SOLUTIONS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1600,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 402
+    },
+    {
+      "rank": 345,
+      "AS": 327960,
+      "Description": "PC Maniacs (Pty) Ltd - PC Maniacs (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1595,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 441
+    },
+    {
+      "rank": 346,
+      "AS": 328370,
+      "Description": "Blue Label Distribution (Pty) Ltd - Blue Label Distribution (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1555,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 125
+    },
+    {
+      "rank": 347,
+      "AS": 328915,
+      "Description": "MANN IT (PTY) LTD - MANN IT (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1549,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 444
+    },
+    {
+      "rank": 348,
+      "AS": 328643,
+      "Description": "Masstores (Proprietary) Limited - Masstores (Proprietary) Limited",
+      "CC": "ZA",
+      "Users": 1546,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 440
+    },
+    {
+      "rank": 349,
+      "AS": 14593,
+      "Description": "SPACEX-STARLINK - Space Exploration Technologies Corporation",
+      "CC": "ZA",
+      "Users": 1531,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 456
+    },
+    {
+      "rank": 350,
+      "AS": 37634,
+      "Description": "ITEC INTEGRATE PTY LTD - ITEC INTEGRATE PTY LTD",
+      "CC": "ZA",
+      "Users": 1529,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 338
+    },
+    {
+      "rank": 351,
+      "AS": 328306,
+      "Description": "Avanti Communications South Africa (Pty) Ltd - Avanti Communications South Africa (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1514,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 378
+    },
+    {
+      "rank": 352,
+      "AS": 328404,
+      "Description": "Multichoice Support Services (Pty) Ltd - Multichoice Support Services (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1485,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 309
+    },
+    {
+      "rank": 353,
+      "AS": 328537,
+      "Description": "Super Group Trading  (Pty) Limited - Super Group Trading  (Pty) Limited",
+      "CC": "ZA",
+      "Users": 1445,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 317
+    },
+    {
+      "rank": 354,
+      "AS": 328125,
+      "Description": "Forbtech - Forbtech",
+      "CC": "ZA",
+      "Users": 1441,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 347
+    },
+    {
+      "rank": 355,
+      "AS": 328487,
+      "Description": "BitCo Home Pty Ltd - BitCo Home Pty Ltd",
+      "CC": "ZA",
+      "Users": 1424,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 431
+    },
+    {
+      "rank": 356,
+      "AS": 329465,
+      "Description": "Betta Technologies - Betta Technologies",
+      "CC": "ZA",
+      "Users": 1380,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 337
+    },
+    {
+      "rank": 357,
+      "AS": 327935,
+      "Description": "iSPACE (PTY) LTD - iSPACE (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1379,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 309
+    },
+    {
+      "rank": 358,
+      "AS": 328750,
+      "Description": "Access Technology Consultants (PTY) LTD - Access Technology Consultants (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1317,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 383
+    },
+    {
+      "rank": 359,
+      "AS": 23764,
+      "Description": "CTGNet - CTGNet",
+      "CC": "ZA",
+      "Users": 1314,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 324
+    },
+    {
+      "rank": 360,
+      "AS": 328446,
+      "Description": "Open Access Technologies (Pty) Ltd - Open Access Technologies (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1278,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 197
+    },
+    {
+      "rank": 361,
+      "AS": 328287,
+      "Description": "ALICOM (PTY) LTD - ALICOM (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1268,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 285
+    },
+    {
+      "rank": 362,
+      "AS": 37497,
+      "Description": "Network Platforms (PTY) LTD - Network Platforms (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1214,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 276
+    },
+    {
+      "rank": 363,
+      "AS": 329036,
+      "Description": "The Expert Company (Pty) Ltd - The Expert Company (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1213,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 317
+    },
+    {
+      "rank": 364,
+      "AS": 37482,
+      "Description": "Broadband Innovations - Broadband Innovations",
+      "CC": "ZA",
+      "Users": 1192,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 251
+    },
+    {
+      "rank": 365,
+      "AS": 328608,
+      "Description": "Africa on Cloud - Africa on Cloud",
+      "CC": "ZA",
+      "Users": 1188,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 299
+    },
+    {
+      "rank": 366,
+      "AS": 328246,
+      "Description": "Foschini Retail Group (Pty) Ltd - Foschini Retail Group (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1161,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 317
+    },
+    {
+      "rank": 367,
+      "AS": 329133,
+      "Description": "East London Industrial Development Zone SOC LTD - East London Industrial Development Zone SOC LTD",
+      "CC": "ZA",
+      "Users": 1106,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 249
+    },
+    {
+      "rank": 368,
+      "AS": 328656,
+      "Description": "Emalangeni Technologies (Pty) Ltd - Emalangeni Technologies (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 1104,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 300
+    },
+    {
+      "rank": 369,
+      "AS": 37016,
+      "Description": "Ethekwini Municipality - Ethekwini Municipality",
+      "CC": "ZA",
+      "Users": 1091,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 143
+    },
+    {
+      "rank": 370,
+      "AS": 328882,
+      "Description": "Sahdsoft Technologies CC - Sahdsoft Technologies CC",
+      "CC": "ZA",
+      "Users": 1081,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 329
+    },
+    {
+      "rank": 371,
+      "AS": 328691,
+      "Description": "Global Network Systems (PTY) LTD - Global Network Systems (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1079,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 191
+    },
+    {
+      "rank": 372,
+      "AS": 329467,
+      "Description": "PAN AFRICA TELECOM (PTY) LTD - PAN AFRICA TELECOM (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1073,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 305
+    },
+    {
+      "rank": 373,
+      "AS": 328748,
+      "Description": "Agile Solutions Provider (PTY) LTD - Agile Solutions Provider (PTY) LTD",
+      "CC": "ZA",
+      "Users": 1062,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 272
+    },
+    {
+      "rank": 374,
+      "AS": 328339,
+      "Description": "WANT THE FIBRE INTERNET - WANT THE FIBRE INTERNET",
+      "CC": "ZA",
+      "Users": 1054,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 288
+    },
+    {
+      "rank": 375,
+      "AS": 29918,
+      "Description": "Imperial IT , a division of Imperial Group Ltd - Imperial IT , a division of Imperial Group Ltd",
+      "CC": "ZA",
+      "Users": 1050,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 261
+    },
+    {
+      "rank": 376,
+      "AS": 329283,
+      "Description": "Ore & Metal Company - Ore & Metal Company",
+      "CC": "ZA",
+      "Users": 1034,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 71
+    },
+    {
+      "rank": 377,
+      "AS": 329559,
+      "Description": "ACE TELECOMMUNICATIONS TECHNOLOGY - ACE TELECOMMUNICATIONS TECHNOLOGY",
+      "CC": "ZA",
+      "Users": 1033,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 23
+    },
+    {
+      "rank": 378,
+      "AS": 34343,
+      "Description": "BIP-AS - Eweka Internet Services B.V.",
+      "CC": "ZA",
+      "Users": 1014,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 255
+    },
+    {
+      "rank": 379,
+      "AS": 36962,
+      "Description": "MTN Zambia - MTN Zambia",
+      "CC": "ZA",
+      "Users": 1004,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 35
+    },
+    {
+      "rank": 380,
+      "AS": 328677,
+      "Description": "KorCom (Pty) Ltd - KorCom (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 998,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 193
+    },
+    {
+      "rank": 381,
+      "AS": 37739,
+      "Description": "Abantu Cloud Africa (Pty) Ltd - Abantu Cloud Africa (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 982,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 128
+    },
+    {
+      "rank": 382,
+      "AS": 329300,
+      "Description": "HEROTEL BUSINESS (PTY) LTD - HEROTEL BUSINESS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 979,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 207
+    },
+    {
+      "rank": 383,
+      "AS": 329144,
+      "Description": "EDGETECHIT CC - EDGETECHIT CC",
+      "CC": "ZA",
+      "Users": 974,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 276
+    },
+    {
+      "rank": 384,
+      "AS": 37114,
+      "Description": "Vodacom Business Africa Group (PTY) Ltd - Vodacom Business Africa Group (PTY) Ltd",
+      "CC": "ZA",
+      "Users": 973,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 160
+    },
+    {
+      "rank": 385,
+      "AS": 328713,
+      "Description": "Tele Internet (PTY) LTD - Tele Internet (PTY) LTD",
+      "CC": "ZA",
+      "Users": 973,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 175
+    },
+    {
+      "rank": 386,
+      "AS": 328486,
+      "Description": "Old Mutual Life Assurance Company (South Africa) Limited - Old Mutual Life Assurance Company (South Africa) Limited",
+      "CC": "ZA",
+      "Users": 967,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 230
+    },
+    {
+      "rank": 387,
+      "AS": 37055,
+      "Description": "IOCO Infrastructure Services (Pty) Ltd - IOCO Infrastructure Services (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 965,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 219
+    },
+    {
+      "rank": 388,
+      "AS": 327805,
+      "Description": "Bundu NetworX (Pty) Ltd - Bundu NetworX (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 934,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 270
+    },
+    {
+      "rank": 389,
+      "AS": 328359,
+      "Description": "Gironet (PTY) LTD - Gironet (PTY) LTD",
+      "CC": "ZA",
+      "Users": 933,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 176
+    },
+    {
+      "rank": 390,
+      "AS": 328714,
+      "Description": "Lucert Technologies Pty Ltd. - Lucert Technologies Pty Ltd.",
+      "CC": "ZA",
+      "Users": 929,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 95
+    },
+    {
+      "rank": 391,
+      "AS": 329510,
+      "Description": "Fire-IT (Pty) Ltd - Fire-IT (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 907,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 215
+    },
+    {
+      "rank": 392,
+      "AS": 140869,
+      "Description": "TGL-AS-AP - Turing Group Limited",
+      "CC": "ZA",
+      "Users": 899,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 55
+    },
+    {
+      "rank": 393,
+      "AS": 19527,
+      "Description": "GOOGLE-2 - Google LLC",
+      "CC": "ZA",
+      "Users": 895,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 171
+    },
+    {
+      "rank": 394,
+      "AS": 22572,
+      "Description": "Sentech SOC Ltd - Sentech SOC Ltd",
+      "CC": "ZA",
+      "Users": 888,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 90
+    },
+    {
+      "rank": 395,
+      "AS": 328313,
+      "Description": "GVSC Communications (SA) (Pty) Ltd - GVSC Communications (SA) (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 887,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 89
+    },
+    {
+      "rank": 396,
+      "AS": 37302,
+      "Description": "Dube TradePort - Dube TradePort",
+      "CC": "ZA",
+      "Users": 880,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 137
+    },
+    {
+      "rank": 397,
+      "AS": 37627,
+      "Description": "Equation Business Solutions - Equation Business Solutions",
+      "CC": "ZA",
+      "Users": 877,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 124
+    },
+    {
+      "rank": 398,
+      "AS": 328423,
+      "Description": "Linux Tech - Linux Tech",
+      "CC": "ZA",
+      "Users": 875,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 63
+    },
+    {
+      "rank": 399,
+      "AS": 328155,
+      "Description": "Blue Sky Satellite Communications CC - Blue Sky Satellite Communications CC",
+      "CC": "ZA",
+      "Users": 873,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 221
+    },
+    {
+      "rank": 400,
+      "AS": 37618,
+      "Description": "Telemedia (PTY) Ltd - Telemedia (PTY) Ltd",
+      "CC": "ZA",
+      "Users": 868,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 74
+    },
+    {
+      "rank": 401,
+      "AS": 44444,
+      "Description": "Forcepoint-Cloud-AS - Forcepoint UK Limited",
+      "CC": "ZA",
+      "Users": 856,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 182
+    },
+    {
+      "rank": 402,
+      "AS": 329585,
+      "Description": "Solid Fibre Pty Ltd - Solid Fibre Pty Ltd",
+      "CC": "ZA",
+      "Users": 842,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 170
+    },
+    {
+      "rank": 403,
+      "AS": 328894,
+      "Description": "C Steinweg Bridge Pty Ltd - C Steinweg Bridge Pty Ltd",
+      "CC": "ZA",
+      "Users": 839,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 148
+    },
+    {
+      "rank": 404,
+      "AS": 37116,
+      "Description": "Coega Development Corporation - Coega Development Corporation",
+      "CC": "ZA",
+      "Users": 837,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 149
+    },
+    {
+      "rank": 405,
+      "AS": 21859,
+      "Description": "ZEN-ECN - Zenlayer Inc",
+      "CC": "ZA",
+      "Users": 835,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 78
+    },
+    {
+      "rank": 406,
+      "AS": 329097,
+      "Description": "SI Futures (Pty) Ltd - SI Futures (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 815,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 187
+    },
+    {
+      "rank": 407,
+      "AS": 328434,
+      "Description": "Netovate (PTY) LTD - Netovate (PTY) LTD",
+      "CC": "ZA",
+      "Users": 811,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 106
+    },
+    {
+      "rank": 408,
+      "AS": 3300,
+      "Description": "BT - British Telecommunications Limited",
+      "CC": "ZA",
+      "Users": 809,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 68
+    },
+    {
+      "rank": 409,
+      "AS": 329471,
+      "Description": "Kyrascene (Pty) Ltd - Kyrascene (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 788,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 142
+    },
+    {
+      "rank": 410,
+      "AS": 62651,
+      "Description": "NETPROTECT-DP - Strong Technology, LLC.",
+      "CC": "ZA",
+      "Users": 779,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 111
+    },
+    {
+      "rank": 411,
+      "AS": 37275,
+      "Description": "ETC (Pty) Ltd - ETC (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 768,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 16
+    },
+    {
+      "rank": 412,
+      "AS": 210848,
+      "Description": "TK-NET - Telkom Internet LTD",
+      "CC": "ZA",
+      "Users": 758,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 93
+    },
+    {
+      "rank": 413,
+      "AS": 329369,
+      "Description": "JNCS PTY LTD - JNCS PTY LTD",
+      "CC": "ZA",
+      "Users": 735,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 55
+    },
+    {
+      "rank": 414,
+      "AS": 61290,
+      "Description": "EDGOO - EDGOO NETWORKS UNIPESSOAL LDA",
+      "CC": "ZA",
+      "Users": 723,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 69
+    },
+    {
+      "rank": 415,
+      "AS": 328596,
+      "Description": "Mind the Speed (PTY) Ltd - Mind the Speed (PTY) Ltd",
+      "CC": "ZA",
+      "Users": 722,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 121
+    },
+    {
+      "rank": 416,
+      "AS": 37519,
+      "Description": "Xtranet - Xtranet",
+      "CC": "ZA",
+      "Users": 720,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 137
+    },
+    {
+      "rank": 417,
+      "AS": 327893,
+      "Description": "Legends Connect Pty Ltd - Legends Connect Pty Ltd",
+      "CC": "ZA",
+      "Users": 718,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 200
+    },
+    {
+      "rank": 418,
+      "AS": 48137,
+      "Description": "PI-GROUP - PI-GROUP BV",
+      "CC": "ZA",
+      "Users": 710,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 53
+    },
+    {
+      "rank": 419,
+      "AS": 328391,
+      "Description": "Rocking Connect PTY (LTD) - Rocking Connect PTY (LTD)",
+      "CC": "ZA",
+      "Users": 710,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 119
+    },
+    {
+      "rank": 420,
+      "AS": 327839,
+      "Description": "Woolworths(Proprietary) Ltd - Woolworths(Proprietary) Ltd",
+      "CC": "ZA",
+      "Users": 708,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 77
+    },
+    {
+      "rank": 421,
+      "AS": 3067,
+      "Description": "Gijima Holdings (PTY) Limited - Gijima Holdings (PTY) Limited",
+      "CC": "ZA",
+      "Users": 705,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 133
+    },
+    {
+      "rank": 422,
+      "AS": 328400,
+      "Description": "PowerCloud SP (PTY) LTD - PowerCloud SP (PTY) LTD",
+      "CC": "ZA",
+      "Users": 659,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 92
+    },
+    {
+      "rank": 423,
+      "AS": 329143,
+      "Description": "Limpopo Connexion SOC Ltd - Limpopo Connexion SOC Ltd",
+      "CC": "ZA",
+      "Users": 652,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 43
+    },
+    {
+      "rank": 424,
+      "AS": 328356,
+      "Description": "Intelys Technology Africa (Pty) Ltd - Intelys Technology Africa (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 645,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 106
+    },
+    {
+      "rank": 425,
+      "AS": 328872,
+      "Description": "Sonke Telecommunications (Pty) Ltd - Sonke Telecommunications (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 642,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 63
+    },
+    {
+      "rank": 426,
+      "AS": 329527,
+      "Description": "Blue-Diamond Trading 226 - Blue-Diamond Trading 226",
+      "CC": "ZA",
+      "Users": 640,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 87
+    },
+    {
+      "rank": 427,
+      "AS": 328900,
+      "Description": "Takealot Online RF (Pty) Ltd - Takealot Online RF (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 632,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 112
+    },
+    {
+      "rank": 428,
+      "AS": 199524,
+      "Description": "GCORE - G-Core Labs S.A.",
+      "CC": "ZA",
+      "Users": 630,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 136
+    },
+    {
+      "rank": 429,
+      "AS": 327979,
+      "Description": "DIAMATRIX C.C - DIAMATRIX C.C",
+      "CC": "ZA",
+      "Users": 617,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 49
+    },
+    {
+      "rank": 430,
+      "AS": 13150,
+      "Description": "CATON - CATO NETWORKS LTD",
+      "CC": "ZA",
+      "Users": 612,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 137
+    },
+    {
+      "rank": 431,
+      "AS": 329212,
+      "Description": "TIRISAN TECH SOLUTIONS (PTY) LTD - TIRISAN TECH SOLUTIONS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 605,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 81
+    },
+    {
+      "rank": 432,
+      "AS": 31898,
+      "Description": "ORACLE-BMC-31898 - Oracle Corporation",
+      "CC": "ZA",
+      "Users": 598,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 97
+    },
+    {
+      "rank": 433,
+      "AS": 328483,
+      "Description": "Comput8 IT (Pty) Ltd - Comput8 IT (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 594,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 58
+    },
+    {
+      "rank": 434,
+      "AS": 3491,
+      "Description": "PCCWG-APAC-HK - PCCW Global (HK) Ltd.",
+      "CC": "ZA",
+      "Users": 593,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 73
+    },
+    {
+      "rank": 435,
+      "AS": 4594,
+      "Description": "HKISL-ASN - Internet Solutions Limited",
+      "CC": "ZA",
+      "Users": 591,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 50
+    },
+    {
+      "rank": 436,
+      "AS": 327850,
+      "Description": "NEC XON SYSTEMS (PTY) LTD - NEC XON SYSTEMS (PTY) LTD",
+      "CC": "ZA",
+      "Users": 590,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 67
+    },
+    {
+      "rank": 437,
+      "AS": 328788,
+      "Description": "Q-Kon PTY LTD - Q-Kon PTY LTD",
+      "CC": "ZA",
+      "Users": 577,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 72
+    },
+    {
+      "rank": 438,
+      "AS": 329106,
+      "Description": "CCI SOUTH AFRICA (PTY) LTD - CCI SOUTH AFRICA (PTY) LTD",
+      "CC": "ZA",
+      "Users": 576,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 52
+    },
+    {
+      "rank": 439,
+      "AS": 33769,
+      "Description": "IT Dynamics - IT Dynamics",
+      "CC": "ZA",
+      "Users": 573,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 11
+    },
+    {
+      "rank": 440,
+      "AS": 327961,
+      "Description": "Speer Management Services (PTY)LTD - Speer Management Services (PTY)LTD",
+      "CC": "ZA",
+      "Users": 565,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 15
+    },
+    {
+      "rank": 441,
+      "AS": 328179,
+      "Description": "Singa Tel - Singa Tel",
+      "CC": "ZA",
+      "Users": 558,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 75
+    },
+    {
+      "rank": 442,
+      "AS": 329064,
+      "Description": "Maru T (PTY) LTD - Maru T (PTY) LTD",
+      "CC": "ZA",
+      "Users": 557,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 62
+    },
+    {
+      "rank": 443,
+      "AS": 37438,
+      "Description": "Gijima Holdings (PTY) Limited - Gijima Holdings (PTY) Limited",
+      "CC": "ZA",
+      "Users": 554,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 75
+    },
+    {
+      "rank": 444,
+      "AS": 328334,
+      "Description": "The Phoenix Quest II cc - The Phoenix Quest II cc",
+      "CC": "ZA",
+      "Users": 545,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 87
+    },
+    {
+      "rank": 445,
+      "AS": 11744,
+      "Description": "Investec Bank Ltd - Investec Bank Ltd",
+      "CC": "ZA",
+      "Users": 529,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 58
+    },
+    {
+      "rank": 446,
+      "AS": 328336,
+      "Description": "Rosewill Trading 324 - Rosewill Trading 324",
+      "CC": "ZA",
+      "Users": 525,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 52
+    },
+    {
+      "rank": 447,
+      "AS": 328467,
+      "Description": "Suretel CC - Suretel CC",
+      "CC": "ZA",
+      "Users": 514,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 85
+    },
+    {
+      "rank": 448,
+      "AS": 329346,
+      "Description": "Light Bridge Internet (Pty) Ltd - Light Bridge Internet (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 512,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 88
+    },
+    {
+      "rank": 449,
+      "AS": 328670,
+      "Description": "Nowtech PTY Ltd - Nowtech PTY Ltd",
+      "CC": "ZA",
+      "Users": 508,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 47
+    },
+    {
+      "rank": 450,
+      "AS": 37527,
+      "Description": "JIREH Technologies (PTY) Ltd. - JIREH Technologies (PTY) Ltd.",
+      "CC": "ZA",
+      "Users": 503,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 74
+    },
+    {
+      "rank": 451,
+      "AS": 328519,
+      "Description": "Globe com (Pty) Ltd - Globe com (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 503,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 62
+    },
+    {
+      "rank": 452,
+      "AS": 37630,
+      "Description": "Ernst and Young Services Limited - Ernst and Young Services Limited",
+      "CC": "ZA",
+      "Users": 499,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 66
+    },
+    {
+      "rank": 453,
+      "AS": 138915,
+      "Description": "KAOPU-HK - Kaopu Cloud HK Limited",
+      "CC": "ZA",
+      "Users": 496,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 48
+    },
+    {
+      "rank": 454,
+      "AS": 328523,
+      "Description": "Enterprise Outsourcing Operations (Pty) Ltd - Enterprise Outsourcing Operations (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 495,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 33
+    },
+    {
+      "rank": 455,
+      "AS": 203724,
+      "Description": "MGG4-AS1 - Musarubra Germany GmbH",
+      "CC": "ZA",
+      "Users": 494,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 56
+    },
+    {
+      "rank": 456,
+      "AS": 36898,
+      "Description": "Black Currant Consultant cc - Black Currant Consultant cc",
+      "CC": "ZA",
+      "Users": 487,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 20
+    },
+    {
+      "rank": 457,
+      "AS": 60068,
+      "Description": "CDN77 - Datacamp Limited",
+      "CC": "ZA",
+      "Users": 486,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 44
+    },
+    {
+      "rank": 458,
+      "AS": 329068,
+      "Description": "BET Software (Pty) Ltd - BET Software (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 481,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 38
+    },
+    {
+      "rank": 459,
+      "AS": 328561,
+      "Description": "SIBANYE GOLD LTD - SIBANYE GOLD LTD",
+      "CC": "ZA",
+      "Users": 477,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 36
+    },
+    {
+      "rank": 460,
+      "AS": 329284,
+      "Description": "Invisible Waves - Invisible Waves",
+      "CC": "ZA",
+      "Users": 463,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 39
+    },
+    {
+      "rank": 461,
+      "AS": 327751,
+      "Description": "LanDynamix - LanDynamix",
+      "CC": "ZA",
+      "Users": 460,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 72
+    },
+    {
+      "rank": 462,
+      "AS": 327772,
+      "Description": "Fulloutput 1086 cc - Fulloutput 1086 cc",
+      "CC": "ZA",
+      "Users": 453,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 39
+    },
+    {
+      "rank": 463,
+      "AS": 328422,
+      "Description": "FFG Connection CC - FFG Connection CC",
+      "CC": "ZA",
+      "Users": 453,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 50
+    },
+    {
+      "rank": 464,
+      "AS": 22386,
+      "Description": "South Africa Reserve Bank - South Africa Reserve Bank",
+      "CC": "ZA",
+      "Users": 437,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 93
+    },
+    {
+      "rank": 465,
+      "AS": 329522,
+      "Description": "South African National Space Agency (SANSA) - South African National Space Agency (SANSA)",
+      "CC": "ZA",
+      "Users": 418,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 13
+    },
+    {
+      "rank": 466,
+      "AS": 329438,
+      "Description": "HotFibre Pty (Ltd) - HotFibre Pty (Ltd)",
+      "CC": "ZA",
+      "Users": 416,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 44
+    },
+    {
+      "rank": 467,
+      "AS": 328674,
+      "Description": "Mzansi ComNet - Mzansi ComNet",
+      "CC": "ZA",
+      "Users": 411,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 28
+    },
+    {
+      "rank": 468,
+      "AS": 139057,
+      "Description": "ELD-AS-AP - Edgenext Legend Dynasty Pte. Ltd.",
+      "CC": "ZA",
+      "Users": 407,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 29
+    },
+    {
+      "rank": 469,
+      "AS": 329325,
+      "Description": "Maxko for Gaming Development LLC - Maxko for Gaming Development LLC",
+      "CC": "ZA",
+      "Users": 391,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 35
+    },
+    {
+      "rank": 470,
+      "AS": 51964,
+      "Description": "ORANGE-BUSINESS-SERVICES-IPSN-ASN - ORANGE BUSINESS SERVICES U.S. Inc.",
+      "CC": "ZA",
+      "Users": 390,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 19
+    },
+    {
+      "rank": 471,
+      "AS": 329151,
+      "Description": "MR Price Group Limited - MR Price Group Limited",
+      "CC": "ZA",
+      "Users": 390,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 23
+    },
+    {
+      "rank": 472,
+      "AS": 396982,
+      "Description": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "CC": "ZA",
+      "Users": 389,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 58
+    },
+    {
+      "rank": 473,
+      "AS": 37441,
+      "Description": "Digicore Electronics (Pty) Ltd - Digicore Electronics (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 385,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 15
+    },
+    {
+      "rank": 474,
+      "AS": 328020,
+      "Description": "Gardale Solutions - Gardale Solutions",
+      "CC": "ZA",
+      "Users": 384,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 48
+    },
+    {
+      "rank": 475,
+      "AS": 329112,
+      "Description": "Upstream Connect (Pty) Ltd - Upstream Connect (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 380,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 31
+    },
+    {
+      "rank": 476,
+      "AS": 37720,
+      "Description": "Alsatia Networking (PTY) LTD - Alsatia Networking (PTY) LTD",
+      "CC": "ZA",
+      "Users": 377,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 11
+    },
+    {
+      "rank": 477,
+      "AS": 329225,
+      "Description": "Lexistar Alliance Ltd. - Lexistar Alliance Ltd.",
+      "CC": "ZA",
+      "Users": 359,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 18
+    },
+    {
+      "rank": 478,
+      "AS": 36951,
+      "Description": "Derivco - Derivco",
+      "CC": "ZA",
+      "Users": 348,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 23
+    },
+    {
+      "rank": 479,
+      "AS": 36983,
+      "Description": "Osiris Trading (PTY) LTD - Osiris Trading (PTY) LTD",
+      "CC": "ZA",
+      "Users": 328,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 21
+    },
+    {
+      "rank": 480,
+      "AS": 327787,
+      "Description": "Ampath - Ampath",
+      "CC": "ZA",
+      "Users": 318,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 11
+    },
+    {
+      "rank": 481,
+      "AS": 15695,
+      "Description": "Expereo - Expereo International BV",
+      "CC": "ZA",
+      "Users": 317,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 13
+    },
+    {
+      "rank": 482,
+      "AS": 35487,
+      "Description": "MISAKA - Misaka Network, Inc.",
+      "CC": "ZA",
+      "Users": 309,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 27
+    },
+    {
+      "rank": 483,
+      "AS": 327698,
+      "Description": "Broadband Infraco - Broadband Infraco",
+      "CC": "ZA",
+      "Users": 308,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 19
+    },
+    {
+      "rank": 484,
+      "AS": 328039,
+      "Description": "JSDAAV ZA Telecoms (Pty) Ltd - JSDAAV ZA Telecoms (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 308,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 17
+    },
+    {
+      "rank": 485,
+      "AS": 8582,
+      "Description": "GTT-AS - GTT Communications Netherlands B.V.",
+      "CC": "ZA",
+      "Users": 307,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 33
+    },
+    {
+      "rank": 486,
+      "AS": 329240,
+      "Description": "Techseeds Telecommunications - Techseeds Telecommunications",
+      "CC": "ZA",
+      "Users": 300,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 21
+    },
+    {
+      "rank": 487,
+      "AS": 37479,
+      "Description": "Telviva (Pty) Ltd - Telviva (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 291,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 13
+    },
+    {
+      "rank": 488,
+      "AS": 7224,
+      "Description": "AMAZON-AS - Amazon.com, Inc.",
+      "CC": "ZA",
+      "Users": 288,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 11
+    },
+    {
+      "rank": 489,
+      "AS": 209372,
+      "Description": "WSTelecom_Customers - WS Telecom Inc",
+      "CC": "ZA",
+      "Users": 283,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 11
+    },
+    {
+      "rank": 490,
+      "AS": 328498,
+      "Description": "Enabling ICT Solutions (Pty) Ltd - Enabling ICT Solutions (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 269,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 13
+    },
+    {
+      "rank": 491,
+      "AS": 62390,
+      "Description": "NEXONHOST - NexonHost Srl",
+      "CC": "ZA",
+      "Users": 248,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 11
+    },
+    {
+      "rank": 492,
+      "AS": 36943,
+      "Description": "1 GRID (PTY) LTD - 1 GRID (PTY) LTD",
+      "CC": "ZA",
+      "Users": 247,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 11
+    },
+    {
+      "rank": 493,
+      "AS": 9009,
+      "Description": "M247 - M247 Europe SRL",
+      "CC": "ZA",
+      "Users": 246,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 22
+    },
+    {
+      "rank": 494,
+      "AS": 329206,
+      "Description": "Rackzar  (Pty) Ltd - Rackzar  (Pty) Ltd",
+      "CC": "ZA",
+      "Users": 239,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 18
+    },
+    {
+      "rank": 495,
+      "AS": 203020,
+      "Description": "HostRoyale - HostRoyale Technologies Pvt Ltd",
+      "CC": "ZA",
+      "Users": 221,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 24
+    },
+    {
+      "rank": 496,
+      "AS": 201341,
+      "Description": "Centurion-Internet-services - trafficforce, UAB",
+      "CC": "ZA",
+      "Users": 211,
+      "Percent of CC Pop": 0.0,
+      "Percent of Internet": 0.0,
+      "Samples": 16
+    }
+  ]
+}
