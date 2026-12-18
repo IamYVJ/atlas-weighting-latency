@@ -1,0 +1,6 @@
+country,letters,u_minus_a_positive,u_minus_a_excl_zero,a_minus_p_negative,u_minus_p_positive,holm_survivors
+IN,12,9,1,2,9,
+BR,12,9,4,5,9,
+ZA,12,9,0,6,9,
+DE,12,12,8,12,12,
+US,12,11,2,4,11,F:U-A;E:U-P;E:U-A

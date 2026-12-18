@@ -38,6 +38,8 @@ All of these are reported, and none is claimed as confirmatory:
 - the number of destinations with U-A > 0 per country;
 - the share of users covered and the effective number of ASes.
 
+Note, 18 December 2026: the pilot's twelve-letter check (robustness plan item 17) finished after this draft was written. It does not change the hypotheses: F-root stays primary, and E-root, which also looked strong in the US, is not promoted. In the pilot, Holm over 120 secondary tests with 1,500 draws could pass only p = 0, so the secondary letters here get no multiplicity correction and are reported descriptively.
+
 ## Reporting
 
 All outcomes are reported in the paper, whether H1 and H2 are confirmed, not confirmed, or not tested. If neither is confirmed, the paper will say that the pilot's user-weighting result did not replicate.

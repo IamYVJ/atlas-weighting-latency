@@ -143,3 +143,31 @@ Plan: `ROBUSTNESS_PLAN.md`. Tables: `output/root/robustness/`. The NO-GO does no
 | ZA Johannesburg | +15.4 ms [-11.9, +26.9] |
 
 - **Misreported locations.** Two complete BR probes (1009309, 1011323) are on the 1 Dec, 15 Dec and 1 Jan lists. Without them BR stays inconclusive.
+
+## Addendum 3 (18 December 2026): items 17-20 of the robustness plan
+
+All exploratory. Plan: `ROBUSTNESS_PLAN.md`, addenda 3 and 4, committed before computing.
+
+- **Ten more root letters** (`secondary_roots.py`, `secondary_letters.py` → `letters/`). Same cohort and windows. Audit: 73,122 valid cells; no result came from an address other than the measurement's `target_ip`. Every country-letter panel passes coverage (37-52 probes, 24-37 ASes). Completeness is per letter (28 cells), so the K and F rows differ from `per_target/` where the 56-cell rule removed probes: India F-root has 40 probes (p50 4.64 ms) here against 37 (8.65 ms) in Table 1. The other K and F rows match.
+
+| Country | U-A > 0 | U-A interval excludes 0 | A-P < 0 | U-P > 0 |
+|---|---|---|---|---|
+| IN | 9 / 12 | 1 | 2 | 9 |
+| BR | 9 / 12 | 4 | 5 | 9 |
+| ZA | 9 / 12 | 0 | 6 | 9 |
+| DE | 12 / 12 | 8 | 12 | 12 |
+| US | 11 / 12 | 2 (F, E) | 4 | 11 |
+
+  Germany: U-A from +0.9 (I-root) to +10.2 ms (K-root). US: L-root U-A is -12.5 ms. The letters share probes, ASes and weights, so this is one panel seen through twelve catchments, not twelve replications. Holm over the 120 U-P and U-A tests (family C) keeps US F U-A, US E U-P and US E U-A, but the result is set by bootstrap resolution: with 1,500 draws the smallest non-zero two-sided p is 2/1500 = 0.0013, above the first Holm threshold 0.05/120 = 0.0004, so only rows with p = 0 can survive. BR A and J (p = 0.0013) could not pass whatever the data. We did not rerun with more draws.
+- **User-weight sensitivity** (`secondary_users.py` → `users/`). With each AS's user share multiplied by an independent log-normal factor (sigma = ln 1.2), every DE and US U-P and U-A sign held in all 1,000 draws. APNIC estimates dated 1 November 2025 and 1 January 2026 give the same points. PeeringDB "Cable/DSL/ISP" agrees with the APNIC 0.1% rule for 2 of 8 DE and 7 of 13 US access ASes; the rule calls Hetzner, IONOS, netcup and Amazon access, and PeeringDB calls Deutsche Telekom NSP. Within PeeringDB access ASes the AS-balanced minus probe shift is DE K -4.39, DE F -4.9 [-9.06, 0], US F -8.11 [-10, 0] (+2.9 under the APNIC rule), US K -11.5.
+- **Power** (`secondary_power.py` → `power/`). U-A F-root, 200 simulated datasets per cell:
+
+| Country | Model | 60 probes | 200 probes | Full frame |
+|---|---|---|---|---|
+| DE | class donor | 0.06 | 0.095 | 0.135 |
+| DE | observed AS (addendum 4, post hoc) | 0.69 | 0.82 | 0.815 |
+| US | class donor | 0.175 | 0.385 | 0.51 |
+| US | observed AS (addendum 4, post hoc) | 0.845 | 0.965 | 0.945 |
+
+  Interval width barely shrinks beyond 200 probes because a few ISPs carry most of the user weight. The observed-AS model reuses the pilot's own measurements and is optimistic.
+- **Bulk attribution** (`secondary_attribution.py` → `attribution.json`). 15,005 cells. Agreement on "valid" 98.46%, below the 99% bar, so the confirmation design keeps per-cell RIPEstat checks. Every RIPEstat-valid cell is prefix2as-valid; the disagreements are 175 RIPEstat no-route and 56 ambiguous-origin cells that prefix2as calls valid.
