@@ -24,3 +24,11 @@ User weighting moved the German and US medians up while AS balancing moved them 
 13. Interpolated-median version of the user-weighted shift.
 
 The Frankfurt table in item 2 was empty on the first run because of a comparison bug in `robustness.py` (a NumPy boolean tested with `is`). It was fixed and rerun.
+
+## Addendum 2, 18 December 2026, written before computing items 14-16
+
+Added in response to reviewer-style questions about uncorrected comparisons and host-declared locations.
+
+14. **Intervals for same-site comparisons.** These are the comparisons in the paper: US K-root at Miami (`us-mia`), German K-root at Frankfurt (`de-fra`), German F-root at Cloudflare Frankfurt (`fra/cf`) and South African K-root at Johannesburg (`za-jnb`). For each, the difference in median per-service probe RTT between probes in multi-probe ASes and probes in single-probe ASes, with groups as in `secondary_sites.py`. We also compare the share of US K-root probes whose modal site is outside the US, multi-probe minus single-probe. The interval resamples each group separately in two stages (ASes, then probes within each drawn AS), with 1,500 draws, seed 4729 and percentile 95% intervals. We report the number of ASes in each group.
+15. **Multiple testing.** Family A has 30 tests: AS-balanced minus probe, user minus probe, and user minus AS-balanced, each p50, for 5 countries and 2 services. It uses the draws behind `shifts.csv`. Family B has the 5 tests in item 14. The two-sided bootstrap p-value is min(1, 2 × min(share of draws ≤ 0, share ≥ 0)). We apply Holm's procedure at a family-wise level of 0.05 to each family separately and report which tests survive.
+16. **Misreported locations.** The source is the lists in github.com/kizhikevich/violating_ripe_probes at commit abd1930. Each list names the probes flagged since the previous list. Primary: the list dated 2025-12-15, which covers 1-7 December 2025. Sensitivity: the union of the lists dated 2025-12-01, 2025-12-15 and 2026-01-01. Any flagged complete probe is reported. If there is one, we recompute the per-service AS-balanced and user-weighted shifts without the flagged probes. The prespecified decision does not change.
