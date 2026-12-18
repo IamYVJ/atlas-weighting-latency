@@ -15,3 +15,6 @@ paper/
 # Demo output
 demo-input.json
 demo-output/
+
+# CAIDA prefix2as files (re-downloadable; not redistributed)
+work/pfx2as/
