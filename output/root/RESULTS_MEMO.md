@@ -128,3 +128,18 @@ Plan: `ROBUSTNESS_PLAN.md`. Tables: `output/root/robustness/`. The NO-GO does no
 - **Interval coverage.** 88-100% for the AS-balanced shift, 78-99% for the user-weighted one (worst in ZA).
 - **Sample cap.** Probe-to-AS weight distance: DE 0.61 in the full frame against 0.37 among complete probes; US 0.54 against 0.32.
 - **Correction.** The earlier statement that the cap understates AS concentration in DE and US was wrong: HHI is lower in both full frames.
+
+## Addendum 2 (18 December 2026): site intervals, multiple testing, locations
+
+- **Holm correction, 30 per-service tests.** Only US F-root user-weighted minus AS-balanced survives (+10.30 ms, p < 0.001). The German user-weighted results do not (p = 0.011-0.025 unadjusted).
+- **Site comparisons, multi minus single-probe-AS** (`robustness/same_site.csv`):
+
+| Comparison | Difference [95% interval] |
+|---|---|
+| US Miami | -13.3 ms [-32.1, +13.0] |
+| US K share routed abroad | 0.32 [-0.12, 0.68] |
+| DE K Frankfurt | +10.2 ms [3.0, 14.3] (the only one surviving Holm; 3 ASes in the multi group) |
+| DE F Cloudflare Frankfurt | +6.8 ms [-2.9, +13.8] |
+| ZA Johannesburg | +15.4 ms [-11.9, +26.9] |
+
+- **Misreported locations.** Two complete BR probes (1009309, 1011323) are on the 1 Dec, 15 Dec and 1 Jan lists. Without them BR stays inconclusive.

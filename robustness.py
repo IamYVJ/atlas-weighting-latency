@@ -9,7 +9,9 @@ The analysis runs offline from the dataset and the files in data/. Use
 """
 import argparse
 import csv
+import hashlib
 import json
+import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -22,6 +24,10 @@ APNIC = "https://stats.labs.apnic.net/cgi-bin/aspop?c={}&d=01/12/2025&f=j"
 TARGETS = {1001: "K", 1004: "F"}
 ACCESS, ACCESS_LOW = 0.1, 0.01  # percent of the country's estimated users
 INTERCEPTED = {62590, 61480}
+VIOLATORS = ("https://raw.githubusercontent.com/kizhikevich/violating_ripe_probes/"
+             "abd1930905b299f277e81ef451edbd66e10108b7/probe_ids_{}.txt")
+LISTS = ("20251201", "20251215", "20260101")  # 20251215 covers 1-7 December 2025
+SAME_SITE = (("US", 1001, "us-mia"), ("DE", 1001, "de-fra"), ("DE", 1004, "fra/cf"), ("ZA", 1001, "za-jnb"))
 
 
 def users(inputs, country):
@@ -89,7 +95,40 @@ def shift(panel, scheme, reps, seed, stat=median, reference="probe"):
     ok = w.sum(axis=1) > 0
     d = stat(panel.x, w[ok]) - stat(panel.x, panel.weights(c[ok], reference))
     lo, hi = np.percentile(d, [2.5, 97.5])
-    return dict(reference_ms=base, alt_ms=alt, delta=alt - base, low=lo, high=hi, pct=100 * (alt - base) / base)
+    return dict(reference_ms=base, alt_ms=alt, delta=alt - base, low=lo, high=hi, pct=100 * (alt - base) / base,
+                p=two_sided(d))
+
+
+def two_sided(d):
+    return float(min(1.0, 2 * min(np.mean(d <= 0), np.mean(d >= 0))))
+
+
+def holm(pvalues, level=0.05):
+    """Holm step-down: which hypotheses are rejected at family-wise `level`."""
+    order = np.argsort(pvalues, kind="stable")
+    keep = np.zeros(len(pvalues), bool)
+    for rank, i in enumerate(order):
+        if pvalues[i] > level / (len(pvalues) - rank):
+            break
+        keep[i] = True
+    return keep
+
+
+def mean(x, w):
+    return (w * x).sum(axis=1) / w.sum(axis=1)
+
+
+def group_difference(first, second, reps, seed, stat=interpolated):
+    """Difference in a probe-weighted statistic between two groups, each resampled by AS then probe."""
+    rng = np.random.default_rng(seed)
+    out = []
+    for values, labels in (first, second):
+        q = Panel(values, labels)
+        point = stat(q.x, np.ones((1, len(q.x))))[0]
+        out.append((point, stat(q.x, q.counts(reps, rng).astype(float))))
+    d = out[0][1] - out[1][1]
+    lo, hi = np.percentile(d, [2.5, 97.5])
+    return dict(first=out[0][0], second=out[1][0], delta=out[0][0] - out[1][0], low=lo, high=hi, p=two_sided(d))
 
 
 def coverage(panel, outer, inner, seed, scheme="as"):
@@ -155,9 +194,19 @@ def prepare(data, cache, inputs):
     full = cohort(archives[0], None)
     save(inputs / "frame.json", {c: {str(p): archives[0][p]["asn_v4"] for p in full[c]} for c in COUNTRIES})
     save(inputs / "source_stability.json", source_changes(cache, data, archives))
+    flags = {}
+    for day in LISTS:
+        req = urllib.request.Request(VIOLATORS.format(day), headers={"User-Agent": "AtlasBiasPilot/1.0"})
+        body = urllib.request.urlopen(req, timeout=60).read()
+        ids = {int(t) for t in body.decode().replace(",", " ").split() if t.isdigit()}
+        cohort_ids = {p for c in COUNTRIES for p in data["selected"][c]}
+        flags[day] = dict(url=VIOLATORS.format(day), sha256=hashlib.sha256(body).hexdigest(),
+                          listed=len(ids), cohort_probes_listed=sorted(ids & cohort_ids))
+    save(inputs / "location_flags.json", flags)
 
 
-def run(data, inputs, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
+def run(data, inputs, site_rows, out, reps=1500, seed=4729, outer=1000, inner=1000):
+    sites = {(int(r["probe"]), int(r["target"])): r["modal_site"] for r in site_rows}
     out.mkdir(parents=True, exist_ok=True)
     cells, asn = defaultdict(lambda: defaultdict(list)), {}
     for c, p, a, mid, ts, v in data["cells"]:
@@ -218,11 +267,46 @@ def run(data, inputs, sites, out, reps=1500, seed=4729, outer=1000, inner=1000):
                                  and bool(base.n[list(base.asn).index(asn[c, p])] > 1) is multi]
                             frankfurt.append(dict(service=svc, site=site, type=label, multi_probe_as=multi,
                                                   probes=len(v), median=float(np.median(v)) if v else None))
+    family = [r for r in shifts if r["check"] in ("as_balanced", "user_weighted", "user_minus_as")]
+    for r, kept in zip(family, holm([r["p"] for r in family])):
+        r["holm_family"], r["holm_reject"] = "A", bool(kept)
+    same_site = []
+    for c, mid, place in SAME_SITE:
+        rows = [r for r in site_rows if r["country"] == c and int(r["target"]) == mid and r["modal_site"] == place]
+        groups = [([float(r["rtt"]) for r in rows if r["multi_probe_as"] == m], [int(r["asn"]) for r in rows if r["multi_probe_as"] == m])
+                  for m in ("True", "False")]
+        same_site.append(dict(comparison=f"{c} {TARGETS[mid]} at {place}, median ms", multi_probes=len(groups[0][0]),
+                              multi_ases=len(set(groups[0][1])), single_probes=len(groups[1][0]),
+                              single_ases=len(set(groups[1][1])), **group_difference(*groups, reps, seed)))
+    rows = [r for r in site_rows if r["country"] == "US" and r["target"] == "1001" and r["modal_site"] != "unknown"
+            and not r["modal_site"].startswith("non-root")]
+    groups = [([float(not r["modal_site"].startswith("us-")) for r in rows if r["multi_probe_as"] == m],
+               [int(r["asn"]) for r in rows if r["multi_probe_as"] == m]) for m in ("True", "False")]
+    same_site.append(dict(comparison="US K share routed abroad", multi_probes=len(groups[0][0]), multi_ases=len(set(groups[0][1])),
+                          single_probes=len(groups[1][0]), single_ases=len(set(groups[1][1])),
+                          **group_difference(*groups, reps, seed, stat=mean)))
+    for r, kept in zip(same_site, holm([r["p"] for r in same_site])):
+        r["holm_family"], r["holm_reject"] = "B", bool(kept)
+    flags = json.loads((inputs / "location_flags.json").read_bytes())
+    flagged = set(flags["20251215"]["cohort_probes_listed"])
+    flagged_any = {p for f in flags.values() for p in f["cohort_probes_listed"]}
+    for name, drop in (("without_flagged_location", flagged), ("without_flagged_location_any_list", flagged_any)):
+        for i, c in enumerate(COUNTRIES):
+            u = users(inputs, c)
+            complete = [p for p in data["selected"][c] if all(len(cells[c, p][m]) == 28 for m in TARGETS)]
+            if not set(complete) & drop:
+                continue
+            kept_ids = [p for p in complete if p not in drop]
+            for mid, svc in TARGETS.items():
+                q = Panel([np.median(cells[c, p][mid]) for p in kept_ids], [asn[c, p] for p in kept_ids], u)
+                for scheme in ("as", "user"):
+                    shifts.append(dict(check=f"{name}_{scheme}", country=c, service=svc, probes=len(kept_ids),
+                                       ases=len(q.n), **shift(q, scheme, reps, seed + i)))
     for name, rows in (("shifts", shifts), ("network_type", types), ("bootstrap_coverage", cover),
                        ("concentration", caps), ("frankfurt", frankfurt),
-                       ("user_leave_one_as_out", loo)):
+                       ("user_leave_one_as_out", loo), ("same_site", same_site)):
         with (out / f"{name}.csv").open("w", newline="") as fh:
-            w = csv.DictWriter(fh, list(rows[0]))
+            w = csv.DictWriter(fh, list(dict.fromkeys(k for r in rows for k in r)))
             w.writeheader()
             w.writerows(rows)
     save(out / "README.json", dict(status="EXPLORATORY (post hoc)", plan="ROBUSTNESS_PLAN.md", reps=reps, seed=seed,
@@ -243,5 +327,5 @@ if __name__ == "__main__":
     if args.prepare:
         prepare(data, Cache(args.work / "cache"), args.inputs)
     with args.sites.open() as fh:
-        sites = {(int(r["probe"]), int(r["target"])): r["modal_site"] for r in csv.DictReader(fh)}
-    run(data, args.inputs, sites, args.output)
+        site_rows = list(csv.DictReader(fh))
+    run(data, args.inputs, site_rows, args.output)

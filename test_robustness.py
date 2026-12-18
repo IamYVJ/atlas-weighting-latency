@@ -3,7 +3,7 @@ import unittest
 import numpy as np
 
 from analyze import statistics_for
-from robustness import Panel, concentration, geometric, interpolated, median, shift
+from robustness import Panel, concentration, geometric, group_difference, holm, interpolated, median, shift
 
 VALUES, LABELS = [10] * 11 + [80] * 10, [0] * 11 + list(range(1, 11))
 
@@ -43,6 +43,15 @@ class RobustnessTests(unittest.TestCase):
         r = concentration([1, 1, 1, 2])
         self.assertAlmostEqual(r["hhi"], 0.625)
         self.assertAlmostEqual(r["tv"], 0.25)
+
+    def test_holm(self):
+        self.assertEqual(list(holm([0.01, 0.04, 0.03, 0.2])), [True, False, False, False])
+        self.assertEqual(list(holm([0.001, 0.01, 0.02])), [True, True, True])
+
+    def test_group_difference(self):
+        r = group_difference(([5, 5, 7], [1, 1, 2]), ([2, 2], [3, 4]), 200, 1)
+        self.assertEqual((r["first"], r["second"], r["delta"]), (5, 2, 3))
+        self.assertGreater(r["low"], 0)
 
 
 if __name__ == "__main__":

@@ -24,7 +24,7 @@ Full numbers: [`output/root/RESULTS_MEMO.md`](output/root/RESULTS_MEMO.md).
 | `secondary_sites.py` | Exploratory (post hoc) anycast site identification from Atlas built-in measurements 10301 and 10304. |
 | `robustness.py` | Exploratory (post hoc) user weighting, network type, alternative estimators, interval coverage and sample-cap checks. |
 | `ROBUSTNESS_PLAN.md` | What those checks are, written before they were run, with a dated addendum for checks added afterwards. |
-| `data/` | Inputs for `robustness.py`: APNIC per-AS user estimates dated 1 December 2025, the probe frame (probe ID, country, ASN) and source-address change counts. |
+| `data/` | Inputs for `robustness.py`: APNIC per-AS user estimates dated 1 December 2025, the probe frame (probe ID, country, ASN), source-address change counts, and which cohort probes appear on the [misreported-location lists](https://github.com/kizhikevich/violating_ripe_probes) (Izhikevich et al., IMC 2026). |
 | `figures.py` | Paper figures. |
 | `test_pipeline.py`, `test_robustness.py` | Offline synthetic regression tests (11 and 6). |
 | `work/2025-12-01/{root,anchor}/dataset.json` | Processed, validated per-cell RTTs: country, probe ID, ASN, measurement ID, window start, cell RTT (ms), plus cohort, frame sizes and audit counters. |

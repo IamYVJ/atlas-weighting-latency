@@ -1,0 +1,29 @@
+{
+  "20251201": {
+    "url": "https://raw.githubusercontent.com/kizhikevich/violating_ripe_probes/abd1930905b299f277e81ef451edbd66e10108b7/probe_ids_20251201.txt",
+    "sha256": "0024017fe20c6a829b29cf09911706505a29598f8d27d38fd79a464c21d6467a",
+    "listed": 176,
+    "cohort_probes_listed": [
+      1009309,
+      1011323
+    ]
+  },
+  "20251215": {
+    "url": "https://raw.githubusercontent.com/kizhikevich/violating_ripe_probes/abd1930905b299f277e81ef451edbd66e10108b7/probe_ids_20251215.txt",
+    "sha256": "45755d0276b09f725354cef42f8b4a14c71c4d29b9caf8f5decf756c8e76cb84",
+    "listed": 181,
+    "cohort_probes_listed": [
+      1009309,
+      1011323
+    ]
+  },
+  "20260101": {
+    "url": "https://raw.githubusercontent.com/kizhikevich/violating_ripe_probes/abd1930905b299f277e81ef451edbd66e10108b7/probe_ids_20260101.txt",
+    "sha256": "5ac0a083ec829d29f29c151f0ec934b71399a1336ce658abacd7aeb5ff4d1561",
+    "listed": 181,
+    "cohort_probes_listed": [
+      1009309,
+      1011323
+    ]
+  }
+}
