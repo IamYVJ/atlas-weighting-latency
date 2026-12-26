@@ -45,3 +45,7 @@ All four items are exploratory. Item 19 also sizes the planned confirmation week
 ## Addendum 4, 18 December 2026, after seeing item 19
 
 The class-donor model in item 19 replaces every AS, including the large ISPs that carry most of the user weight, with a random donor of the same class. That removes AS-specific latency, which is what the pilot's user-weighted shift rests on. We therefore add a second model, chosen after seeing the first result: an AS observed in the pilot keeps its own probes' F-root summaries, and only unobserved ASes get a class donor. Everything else is as in item 19. Both models are reported.
+
+## Addendum 5, 26 December 2026, written before computing item 21
+
+21. **False-positive rate of the confirmation test.** The user weights rest on a few large ISPs, so the cluster bootstrap could reject too often. We simulate the 200-probe design of item 19 for DE and US under a null in which latency is unrelated to user share: every frame AS draws a donor AS at random from all complete pilot ASes, whatever its class or size, and its probes draw F-root summaries from that donor. The user-weighted and AS-balanced medians then have no systematic difference. 1,000 simulated datasets per country, 1,000 bootstrap draws each, 80% of probes kept. We report the share of datasets whose one-sided p-value (share of draws with U-A at or below 0) is at most 0.0125 and at most 0.025. If either share exceeds twice its nominal level, the test is changed before the plan is frozen, and the change is recorded in the plan.
