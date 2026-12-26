@@ -30,10 +30,12 @@ Full numbers: [`output/root/RESULTS_MEMO.md`](output/root/RESULTS_MEMO.md).
 | `secondary_power.py` | Power simulation for a confirmation week (item 19 and addendum 4). |
 | `secondary_attribution.py` | Agreement between RIPEstat origin checks and CAIDA RouteViews prefix2as (item 20). Needs the raw cache and the CAIDA files, neither of which is included. |
 | `ROBUSTNESS_PLAN.md` | What those checks are, written before they were run, with dated addenda for checks added afterwards. |
-| `CONFIRMATION_PLAN.md` | Draft analysis plan for a confirmation week in January 2027. |
+| `secondary_size.py` | False-positive rate of the confirmation test under a simulated null (item 21). |
+| `CONFIRMATION_PLAN.md` | Analysis plan for a confirmation week, 11–17 January 2027. Draft until frozen. |
+| `confirm.py` | Implements that plan: `users`, `acquire`, `analyze`, and a `trial` that prints counts only. |
 | `data/` | Offline inputs for the exploratory scripts: APNIC per-AS user estimates dated 1 November 2025, 1 December 2025 and 1 January 2026, PeeringDB network types, the probe frame (probe ID, country, ASN), source-address change counts, and which cohort probes appear on the [misreported-location lists](https://github.com/kizhikevich/violating_ripe_probes) (Izhikevich et al., IMC 2026). |
 | `figures.py` | Paper figures. |
-| `test_pipeline.py`, `test_robustness.py` | Offline synthetic regression tests (11 and 8). |
+| `test_pipeline.py`, `test_robustness.py`, `test_confirm.py` | Offline regression tests (11, 8 and 10). |
 | `work/2025-12-01/{root,anchor,roots12}/dataset.json` | Processed, validated per-cell RTTs: country, probe ID, ASN, measurement ID, window start, cell RTT (ms), plus cohort, frame sizes and audit counters. |
 | `output/` | All tables, figures and decisions produced from those datasets. |
 
@@ -46,7 +48,7 @@ Python 3.12, with the pinned dependencies in `requirements.txt`:
 ```
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt        # Windows: .venv\Scripts\pip
-python -m unittest -v                            # 19 tests, offline
+python -m unittest -v                            # 29 tests, offline
 ```
 
 Re-run the analyses from the included datasets (no network access needed):
@@ -59,6 +61,7 @@ python robustness.py work/2025-12-01/root/dataset.json output/root/robustness
 python secondary_letters.py output/root/letters
 python secondary_users.py work/2025-12-01/root/dataset.json output/root/users
 python secondary_power.py work/2025-12-01/root/dataset.json output/root/power
+python secondary_size.py work/2025-12-01/root/dataset.json output/root/power
 python figures.py
 ```
 

@@ -171,3 +171,14 @@ All exploratory. Plan: `ROBUSTNESS_PLAN.md`, addenda 3 and 4, committed before c
 
   Interval width barely shrinks beyond 200 probes because a few ISPs carry most of the user weight. The observed-AS model reuses the pilot's own measurements and is optimistic.
 - **Bulk attribution** (`secondary_attribution.py` → `attribution.json`). 15,005 cells. Agreement on "valid" 98.46%, below the 99% bar, so the confirmation design keeps per-cell RIPEstat checks. Every RIPEstat-valid cell is prefix2as-valid; the disagreements are 175 RIPEstat no-route and 56 ambiguous-origin cells that prefix2as calls valid.
+
+## Addendum 5 (26 December 2026): item 21, false-positive rate of the confirmation test
+
+`secondary_size.py` -> `power/size.csv`. 1,000 datasets per country in which latency is unrelated to user share, 200-probe design.
+
+| Country | Rejected at 0.0125 | Rejected at 0.025 | Median U-A |
+|---|---|---|---|
+| DE | 0.015 | 0.031 | 0.0 ms |
+| US | 0.005 | 0.008 | 0.0 ms |
+
+Both are below the limit of twice the nominal level set beforehand, so the test is kept.

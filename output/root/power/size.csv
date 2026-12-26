@@ -1,0 +1,3 @@
+country,sims,reps,reject_0.0125,reject_0.025,median_point,share_positive
+DE,1000,1000,0.015,0.031,0.0,0.463
+US,1000,1000,0.005,0.008,0.0,0.461
