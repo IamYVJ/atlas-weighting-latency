@@ -46,7 +46,7 @@ Note, 18 December 2026: the pilot's twelve-letter check (robustness plan item 17
 
 ## Code check before freezing
 
-On the pilot's data, `confirm.py` reproduces all 60 country-letter estimates in `output/root/letters/letters.csv`. A live trial on 15 December 2026 used 15 probes outside the confirmation sample and one window. It returned all 180 possible cells. Only counts were printed, not latencies.
+On the pilot's data, `confirm.py` reproduces the point estimates for all 60 country-letter pairs in `output/root/letters/letters.csv`. A live trial on 15 December 2026 used one window and 15 probes outside the sample this rule would draw on that day. It returned all 180 possible cells. Only counts were printed, not latencies.
 
 Before freezing, the family-wise level was tightened from 0.05 to 0.025, one-sided (26 December 2026).
 
