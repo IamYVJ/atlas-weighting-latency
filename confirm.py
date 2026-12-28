@@ -99,12 +99,19 @@ def warm(cache, days, hours, cohort, workers=4):
             pass
 
 
+def check_targets():
+    """Uses a new cache each time: the working cache would replay the answers saved by an earlier run."""
+    with tempfile.TemporaryDirectory() as tmp:
+        fresh = Cache(Path(tmp))
+        for mid, ip in TARGETS.items():
+            if fresh.get(f"{API}measurements/{mid}/").get("target_ip") != ip:
+                raise ValueError(f"Measurement {mid} no longer targets {ip}: record a deviation before continuing")
+
+
 def collect(cache, folder, start, cohort, days=None, hours=pilot.HOURS, fast=True):
     days = days or pilot.dates(start)
-    for mid, ip in TARGETS.items() if fast else ():
-        if cache.get(f"{API}measurements/{mid}/").get("target_ip") != ip:
-            raise ValueError(f"Measurement {mid} no longer targets {ip}: record a deviation before continuing")
     if fast:
+        check_targets()
         warm(cache, days, hours, cohort)
     with patch.object(pilot, "ROOTS", TARGETS), patch.object(pilot, "cohort", cohort), \
             patch.object(pilot, "dates", lambda _: days), patch.object(pilot, "HOURS", hours):

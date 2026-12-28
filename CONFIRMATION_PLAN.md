@@ -1,6 +1,6 @@
 # Confirmation week: analysis plan
 
-**Status: DRAFT, not yet frozen.** It is frozen by a tagged commit and a public timestamp before 2027-01-11 00:00 UTC. The same commit holds the code that implements it, `confirm.py`. Measurements for the week do not exist when it is frozen. After that, any change is listed under "Deviations" with its date and reason.
+**Status: FROZEN on 28 December 2026** by the tagged commit `confirmation-plan-v1`, which also holds the code that implements it, `confirm.py`. Measurements for the week (from 2027-01-11 00:00 UTC) did not exist when it was frozen. Any later change is listed under "Deviations" with its date and reason.
 
 ## Purpose
 
@@ -42,13 +42,13 @@ All of these are reported, and none is claimed as confirmatory:
 - the share of users covered and the effective number of ASes;
 - for F-root in DE and US, U-A without the probes that were in the pilot's cohort, without each AS in turn, and without probes flagged as misreporting their location. The flags are the lists dated 15 January and 1 February 2027 in github.com/kizhikevich/violating_ripe_probes, if published. Flagged probes stay in the main test, and no probe is removed for suspected DNS interception.
 
-Note, 18 December 2026: the pilot's twelve-letter check (robustness plan item 17) finished after this draft was written. It does not change the hypotheses: F-root stays primary, and E-root, which also looked strong in the US, is not promoted. In the pilot, Holm over 120 secondary tests with 1,500 draws could pass only p = 0, so the secondary letters here get no multiplicity correction and are reported descriptively.
+Note, 18 December 2026: the pilot's twelve-letter check (robustness plan item 17) finished after the first draft of this plan was written. It does not change the hypotheses: F-root stays primary, and E-root, which also looked strong in the US, is not promoted. In the pilot, Holm over 120 secondary tests with 1,500 draws could pass only p = 0, so the secondary letters here get no multiplicity correction and are reported descriptively.
 
 ## Code check before freezing
 
 On the pilot's data, `confirm.py` reproduces the point estimates for all 60 country-letter pairs in `output/root/letters/letters.csv`. A live trial on 15 December 2026 used one window and 15 probes outside the sample this rule would draw on that day. It returned all 180 possible cells. Only counts were printed, not latencies.
 
-Before freezing, the family-wise level was tightened from 0.05 to 0.025, one-sided (26 December 2026).
+Before freezing, the family-wise level was tightened from 0.05 to 0.025, one-sided (26 December 2026). `confirm.py` was also changed to fetch the destination addresses afresh before the download instead of reusing answers saved by the trial (28 December 2026).
 
 ## Reporting
 

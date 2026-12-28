@@ -49,6 +49,21 @@ class ConfirmTests(unittest.TestCase):
         self.assertEqual(sorted(got["cells"]), sorted(want["cells"]))
         self.assertIsNot(pilot.ROOTS, TARGETS)
 
+    def test_changed_target_is_caught(self):
+        class Fresh:
+            def __init__(self, folder):
+                pass
+
+            def get(self, url):
+                mid = int(url.rstrip("/").split("/")[-1])
+                return {"target_ip": moved.get(mid, TARGETS[mid])}
+        with patch.object(confirm, "Cache", Fresh):
+            moved = {}
+            confirm.check_targets()
+            moved = {1004: "192.0.2.1"}
+            with self.assertRaises(ValueError):
+                confirm.check_targets()
+
     def test_warm_requests_everything_acquire_needs(self):
         class Recorder(Fixture):
             def __init__(self):
