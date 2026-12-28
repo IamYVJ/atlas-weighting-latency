@@ -33,7 +33,7 @@ Full numbers: [`output/root/RESULTS_MEMO.md`](output/root/RESULTS_MEMO.md).
 | `secondary_size.py` | False-positive rate of the confirmation test under a simulated null (item 21). |
 | `CONFIRMATION_PLAN.md` | Analysis plan for a confirmation week, 11–17 January 2027. Draft until frozen. |
 | `confirm.py` | Implements that plan: `users`, `acquire`, `analyze`, and a `trial` that prints counts only. |
-| `data/` | Offline inputs for the exploratory scripts: APNIC per-AS user estimates dated 1 November 2025, 1 December 2025 and 1 January 2026, PeeringDB network types, the probe frame (probe ID, country, ASN), source-address change counts, and which cohort probes appear on the [misreported-location lists](https://github.com/kizhikevich/violating_ripe_probes) (Izhikevich et al., IMC 2026). |
+| `data/` | Offline inputs for the exploratory scripts: APNIC per-AS user estimates dated 1 November 2025, 1 December 2025 and 1 January 2026, the probe frame (probe ID, country, ASN), source-address change counts, and which cohort probes appear on the [misreported-location lists](https://github.com/kizhikevich/violating_ripe_probes) (Izhikevich et al., IMC 2026). |
 | `figures.py` | Paper figures. |
 | `test_pipeline.py`, `test_robustness.py`, `test_confirm.py` | Offline regression tests (11, 8 and 10). |
 | `work/2025-12-01/{root,anchor,roots12}/dataset.json` | Processed, validated per-cell RTTs: country, probe ID, ASN, measurement ID, window start, cell RTT (ms), plus cohort, frame sizes and audit counters. |
@@ -78,17 +78,17 @@ python secondary_users.py work/2025-12-01/root/dataset.json output/root/users --
 python secondary_attribution.py work/2025-12-01/root/dataset.json output/root/attribution.json
 ```
 
-`secondary_sites.py`, `secondary_roots.py` and the `--prepare` steps download into the same cache, so they need network access; `--prepare` also needs stats.labs.apnic.net, and `secondary_users.py --prepare` needs www.peeringdb.com. `secondary_attribution.py` reads the raw cache and the CAIDA RouteViews prefix2as files for 1–7 December 2025 in `work/pfx2as/`, which you must download yourself under CAIDA's terms.
+`secondary_sites.py`, `secondary_roots.py` and the `--prepare` steps download into the same cache, so they need network access; `--prepare` also needs stats.labs.apnic.net, and `secondary_users.py --prepare` needs www.peeringdb.com. The PeeringDB network types are not included; `--prepare` downloads the current ones to `data/peeringdb_types.json`. Without that file, `secondary_users.py` skips the PeeringDB check and leaves its table unchanged. Our results use a copy downloaded on 18 December 2026, so a later download may differ. `secondary_attribution.py` reads the raw cache and the CAIDA RouteViews prefix2as files for 1–7 December 2025 in `work/pfx2as/`, which you must download yourself under CAIDA's terms.
 
 The AS-balanced intervals in `output/root/robustness/shifts.csv` use a separate bootstrap draw stream and differ slightly from `output/root/per_target/`. The paper's Table 1 uses `per_target/`.
 
 ## Data sources
 
-RIPE Atlas built-in measurements 1001 and 1004 (IPv4 ping to K-root and F-root), 1005, 1006, 1008–1013, 1015 and 1016 (IPv4 ping to the other ten root letters) and 10301 and 10304 (CHAOS `hostname.bind`), the RIPE Atlas daily probe archive, and RIPEstat BGP state. All are public RIPE NCC data. Per-AS user estimates dated 1 November 2025, 1 December 2025 and 1 January 2026 come from [APNIC Labs](https://stats.labs.apnic.net/aspop) and are used with attribution. Network types come from the [PeeringDB](https://www.peeringdb.com/) public API. The attribution check uses [CAIDA RouteViews prefix2as](https://www.caida.org/catalog/datasets/routeviews-prefix2as/) files, which are not redistributed here.
+RIPE Atlas built-in measurements 1001 and 1004 (IPv4 ping to K-root and F-root), 1005, 1006, 1008–1013, 1015 and 1016 (IPv4 ping to the other ten root letters) and 10301 and 10304 (CHAOS `hostname.bind`), the RIPE Atlas daily probe archive, and RIPEstat BGP state. All are public RIPE NCC data. Per-AS user estimates dated 1 November 2025, 1 December 2025 and 1 January 2026 come from [APNIC Labs](https://stats.labs.apnic.net/aspop) and are used with attribution. Network types come from the [PeeringDB](https://www.peeringdb.com/) public API and are not redistributed here. The attribution check uses [CAIDA RouteViews prefix2as](https://www.caida.org/catalog/datasets/routeviews-prefix2as/) files, which are not redistributed here.
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Our processed data and outputs: CC BY 4.0, as far as our own rights go. The underlying measurements stay subject to the [RIPE Atlas terms](https://www.ripe.net/about-us/legal/ripe-atlas-service-terms-and-conditions/), under which commercial use needs prior permission from the RIPE NCC. PeeringDB data is not covered by our licence and stays subject to the [PeeringDB acceptable use policy](https://www.peeringdb.com/aup). The files `data/apnic_*.json` are (C) APNIC Pty/Ltd, re-use with attribution permitted.
+Code: MIT (see `LICENSE`). Our processed data and outputs: CC BY 4.0, as far as our own rights go. The underlying measurements stay subject to the [RIPE Atlas terms](https://www.ripe.net/about-us/legal/ripe-atlas-service-terms-and-conditions/), under which commercial use needs prior permission from the RIPE NCC. The files `data/apnic_*.json` are (C) APNIC Pty/Ltd, re-use with attribution permitted.
 
 ## Citation
 

@@ -24,5 +24,8 @@ paper/
 demo-input.json
 demo-output/
 
+# PeeringDB extract (re-downloadable; not redistributed)
+data/peeringdb_types.json
+
 # CAIDA prefix2as files (re-downloadable; not redistributed)
 work/pfx2as/

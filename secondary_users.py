@@ -2,6 +2,7 @@
 
 (a) log-normal noise on APNIC user shares, (b) APNIC estimates from other dates,
 (c) network type from PeeringDB. Runs offline from data/; --prepare fetches inputs.
+The PeeringDB file is not redistributed: without it, (c) is skipped.
 """
 import argparse
 import csv
@@ -39,8 +40,8 @@ def prepare(data, cache, inputs):
                 raise ValueError(f"APNIC returned {payload['Date']} for {day}")
             save(inputs / f"apnic_{c}_{tag}.json", payload)
     ases = sorted({asn[c, p] for c in COUNTRIES for p in complete[c]})
-    rows = cache.get(PEERINGDB, asn__in=",".join(map(str, ases)), fields="asn,name,info_type,info_types")["data"]
-    save(inputs / "peeringdb_types.json", {str(r["asn"]): {"name": r["name"], "info_types": r.get("info_types") or
+    rows = cache.get(PEERINGDB, asn__in=",".join(map(str, ases)), fields="asn,info_type,info_types")["data"]
+    save(inputs / "peeringdb_types.json", {str(r["asn"]): {"info_types": r.get("info_types") or
                                                          ([r["info_type"]] if r.get("info_type") else [])}
                                            for r in rows})
 
@@ -59,7 +60,10 @@ def points(q):
 def run(data, inputs, out, draws=1000, reps=1500, seed=4729):
     out.mkdir(parents=True, exist_ok=True)
     cells, asn, complete = panel_cells(data)
-    pdb = json.loads((inputs / "peeringdb_types.json").read_bytes())
+    source = inputs / "peeringdb_types.json"
+    pdb = json.loads(source.read_bytes()) if source.exists() else None
+    if pdb is None:
+        print(f"{source} not found: skipping the PeeringDB check. Run with --prepare to download it.")
     noise, dated, types = [], [], []
     for i, c in enumerate(COUNTRIES):
         u = users(inputs, c)
@@ -88,6 +92,8 @@ def run(data, inputs, out, draws=1000, reps=1500, seed=4729):
                     r = shift(qd, scheme, reps, seed + i, reference=ref)
                     dated.append(dict(apnic=tag, country=c, service=svc, contrast=f"U-{ref[0].upper()}",
                                       delta=r["delta"], low=r["low"], high=r["high"]))
+            if pdb is None:
+                continue
             acc = [p for p in ids if "Cable/DSL/ISP" in pdb.get(str(asn[c, p]), {}).get("info_types", [])]
             r = shift(Panel([np.median(cells[c, p][mid]) for p in acc], [asn[c, p] for p in acc]), "as", reps, seed + i) \
                 if len({asn[c, p] for p in acc}) > 1 else {}
@@ -97,11 +103,12 @@ def run(data, inputs, out, draws=1000, reps=1500, seed=4729):
             types.append(dict(country=c, service=svc, ases=len(ases), in_peeringdb=sum(str(a) in pdb for a in ases),
                               apnic_access=len(apnic_access), peeringdb_access=len(pdb_access),
                               both=len(apnic_access & pdb_access),
-                              apnic_only=";".join(f"{a}:{pdb.get(str(a), {}).get('name', '?')}"
-                                                  for a in sorted(apnic_access - pdb_access)),
+                              apnic_only=";".join(map(str, sorted(apnic_access - pdb_access))),
                               peeringdb_only=";".join(map(str, sorted(pdb_access - apnic_access))),
                               access_probes=len(acc), as_minus_probe=r.get("delta"), low=r.get("low"), high=r.get("high")))
     for name, rows in (("user_noise", noise), ("user_dates", dated), ("peeringdb_types", types)):
+        if not rows:
+            continue
         with (out / f"{name}.csv").open("w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, list(rows[0]))
             w.writeheader()
