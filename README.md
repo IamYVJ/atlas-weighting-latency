@@ -39,7 +39,7 @@ Full numbers: [`output/root/RESULTS_MEMO.md`](output/root/RESULTS_MEMO.md).
 | `work/2025-12-01/{root,anchor,roots12}/dataset.json` | Processed, validated per-cell RTTs: country, probe ID, ASN, measurement ID, window start, cell RTT (ms), plus cohort, frame sizes and audit counters. |
 | `output/` | All tables, figures and decisions produced from those datasets. |
 
-The raw download cache (`work/cache/`) is **not** included: it contains probe source IP addresses. Everything else can be regenerated from public RIPE NCC and APNIC data.
+The raw download cache (`work/cache/`) is **not** included: it contains probe source IP addresses. Some probes here are marked non-public by their hosts. For all probes we include only the ID, country, ASN, RTTs and results derived from them; the IDs, countries and ASNs are in the public RIPE Atlas probe archive. Everything else can be regenerated from public RIPE NCC and APNIC data.
 
 ## Reproduce
 
@@ -88,7 +88,7 @@ RIPE Atlas built-in measurements 1001 and 1004 (IPv4 ping to K-root and F-root),
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Processed data and outputs: CC BY 4.0. The files `data/apnic_*.json` are (C) APNIC Pty/Ltd, re-use with attribution permitted.
+Code: MIT (see `LICENSE`). Our processed data and outputs: CC BY 4.0, as far as our own rights go. The underlying measurements stay subject to the [RIPE Atlas terms](https://www.ripe.net/about-us/legal/ripe-atlas-service-terms-and-conditions/), under which commercial use needs prior permission from the RIPE NCC. PeeringDB data is not covered by our licence and stays subject to the [PeeringDB acceptable use policy](https://www.peeringdb.com/aup). The files `data/apnic_*.json` are (C) APNIC Pty/Ltd, re-use with attribution permitted.
 
 ## Citation
 

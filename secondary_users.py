@@ -102,7 +102,7 @@ def run(data, inputs, out, draws=1000, reps=1500, seed=4729):
                               peeringdb_only=";".join(map(str, sorted(pdb_access - apnic_access))),
                               access_probes=len(acc), as_minus_probe=r.get("delta"), low=r.get("low"), high=r.get("high")))
     for name, rows in (("user_noise", noise), ("user_dates", dated), ("peeringdb_types", types)):
-        with (out / f"{name}.csv").open("w", newline="") as fh:
+        with (out / f"{name}.csv").open("w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, list(rows[0]))
             w.writeheader()
             w.writerows(rows)

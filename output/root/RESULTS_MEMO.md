@@ -91,7 +91,7 @@ DE: AS3320 9 probes, AS3209 8, AS6805 5, AS8881 4; 24 of 29 ASes have one probe.
 - The primary per-probe summary mixes two anycast catchments (see Diagnosis), so primary shifts mostly reflect where each AS's probes sit across that gap. Use the per-target analysis for direction.
 - Per target, DE is negative for both services and US for F-root: probes in the few probe-dense access ISPs (AS3320, AS3209; AS7018, AS701) are slower to these roots than the many single-probe ASes. IN/BR/ZA point estimates lean positive, all with intervals spanning 0.
 - In IN, BR, ZA the cohort is already spread thin (HHI ≤ 0.056), so the two weightings differ little in principle, and with 37–51 complete probes the intervals are too wide either to detect or rule out a 10% shift.
-- Several intervals end exactly at 0 and BR's Δ is exactly 0: with ~40–50 probe summaries the weighted median often lands on the same probe, so Δ is discrete. Worth stating in the paper.
+- Several intervals end exactly at 0 and BR's Δ is exactly 0: with ~40–50 probe summaries the weighted median often lands on the same probe, so Δ is discrete.
 - Precision, not coverage, is the bottleneck. All five countries passed coverage.
 
 ---

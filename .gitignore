@@ -5,12 +5,20 @@ __pycache__/
 
 # Raw download cache: contains probe source IP addresses. Never publish.
 work/cache/
-work/*.log
-work/*.out
+work/**/*.log
+work/**/*.out
 
 # Internal notes and paper draft (not part of the artefact)
 HANDOVER.md
 paper/
+
+# Credentials and editor files
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
 
 # Demo output
 demo-input.json
